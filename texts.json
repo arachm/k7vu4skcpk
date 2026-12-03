@@ -1371,5 +1371,241 @@
 "upéct",
 "f",
 "-20%"
+],
+"XB52tt70": [
+"Ahoj! Už jsi koupila dárky?",
+"f"
+],
+"XB1vtcmhi": [
+"Ještě ne. Zítra půjdu nakupovat.",
+"f"
+],
+"XBp55vgl": [
+"A co cukroví? Budeme péct v sobotu?",
+"f"
+],
+"XB1r98wgc": [
+"Ano. Ale nejdřív musím uklidit byt.",
+"f"
+],
+"XBi8c3zh": [
+"Já umyju nádobí a vyperu prádlo.",
+"f"
+],
+"XB4x4rud": [
+"Super, děkuju! Kdo koupí stromeček?",
+"f"
+],
+"XB1pk2ai9": [
+"Tatínek. A kapra koupíme na trhu.",
+"f"
+],
+"XBbcys4o": [
+"Tak to je všechno. Veselé Vánoce!",
+"f"
+],
+"L13-10": [
+"Chtěla bych čaj.",
+"f"
+],
+"SL6-12": [
+"Jsem Čech, jsem z Prahy.",
+"m"
+],
+"GR1-0": [
+"Já jsem student.",
+"m"
+],
+"GR20-6": [
+"Chtěla bych platit.",
+"f"
+],
+"GR20-7": [
+"Dal bych si pivo.",
+"m"
+],
+"LD11-1f": [
+"Chtěla bych kávu s mlékem.",
+"f"
+],
+"LD11-1m": [
+"Chtěl bych kávu s mlékem.",
+"m"
+],
+"ME-job-3f": [
+"Jsem lékařka.",
+"f"
+],
+"ME-job-3m": [
+"Jsem lékař.",
+"m"
+],
+"ME-job-5f": [
+"Jsem programátorka.",
+"f"
+],
+"ME-job-5m": [
+"Jsem programátor.",
+"m"
+],
+"ME-job-7f": [
+"Jsem učitelka.",
+"f"
+],
+"ME-job-7m": [
+"Jsem učitel.",
+"m"
+],
+"ME-job-9f": [
+"Jsem prodavačka.",
+"f"
+],
+"ME-job-9m": [
+"Jsem prodavač.",
+"m"
+],
+"XR-rano-0": [
+"Jmenuju se Sam a bydlím v Plzni.",
+"m"
+],
+"XS0": [
+"Jmenuju se Sam. Bydlím v Plzni a pracuju v laboratoři. Česky se učím rok.",
+"m"
+],
+"XB180ph6l": [
+"Chtěla bych bydlet v centru.",
+"f"
+],
+"XBbvn0ih": [
+"Chtěla bych se objednat.",
+"f"
+],
+"XBgt7o8": [
+"Chtěl bych se objednat.",
+"m"
+],
+"XBh50t5r": [
+"Jsem spokojená. Mám krásný život.",
+"f"
+],
+"XBorz16b": [
+"Chtěl bych bydlet na vesnici.",
+"m"
+],
+"L16-22": [
+"Ty boty se mi nelíbí.",
+"f"
+],
+"L19-1": [
+"Buď zticha!",
+"f"
+],
+"L19-10": [
+"Pospěš si!",
+"f"
+],
+"L19-12": [
+"Brzy se uzdrav!",
+"f"
+],
+"L19-14": [
+"Ukliď si pokoj!",
+"f"
+],
+"L19-16": [
+"Jdi spát!",
+"f"
+],
+"L19-3": [
+"Pojď dál!",
+"f"
+],
+"L19-5": [
+"Nech toho!",
+"f"
+],
+"L19-7": [
+"Nedělej si starosti!",
+"f"
+],
+"L19-9": [
+"Neruš mě!",
+"f"
+],
+"SL1-21": [
+"Ona je herečka a on je herec.",
+"f"
+],
+"SL1-22": [
+"Prodavač mluví anglicky.",
+"m"
+],
+"SL1-5": [
+"Ne, já nejsem Petra.",
+"f"
+],
+"SL12-10": [
+"Kdo vynese odpadky?",
+"f"
+],
+"SL12-12": [
+"Nezapomeň zalít kytky!",
+"f"
+],
+"SL13-4": [
+"Honzo, buď zdvořilý!",
+"f"
+],
+"SL16-7": [
+"Je zima, vezmi si šálu.",
+"f"
+],
+"SL19-0": [
+"Honzo, buď hodný na babičku!",
+"f"
+],
+"SL19-2": [
+"Pojďte dál, prosím.",
+"f"
+],
+"SL19-5": [
+"Neplač, maminka hned přijde.",
+"m"
+],
+"SL19-6": [
+"Pospěš si, autobus už jede!",
+"f"
+],
+"SL2-21": [
+"Je mi čtyřicet let.",
+"m"
+],
+"SL9-2": [
+"Otevřete ústa, prosím.",
+"m"
+],
+"GR19-6": [
+"Jdi spát!",
+"f"
+],
+"P15-1": [
+"Líbí se mi ta bunda.",
+"f"
+],
+"P15-3": [
+"Líbí se mi ty boty.",
+"f"
+],
+"P15-5": [
+"Líbí se mi ty šaty.",
+"f"
+],
+"P15-7": [
+"Líbí se mi ta šála.",
+"f"
+],
+"QA22-a0": [
+"Umyj si ruce!",
+"f"
 ]
 }
