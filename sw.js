@@ -1,11 +1,16 @@
-// Čeština obrazem: offline support. The app files come from the cache at once and are refreshed in the background;
-// photos and fonts are kept after the first view so they also work offline.
-// Version 27 (12. 11. 2026) — must match APP_VER in index.html.
-const APP = 'cz-app-v33-2';
-const CORE = ['./', './index.html', './speak-audio.js', './extra-audio.js', './book-audio.js', './book-audio2.js', './fix-audio.js', './pics-data.js', './pics-data2.js', './avatars-data.js','./icons-data.js','./banners-data.js', './manifest.webmanifest', './icon-v2-192.png', './icon-v2-512.png'];
+// Čeština obrazem: offline support.
+// v33.3: every data file has its own version stamp (?v=…), so the page and its data files always match.
+// The new version is installed only when ALL files arrived; unchanged big files are copied from the old cache, not downloaded again.
+const APP = 'cz-app-v33-3';
+const FILES = {'speak-audio.js':'1','extra-audio.js':'1','book-audio.js':'1','book-audio2.js':'1','fix-audio.js':'32.6','pics-data.js':'32.2','pics-data2.js':'32.4','avatars-data.js':'32.6','icons-data.js':'33.1','banners-data.js':'33.1'};
+const CORE = ['./index.html', './manifest.webmanifest', './icon-v2-192.png', './icon-v2-512.png', ...Object.entries(FILES).map(([f,v]) => `./${f}?v=${v}`)];
 self.addEventListener('install', e => {
-  // fetch each file fresh (not from the browser's short-term cache); a missing file must not block the update
-  e.waitUntil(caches.open(APP).then(c => Promise.all(CORE.map(u => fetch(new Request(u, { cache: 'reload' })).then(r => r.ok && c.put(u, r)).catch(() => null)))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(APP).then(c => Promise.all(CORE.map(async u => {
+    if (!u.endsWith('.html') && u.includes('?v=')) { const old = await caches.match(u) || (u.endsWith('?v=1') ? await caches.match(u.split('?')[0], { ignoreSearch: true }) : null); if (old) { await c.put(u, old); return; } }
+    const r = await fetch(new Request(u, { cache: 'reload' }));
+    if (!r.ok) throw new Error('missing ' + u);
+    await c.put(u, r);
+  }))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
@@ -17,10 +22,20 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin === location.origin) {
+    // the page itself: newest from the internet first (4 s), the saved copy when offline
+    if (req.mode === 'navigate' || /\/(index\.html)?$/.test(url.pathname)) {
+      e.respondWith(caches.open(APP).then(async c => {
+        const net = fetch(new Request(url.origin + url.pathname, { cache: 'no-cache' })).then(res => { if (res.ok) c.put('./index.html', res.clone()); return res.ok ? res : null; }).catch(() => null);
+        const quick = await Promise.race([net, new Promise(r => setTimeout(() => r(null), 4000))]);
+        return quick || await c.match('./index.html') || await net || new Response('Offline', { status: 503 });
+      }));
+      return;
+    }
+    // data files: the exact version the page asks for
     e.respondWith(caches.open(APP).then(async c => {
-      const hit = await c.match(req, { ignoreSearch: true }) || (req.mode === 'navigate' ? await c.match('./index.html') : null);
-      const net = fetch(new Request(url.href, { cache: 'no-cache', credentials: 'same-origin' })).then(res => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => null);
-      return hit || (await net) || new Response('Offline', { status: 503 });
+      const hit = await c.match(req) || await caches.match(req);
+      if (hit) return hit;
+      try { const res = await fetch(req); if (res.ok) c.put(req, res.clone()); return res; } catch (err) { return new Response('Offline', { status: 503 }); }
     }));
     return;
   }
