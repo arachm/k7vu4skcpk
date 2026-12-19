@@ -7893,7 +7893,7 @@ function vGuide(){
   ${T.map(([e,t,en])=>`<div class="gitem">${ico(e,34)}<div><b>${t}</b><span class="en">${en}</span></div></div>`).join('')}
   <button class="cta alt" data-a="introagain" style="margin-top:12px">${bl('▶️','Spustit úvod znovu')}</button>`;
 }
-const APP_VER='33.1', APP_DATE='18. 12. 2026';
+const APP_VER='33.2', APP_DATE='18. 12. 2026';
 function vProfile(){
   const L=learnedAll().length, sk=streakNow(), vis=TOWNS.slice(1).filter(townDone).length;
   return `<div class="phero"><span class="pav">${chr(samId(),'happy',84)}</span><div><b>Sam</b><span>${esc(curTown().n)} · ${plW(L)}</span></div></div>
@@ -8288,6 +8288,58 @@ svg.ln{display:inline-block;flex:none;vertical-align:middle;color:var(--acc)}
 `; document.head.appendChild(st);
 })();
 /*V331END*/
+</script>
+<script>/*V332START*/
+/* ===== v33.2: white icons on coloured buttons, clear pictures from Gemini word pictures, fair "remember" questions ===== */
+(function(){
+const wc=t=>String(t||'').trim().split(/\s+/).filter(Boolean).length;
+const kindOf=t=>{ t=String(t||'').trim(); const n=wc(t); if(n<=1) return /[.?!…]$/.test(t)?'s':'w'; if(/[.?!…]$/.test(t)||/^[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]/.test(t)) return 's'; return 'p'; };
+const isSent=t=>kindOf(t)==='s';
+const okItem=it=>it&&it.cz&&!it.std&&!/^(HC|HS)/.test(it.id||'');
+/* --- 1. Gemini word picture for an emoji (only when that emoji means one thing) --- */
+let E2P=null;
+const e2p=()=>{ if(E2P) return E2P; E2P={}; const PS=window.PICS||{}, seen={};
+  try{ Object.values(BYID).forEach(it=>{ if(!it||!it.img||!PS[it.id]) return; const im=it.img; if(/^[@#=&]/.test(im)||graphemes(im)!==1) return; const k=ekey(im); (seen[k]=seen[k]||new Set()).add(norm(it.cz)); if(!E2P[k]||wc(it.cz)<wc(E2P[k].cz)) E2P[k]={u:PS[it.id],cz:it.cz}; }); }catch(e){}
+  Object.keys(E2P).forEach(k=>{ if(seen[k].size>1) delete E2P[k]; }); return E2P; };
+const _pic=pic;
+pic=function(x,base=64){ try{
+  if(x&&x.img&&!(P.settings&&P.settings.emojipics)&&!picFor32(x)){ const im=String(x.img).split(';')[0];
+    if(!/^[@#=&]/.test(im)){ const gs=gsplit(im); const M=e2p(); if(gs.length>=1&&gs.length<=3&&gs.every(g=>M[ekey(g)])){
+      const s=Math.round(base*1.45);
+      if(gs.length===1) return `<span class="gpic32" style="width:${s}px;height:${s}px"><img src="${M[ekey(gs[0])].u}" alt="" draggable="false"></span>`;
+      const w=Math.round(s*(gs.length===2?.62:.5));
+      return `<span class="gpic32 gcm332 n${gs.length}" style="width:${s}px;height:${s}px">${gs.map((g,i)=>`<img src="${M[ekey(g)].u}" alt="" draggable="false" style="width:${w}px;height:${w}px">`).join('')}</span>`; } } }
+  }catch(e){} return _pic.apply(this,arguments); };
+/* --- 2. answer choices of the same kind: a sentence among sentences, a word among words --- */
+const uNum=u=>{ const m=/^L(\d+)/.exec(u||''); return m?+m[1]:99; };
+function sameKind(ans,img,have,n,unit){ const want=kindOf(ans), lim=uNum(unit||curUnit)||99, L=ans.length, used=new Set([norm(ans),...have.map(norm)]), ik=new Set([imgKey({img})]);
+  const pool=[]; try{ Object.values(BYID).forEach(it=>{ if(!okItem(it)||kindOf(it.cz)!==want||used.has(norm(it.cz))) return; if(uNum(it.unit)>lim) return; if(it.img&&ik.has(imgKey(it))) return; pool.push(it); }); }catch(e){}
+  pool.sort((a,b)=>Math.abs(a.cz.length-L)-Math.abs(b.cz.length-L)); const top=shuffle(pool.slice(0,Math.max(12,n*4))); const out=[];
+  for(const it of top){ if(out.length>=n) break; const k=norm(it.cz); if(used.has(k)) continue; used.add(k); out.push(it.cz); } return out; }
+const _opts=options;
+options=function(target,pool,n=4){ const o=_opts.apply(this,arguments); try{ if(!target||!target.cz) return o; const want=kindOf(target.cz); const bad=o.filter(x=>x!==target&&(kindOf(x.cz)!==want||!okItem(x))); if(!bad.length) return o;
+    const good=o.filter(x=>x===target||(kindOf(x.cz)===want&&okItem(x))), used=new Set(good.map(x=>norm(x.cz))), ik=new Set(good.map(imgKey)), lim=uNum(target.unit);
+    const cand=shuffle(Object.values(BYID).filter(it=>okItem(it)&&it.img&&kindOf(it.cz)===want&&uNum(it.unit)<=lim&&!used.has(norm(it.cz))&&!ik.has(imgKey(it))&&withImg(it)));
+    for(const c of cand){ if(good.length>=o.length) break; if(ik.has(imgKey(c))||used.has(norm(c.cz))) continue; ik.add(imgKey(c)); used.add(norm(c.cz)); good.push(c); }
+    return good.length>=Math.min(3,o.length)?shuffle(good):o; }catch(e){ return o; } };
+/* --- 3. "Do you remember?" cards: today's picture + fair choices --- */
+const _rec=recallSteps;
+recallSteps=function(kind,q){ const out=_rec.apply(this,arguments); try{ out.forEach(e=>{ if(!e||!e.recall) return;
+    const cur=(e.item&&BYID[e.item.id])||Object.values(BYID).find(it=>it&&e.item&&it.cz===e.item.cz);
+    if(cur&&cur.img){ e.item={...e.item,img:cur.img}; e.img=cur.img; }
+    const ans=e.ans, others=e.opts.filter(o=>o!==ans), want=kindOf(ans);
+    if(others.some(o=>kindOf(o)!==want)){ const keep=others.filter(o=>kindOf(o)===want); const add=sameKind(ans,e.item.img,keep,2-keep.length,cur&&cur.unit); const opts=[ans,...keep,...add].slice(0,3); if(opts.length>=3) e.opts=shuffle(opts); }
+    if(want==='s'){ e.q='Která věta sedí k obrázku?'; e.qen='Which sentence fits the picture?'; e.te='A sentence from an earlier lesson.'; } else if(want==='p'){ e.q='Co to je?'; e.qen='What is it?'; e.te='A phrase from an earlier lesson.'; }
+  }); }catch(err){} return out; };
+const st=document.createElement('style'); st.id='v332'; st.textContent=`
+.mic svg.ln,.imic svg.ln,.lbig svg.ln,.lpgo svg.ln,.cdrow.on .cdpl svg.ln,.spkban button svg.ln,.trow .send svg.ln,.helpb.on svg.ln,#swb.go svg.ln,.chk svg.ln,.memc svg.ln,.lpn.done .lpi svg.ln,.part.done .pn svg.ln,.part.next .pn svg.ln,.cta.acc svg.ln,.cta.okc svg.ln,#ov23 .cta svg.ln,.nbadge.go svg.ln{color:#fff!important}
+.gcm332{display:inline-flex!important;align-items:center;justify-content:center}
+.gcm332 img{position:static!important;object-fit:contain;border-radius:18%;background:#fff}
+.gcm332.n2 img+img{margin-left:-6%}
+.gcm332.n3{flex-wrap:wrap;align-content:center}
+`; document.head.appendChild(st);
+})();
+/*V332END*/
 </script>
 </body>
 </html>
