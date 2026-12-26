@@ -3572,7 +3572,7 @@ function lpNodes(uid){
   add('over','over','📖','Přehled lekce','Summary: what you will learn in this lesson','Cíle, rozhovor, slova, gramatika',()=>startOverview(uid));
   const np=u.parts.length, mid=np>4?Math.ceil(np/2):0;
   u.parts.forEach((p,i)=>{
-    add('words','w'+i,'🃏',`Slovíčka ${i+1}`,`New words ${i+1}: learn them, then use them`,p.slice(0,3).map(x=>x.cz).join(', ')+(p.length>3?'…':''),()=>{curUnit=uid;startPart(uid,i);});
+    add('words','w'+i,'🃏',`Slovíčka ${i+1}`,`New words ${i+1}: learn them, then use them`,p.slice(0,3).map(x=>x.cz.replace(/\.$/,'')).join(' · ')+(p.length>3?' …':''),()=>{curUnit=uid;startPart(uid,i);});
     if(mid&&i===mid-1) add('words','r0','🔁','Krátké opakování','Short review of the words so far','Slova z této lekce',()=>startMiniReview(uid,'r0'));
   });
   add('words','r1','🔁','Opakování slov','Review: all words of the lesson, plus older words that are due','Slova a věty',()=>startMiniReview(uid,'r1'));
@@ -7898,7 +7898,7 @@ function vGuide(){
   ${T.map(([e,t,en])=>`<div class="gitem">${ico(e,34)}<div><b>${t}</b><span class="en">${en}</span></div></div>`).join('')}
   <button class="cta alt" data-a="introagain" style="margin-top:12px">${bl('▶️','Spustit úvod znovu')}</button>`;
 }
-const APP_VER='34.6', APP_DATE='26. 12. 2026';
+const APP_VER='34.7', APP_DATE='26. 12. 2026';
 function vProfile(){
   const L=learnedAll().length, sk=streakNow(), vis=TOWNS.slice(1).filter(townDone).length;
   return `<div class="phero"><span class="pav">${chr(samId(),'happy',84)}</span><div><b>Sam</b><span>${esc(curTown().n)} · ${plW(L)}</span></div></div>
@@ -8941,5 +8941,59 @@ function heal46(){ if(!S||!Array.isArray(S.queue)) return; const bad=e=>!e||empt
 try{ if(window.SNAPRAW&&S&&S.resumed){ clearTimeout(snapT); localStorage.setItem(SNAPK,window.SNAPRAW); S=null; view='home'; if(snapLoad()) heal46(); render(); } }catch(e){} window.SNAPRAW=null;
 
 /*V346END*/</script>
+<style id="v347">/* v34.7: checked against the UX rules of ui-ux-pro-max (touch size, contrast, text size, no jumping page) */
+:root{--ph:#6B7090}[data-theme=dark]{--ph:#9094AE}
+/* 1 text under 12px is hard to read on a phone */
+#app .bnav .bl{font-size:12.5px;letter-spacing:0}
+.clab,#app .clab{font-size:12.5px}.rs34 small{font-size:12.5px}
+#app .pstats span,.logo span{font-size:12px}
+/* 2 every button is easy to hit */
+.sbar .helpb,.tstats .helpb{width:44px;height:44px}
+#app .ghost,.foot .ghost{min-height:44px}
+.nospk{min-height:44px;padding:8px 16px}
+.seg2 button,.seg2.sm button{min-height:44px}
+.keys{gap:8px 4px}.key{flex:0 0 calc(12.5% - 4px);min-width:0;max-width:46px;padding:0;height:48px;font-size:20px}
+.st.gl{min-height:44px}
+#app .vopt{min-height:44px}#app .vopt input{width:22px;height:22px}
+#app input[type=range]{height:44px;margin:0}
+/* 3 the green result sheet has its own place, so the page does not jump */
+.ex.thumb,#app.has-toast .ex.thumb{min-height:calc(100dvh - 300px);position:relative}
+.ex.thumb>.ans+.why:last-child{position:absolute;top:100%;left:0;right:0;margin:8px 0 0}
+#app .qaplay .cta:first-child{padding-top:6px;padding-bottom:6px}
+/* 4 listening: play button and its question belong together */
+.ex.thumb>.qaplay{margin-top:auto;margin-bottom:0}
+.ex.thumb>.qaplay~.qaq{margin:16px 0 14px;font-size:19px}
+.ex.thumb>.qaplay~.ans{margin-top:auto}
+#app .qaplay{gap:10px}#app .qaplay .cta{min-height:60px;border-radius:24px}
+#app:not(.has-toast) .ex.thumb>.qaplay .cta:first-child{background:var(--gacc,var(--acc));color:#fff}
+#app:not(.has-toast) .ex.thumb>.qaplay .cta:first-child svg{color:#fff;stroke:#fff}
+/* 5 the page fades out behind the bottom menu */
+#app.has-nav::after{content:'';position:fixed;left:0;right:0;bottom:0;height:calc(108px + env(safe-area-inset-bottom));z-index:7;pointer-events:none;background:linear-gradient(to top,var(--bg) 0,var(--bg) 58%,transparent)}
+/* 6 keyboard focus is visible */
+#app :focus-visible,#ov23 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.ex,.toast,.sheet{animation:none!important}}
+/* 7 the "save online" card: text gets the full width, the button its own line */
+#app .acn{display:grid;grid-template-columns:36px 1fr 44px;gap:4px 12px;align-items:start;padding:14px 6px 14px 16px}
+#app .acn>span{grid-column:2;grid-row:1;padding-top:2px}#app .acn>:first-child{grid-column:1;grid-row:1;margin-top:4px}
+#app .acn .x{grid-column:3;grid-row:1;width:44px;height:44px;margin:-6px 0 0}
+#app .acn .cta{grid-column:2;grid-row:2;justify-self:start;min-height:44px;margin:8px 0 0;padding:0 24px}
+#app .tstats .st.gl{min-height:44px}
+/* 8 green text dark enough to read */
+:root:not([data-theme=dark]){--ok:#15803D}
+:root:not([data-theme=dark]){--ph:#656A89}
+/* 9 narrow phones (360) */
+@media (max-width:380px){#app .tsr{gap:6px}#app .tstats .st{padding-left:4px;padding-right:4px}.ex.thumb>.task{margin-bottom:12px}}
+</style>
+<script>/*V347START*/
+/* ============ v34.7 ============ */
+/* a short vibration tells the hand what the eye sees: one tap = right, two = wrong. Can be turned off in Me. */
+const H47=new WeakMap(); const hapOn=()=>P.settings.hap!==false;
+function hap47(){ if(view!=='session'||!S) return; const e=cur(); if(!e) return; const n=(e.wrong&&e.wrong.size||0)+(e.tries||0), d=!!e.done, o=H47.get(e); H47.set(e,{n,d}); if(!o||!hapOn()||!navigator.vibrate) return;
+  try{ if(d&&!o.d&&e.ok!==false&&n===o.n) navigator.vibrate(18); else if(n>o.n) navigator.vibrate([28,60,28]); }catch(z){} }
+const _r47=render; render=function(){ _r47.apply(this,arguments); try{ hap47(); if(view==='settings'&&navigator.vibrate){ const f=[...app.querySelectorAll('.fold42')].find(d=>/After a correct answer/.test(d.querySelector('summary').textContent)); const b=f&&f.querySelector('.sb42');
+    if(b&&!b.querySelector('[data-c=hap]')) b.insertAdjacentHTML('beforeend',`<p class="note" style="text-align:left;margin:16px 0 8px"><b>Vibration</b>: a short one for right, a double one for wrong.</p><div class="themepick"><label><input type="radio" name="hap" data-c="hap" value="1" ${hapOn()?'checked':''}><span>On</span></label><label><input type="radio" name="hap" data-c="hap" value="0" ${hapOn()?'':'checked'}><span>Off</span></label></div>`); } }catch(z){} };
+document.addEventListener('change',e=>{ if(e.target&&e.target.dataset&&e.target.dataset.c==='hap'){ P.settings.hap=e.target.value==='1'; dirty(); try{ hapOn()&&navigator.vibrate&&navigator.vibrate(18); }catch(z){} } });
+
+/*V347END*/</script>
 </body>
 </html>
