@@ -1,7 +1,7 @@
 // Čeština obrazem: offline support.
 // v33.3: every data file has its own version stamp (?v=…), so the page and its data files always match.
 // The new version is installed only when ALL files arrived; unchanged big files are copied from the old cache, not downloaded again.
-const APP = 'cz-app-v34-5';
+const APP = 'cz-app-v34-6';
 const FILES = {'speak-audio.js':'1','extra-audio.js':'1','book-audio.js':'1','book-audio2.js':'1','fix-audio.js':'32.6','real-audio.js':'34.1','pics-data3.js':'34.5','pics-data.js':'32.2','pics-data2.js':'32.4','avatars-data.js':'32.6','icons-data.js':'33.1','banners-data.js':'33.1'};
 const CORE = ['./index.html', './manifest.webmanifest', './icon-v2-192.png', './icon-v2-512.png', ...Object.entries(FILES).map(([f,v]) => `./${f}?v=${v}`)];
 self.addEventListener('install', e => {
