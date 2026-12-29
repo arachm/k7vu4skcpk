@@ -7904,7 +7904,7 @@ function vGuide(){
   ${T.map(([e,t,en])=>`<div class="gitem">${ico(e,34)}<div><b>${t}</b><span class="en">${en}</span></div></div>`).join('')}
   <button class="cta alt" data-a="introagain" style="margin-top:12px">${bl('▶️','Spustit úvod znovu')}</button>`;
 }
-const APP_VER='36.1', APP_DATE='27. 12. 2026';
+const APP_VER='36.2', APP_DATE='27. 12. 2026';
 function vProfile(){
   const L=learnedAll().length, sk=streakNow(), vis=TOWNS.slice(1).filter(townDone).length;
   return `<div class="phero"><span class="pav">${chr(samId(),'happy',84)}</span><div><b>Sam</b><span>${esc(curTown().n)} · ${plW(L)}</span></div></div>
@@ -9213,7 +9213,34 @@ const _vs52=vSession; vSession=function(){ let h=_vs52.apply(this,arguments); tr
 if(S&&view==='session') render();
 
 /*V352END*/</script>
-<style id="v360">/* ============ v36.0: every exercise is exactly one screen ============
+<style id="v360">.nb62{white-space:nowrap}
+.d62{background:var(--card);border-radius:14px;padding:14px 14px 13px;display:flex;flex-direction:column;gap:10px;text-align:left;font-size:15.5px;line-height:1.42;color:var(--ink)}
+.d62>*{margin:0!important}
+.d62 h3{font:800 20px/1.2 var(--hd,inherit);color:var(--ink)}
+.d62 .cz62,.ms62 .cz62{font-weight:750;font-style:normal}
+.en62{font-style:normal;color:var(--ok,#1F7A3D);font-weight:850}
+html[data-theme=dark] .en62{color:#7FD69B}
+.d62 .tb62{overflow-x:auto;border-radius:10px;border:1px solid var(--line);scrollbar-width:none}
+.d62 table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.28}
+.d62 th{font-size:12.5px;font-weight:750;text-align:left;padding:6px 9px;background:var(--soft,rgba(128,128,140,.12));color:var(--mute)}
+.d62 td{padding:6px 9px;border-top:1px solid var(--line);vertical-align:middle}
+.d62 td.h{color:var(--ink)}
+.d62 table.c5 td,.d62 table.c5 th{padding-left:6px;padding-right:4px;font-size:13.5px}.d62 table.c5 th{font-size:12px}
+.tip62{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border-radius:10px;background:var(--tip,rgba(233,162,59,.16))}.tip62>span:first-child,.tip62>img{flex:none}
+.ls62{display:flex;flex-direction:column;gap:6px}
+.ls62 button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;border:1px solid var(--line);background:none;border-radius:10px;padding:7px 10px;min-height:44px;font:inherit;color:inherit}
+.ls62 button>span{flex:1;min-width:0;display:flex;flex-direction:column}.ls62 b{font-size:15.5px;line-height:1.25}.ls62 small{font-size:13.5px;line-height:1.25;color:var(--mute)}.ls62 i{color:var(--blue);flex:none}
+.ms62{display:flex;flex-direction:column}
+.ms62>div{display:grid;grid-template-columns:18px 1fr;column-gap:7px;padding:7px 0;border-top:1px solid var(--line)}.ms62>div:first-child{border-top:0;padding-top:0}
+.ms62 s{grid-column:2;text-decoration:none;color:var(--mute);position:relative}.ms62 s::before{content:"✗";position:absolute;left:-24px;color:#C0392B;font-weight:800}
+.ms62 b{grid-column:2;position:relative;font-weight:800;color:var(--ink)}.ms62 b::before{content:"✓";position:absolute;left:-24px;color:var(--ok,#1F7A3D)}
+.ms62 small{grid-column:2;font-size:13.5px;line-height:1.3;color:var(--mute)}
+#app[data-lv="1"] .d62{font-size:14.8px;line-height:1.36;gap:8px;padding:11px 12px}#app[data-lv="1"] .d62 h3{font-size:18.5px}#app[data-lv="1"] .d62 table{font-size:14px}#app[data-lv="1"] .d62 td,#app[data-lv="1"] .d62 th{padding-top:4.5px;padding-bottom:4.5px}#app[data-lv="1"] .ms62>div{padding:5px 0}
+#app[data-lv="2"] .d62{font-size:14.2px;line-height:1.32;gap:7px;padding:10px 11px}#app[data-lv="2"] .d62 h3{font-size:17.5px}#app[data-lv="2"] .d62 table{font-size:13.6px;line-height:1.22}#app[data-lv="2"] .d62 td,#app[data-lv="2"] .d62 th{padding-top:3.5px;padding-bottom:3.5px}#app[data-lv="2"] .ms62>div{padding:4px 0}#app[data-lv="2"] .ls62 button{padding:4px 10px}
+.rd62{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-radius:14px;background:var(--card);padding:11px 14px;font:inherit;color:var(--ink)}.rd62>span:last-child{display:flex;flex-direction:column}.rd62 small{color:var(--mute);font-size:13.5px}
+.nt62{display:block;text-align:left}
+
+/* ============ v36.0: every exercise is exactly one screen ============
    "html #app.one60.one60.one60" = the lesson page. Height = what you can see (also with the keyboard open). The picture takes the space that is left. */
 html.one60,html.one60 body{overflow:hidden!important;height:100%;overscroll-behavior:none}
 html #app.one60.one60.one60{--pt:25px;--av:54px;--g:12px;--op:50px;--of:18px;--pmin:128px;--pmax:210px;--ab:52px;--mic:80px;--ph:18px;--foot:76px;
@@ -9522,6 +9549,285 @@ async function end61(id,b64){ if(END61[id]!==undefined||!b64) return; END61[id]=
 function soft61(){ clearInterval(watch61); const id=player.dataset.id; try{ player.volume=1; }catch(e){} watch61=setInterval(()=>{ if(player.dataset.id!==id||player.ended||player.paused){ clearInterval(watch61); return; } const e=END61[id]; if(!e) return; const over=player.currentTime-(e+.07); if(over<0) return; if(over<.09*(player.playbackRate||1)&&player.duration-player.currentTime>.02){ try{ player.volume=Math.max(0,1-over/.08); }catch(z){} return; } clearInterval(watch61); player.pause(); try{ player.volume=1; }catch(z){} player.dispatchEvent(new Event('ended')); },16); }
 player.addEventListener('playing',soft61);
 const _say61=say; say=function(text,slow,idOver,onEnd){ _say61(text,slow,idOver,onEnd); try{ const id=player.dataset.id; if(id&&typeof AUDIO_DATA!=='undefined'&&AUDIO_DATA[id]) end61(id,AUDIO_DATA[id]); }catch(e){} };
+
+/* ============ v36.2: real explanations for the grammar of Lessons 1–12 ============
+   {…} = Czech, *…* = the ending to look at. h = heading, b = blocks: text, t table, l sentences to hear, x mistakes, n tip. q = check question. */
+const DEEP={
+G1:[
+{h:'Who? The little words',b:[{t:[['','one','more'],['1','{já} I','{my} we'],['2','{ty} you','{vy} you'],['3','{on, ona, ono} he, she, it','{oni} they']]},
+ 'Czech has two words for “you”. {Ty} is for friends, family and children. {Vy} is for more people, and also for one person you should be polite to: a stranger, a doctor, a shop assistant, your boss.',
+ {n:'Not sure? Start with {vy}. The older or more senior person offers {ty}.'}]},
+{h:'The six forms',b:[{t:[['','být','no'],['já','{jsem}','{nejsem}'],['ty','{jsi}','{nejsi}'],['on, ona','{je}','{není}'],['my','{jsme}','{nejsme}'],['vy','{jste}','{nejste}'],['oni','{jsou}','{nejsou}']]},
+ 'The form already says who, so you normally leave the little word out. {Jsem doma.} is a complete sentence. You add {já} only for contrast.',{l:[['Já jsem z Anglie a ona je z Česka.','I’m from England and she’s from the Czech Republic.']]}]},
+{q:'You talk to your boss, Mrs Dvořáková. What do you say?',o:['Vy jste v práci?','Ty jsi v práci?','Vy jsi v práci?'],a:'Vy jste v práci?',y:'Polite = {vy}, and {vy} always takes {jste}, even for one person.'},
+{h:'Saying no',b:['Put {ne} in front of the verb and write it together: {nejsem, nejsi, nejsme}. One form breaks the rule: {je} becomes {není}.',
+ 'A short answer repeats the verb, not only “yes” or “no”.',{l:[['Jste student? – Ano, jsem.','Are you a student? – Yes, I am.'],['Jste z Prahy? – Ne, nejsem.','Are you from Prague? – No, I’m not.']]},
+ {n:'Two negatives are correct in Czech: {Nikdo není doma.} Nobody is at home.'}]},
+{h:'What comes after být',b:[{t:[['what','example'],['job (no “a”)','{Jsem student.}'],['place','{Jsem v práci.}'],['what someone is like','{Petr je unavený. Eva je unavená.}'],['weather (no “it”)','{Je zima.} It is cold.']]},
+ 'A man and a woman often use different words for the same job: {student – studentka}, {učitel – učitelka}, {doktor – doktorka}.']},
+{h:'Calling someone',b:['When you call or address a person, the name changes. You will hear it every day.',{t:[['name','you say'],['Petr','{Petř*e*!}'],['Tomáš','{Tomáš*i*!}'],['Honza, Jana, Eva','{Honz*o*! Jan*o*! Ev*o*!}'],['Marie','{Marie!} (no change)'],['pan Novák','{pan*e* Novák*u*!}'],['paní Nováková','{paní Nováková!} (no change)'],['pan doktor','{pan*e* doktor*e*!}']]}]},
+{q:'Petr is not at home. Which sentence is right?',o:['Petr není doma.','Petr neje doma.','Petr nejsou doma.'],a:'Petr není doma.',y:'{je} is the only form with its own negative: {není}.'},
+{h:'Typical mistakes',b:[{x:[['Já být student.','Jsem student.','the verb must have a form'],['Vy jsi pan Novák?','Vy jste pan Novák?','vy → jste, always'],['Jsem dobře.','Mám se dobře.','“I’m fine” uses mít, not být'],['Jsem dvacet let.','Je mi dvacet let.','age: “to me is twenty years”']]}]}
+],
+G5:[
+{h:'Why gender matters',b:['Every Czech noun is masculine, feminine or neuter. This is grammar, not biology: a table is “he” and a book is “she”. You need the gender all the time, because everything around the noun copies it.',
+ {t:[['masculine','feminine','neuter'],['{ten} stůl','{ta} kniha','{to} okno'],['{nov*ý*} stůl','{nov*á*} kniha','{nov*é*} okno'],['{můj} stůl','{moje} kniha','{moje} okno'],['stůl {byl}','kniha {byla}','okno {bylo}']]},'So one wrong gender makes four words wrong.']},
+{h:'Look at the last letter',b:[{t:[['the word ends in','gender','examples'],['a consonant','masculine','{dům, byt, telefon}'],['-a','feminine','{škola, káva, kniha}'],['-e, -ě','mostly feminine','{ulice, židle, restaurace}'],['-o','neuter','{auto, kino, město}'],['-í','mostly neuter','{nádraží, náměstí}'],['-um','neuter','{muzeum, centrum}']]},
+ 'This works for most words. Read the next card for the words where it doesn’t.']},
+{q:'Which word is feminine?',o:['restaurace','telefon','město'],a:'restaurace',y:'-e is mostly feminine. A consonant (telefon) is masculine, -o (město) is neuter.'},
+{h:'Exceptions worth knowing',b:[{t:[['these words','are'],['{kolega, táta, turista}','masculine: men, although they end in -a'],['{noc, věc, sůl, krev, postel, tramvaj, kancelář}','feminine, although they end in a consonant'],['words in -ost: {místnost, radost}','feminine (but {most} and {host} are masculine)'],['{moře, slunce, kuře, dítě}','neuter, although they end in -e'],['words in -iště: {letiště, hřiště}','neuter'],['{téma, drama, schéma}','neuter, although they end in -a']]},
+ {n:'Learn a new noun together with {ten}, {ta} or {to}: not “noc” but “ta noc”.'}]},
+{h:'Adjectives: two types',b:[{t:[['','hard type','soft type'],['ten byt','{nov*ý*}','{modern*í*}'],['ta škola','{nov*á*}','{modern*í*}'],['to auto','{nov*é*}','{modern*í*}']]},
+ 'Most adjectives are the hard type: {velký, malý, dobrý, starý}. The soft type has -í for everybody: {moderní, hlavní, první, kvalitní}. The dictionary always shows the masculine form.',
+ {n:'In everyday speech in Bohemia you will hear {novej byt} and {nový auto}. Understand it, but write {nový byt} and {nové auto}.'}]},
+{q:'Kancelář je ___ . (The office is big.)',o:['velká','velký','velké'],a:'velká',y:'{Kancelář} ends in a consonant, but it is one of the feminine exceptions: {ta kancelář}.'},
+{h:'Ten, ta, to and “To je…”',b:['Czech has no “a” and no “the”. {Dům} can be “a house” or “the house”. {Ten, ta, to} point at something we both know: {ten dům} = that house.',
+ 'But the opening {To je…} (This is…) never changes, whatever follows.',{l:[['To je dům.','This is a house.'],['To je moje sestra.','This is my sister.'],['To jsou moje děti.','These are my children.']]}]},
+{h:'Typical mistakes',b:[{x:[['nový škola','nová škola','škola is feminine'],['ta kolega Honza','ten kolega Honza','he is a man'],['ten kancelář','ta kancelář','feminine exception'],['moderná kuchyně','moderní kuchyně','soft type: always -í'],['Ta je moje sestra.','To je moje sestra.','To je… never changes']]}]}
+],
+G2:[
+{h:'One pattern, hundreds of verbs',b:['A Czech verb has six forms, one for each person. The easiest group has a long -á- in every form.',{t:[['','dělat (do, make)'],['já','{děl*ám*}'],['ty','{děl*áš*}'],['on, ona','{děl*á*}'],['my','{děl*áme*}'],['vy','{děl*áte*}'],['oni','{děl*ají*}']]},
+ {n:'The endings -š, -me, -te are the same in almost every Czech verb. Only the vowel in front changes, so you learn them once.'}]},
+{h:'How to make the forms',b:['Take off -at and add -ám, -áš, -á…',{t:[['infinitive','já','meaning'],['hledat','{hledám}','look for'],['čekat','{čekám}','wait'],['snídat','{snídám}','have breakfast'],['poslouchat','{poslouchám}','listen'],['znát','{znám}','know (a person, a place)'],['dívat se','{dívám se}','watch']]},
+ 'Careful: a few common verbs in -at are different: {psát – píšu}, {spát – spím}, {brát – beru}. That is why you learn a verb with its {já} form.']},
+{q:'Oni ___ byt. (They are looking for a flat.)',o:['hledají','hledáme','hledá'],a:'hledají',y:'{oni} has the ending -ají. {hledá} is he or she, {hledáme} is we.'},
+{h:'One present tense',b:['English has “I do” and “I am doing”. Czech has only {dělám}. The situation tells you which one is meant.',{l:[['Co děláš?','What are you doing? / What do you do?']]},
+ 'There is no helping verb “do”. A question has the same words as a statement, only your voice goes up. For “no”, put {ne} in front of the verb.',{l:[['Máš čas?','Do you have time?'],['Nemám čas.','I don’t have time.']]}]},
+{h:'Mít says more than “have”',b:['{Mám, máš, má, máme, máte, mají.} Many things that you “are” in English, you “have” in Czech:',{t:[['Czech','English'],['{Mám hlad.}','I’m hungry.'],['{Mám žízeň.}','I’m thirsty.'],['{Mám strach.}','I’m afraid.'],['{Mám pravdu.}','I’m right.'],['{Mám se dobře.}','I’m fine.'],['{Mám narozeniny.}','It’s my birthday.']]}]},
+{h:'I like it: mít rád × rád',b:[{t:[['you like','use','example'],['a thing, a person','{mít rád} + noun','{Mám rád kávu.}'],['doing something','{rád} + verb','{Rád vařím.}']]},
+ '{Rád} changes with the person: a man says {rád}, a woman {ráda}, more people {rádi}.',{l:[['Mám rád hudbu.','I like music. (a man)'],['Ráda čtu.','I like reading. (a woman)'],['Máme rádi pivo.','We like beer.']]}]},
+{q:'She likes reading.',o:['Ráda čte.','Má ráda číst.','Rád čte.'],a:'Ráda čte.',y:'An activity = {rád / ráda} + a normal verb form, without {mít}.'},
+{h:'Typical mistakes',b:[{x:[['Jsem hlad.','Mám hlad.','Czech “has” hunger'],['Ona hledat byt.','Ona hledá byt.','the verb needs its form'],['Oni děláme.','Oni dělají.','-me is only for my'],['Mám rád vařit.','Rád vařím.','an activity: rád + verb'],['Psám e-mail.','Píšu e-mail.','psát is irregular']]}]}
+],
+G8:[
+{h:'What is a case?',b:['English shows who does what with word order. Czech shows it with the ending of the noun. There are seven sets of endings, called cases.',{t:[['case','sentence'],['1st (dictionary form)','{Praha je krásná.}'],['6th (after v, na, o)','{Bydlím v Praz*e*.}']]},
+ 'The 6th case never stands alone. It always follows a small word, most often {v} (in), {na} (on, at) or {o} (about). Start with the question {Kde?} – Where?']},
+{h:'V or na?',b:[{t:[['v = inside, towns, countries','na = on, open places, events'],['{v domě, v bance}','{na stole, na ulici}'],['{v Praze, v Česku}','{na náměstí, na nádraží}'],['{v práci, v obchodě}','{na poště, na univerzitě}'],['{v parku, v lese}','{na koncertě, na dovolené}']]},
+ 'The logic helps, but not always: the post office, the university and the airport take {na}. Learn the place together with its word.',{n:'{Ve} instead of {v} only makes it easier to say: {ve škole, ve městě, ve vlaku}.'}]},
+{q:'Jsem ___ poště. (I’m at the post office.)',o:['na','v','ve'],a:'na',y:'{Pošta} is one of the places with {na}, although you are inside.'},
+{h:'Feminine endings',b:[{t:[['1st case','ending','6th case'],['kavárna, škola','-a → -ě / -e','{v kavárn*ě*, ve škol*e*}'],['restaurace, ulice','-e → -i','{v restaurac*i*, na ulic*i*}'],['kancelář, místnost','+ -i','{v kancelář*i*, v místnost*i*}']]},
+ 'Before -ě / -e some consonants change. It is always the same five:',{t:[['k → c','h → z','g → z','ch → š','r → ř'],['banka','Praha','Olga','střecha','sestra'],['{v ban*c*e}','{v Pra*z*e}','{o Ol*z*e}','{na stře*š*e}','{o sest*ř*e}']]}]},
+{h:'Masculine and neuter endings',b:[{t:[['when','ending','examples'],['newer and foreign words','-u','{v hotel*u*, v klub*u*}'],['after k, h, ch, g','-u','{v park*u*, v Česk*u*}'],['many short common words','-ě / -e','{na stol*e*, v les*e*, v kin*ě*, v aut*ě*}'],['soft words (pokoj, moře)','-i','{v pokoj*i*, v moř*i*}'],['words in -í','no change','{na nádraží}'],['people','-ovi','{o bratr*ovi*}']]},
+ {n:'Not sure about a thing? Say -u. For many words both are correct, and people will always understand you.'}]},
+{q:'Pracuju v ___ . (I work in a bank.)',o:['bance','banke','banka'],a:'bance',y:'-a becomes -e, and {k} before it changes to {c}: {banka → v bance}.'},
+{h:'Where are you × where are you going',b:['Czech asks two different questions. {Kde?} = you are there. {Kam?} = you are on the way.',{t:[['Kde? Jsem…','Kam? Jdu…'],['{doma}','{domů}'],['{tady}','{sem}'],['{tam}','{tam}'],['{nahoře / dole}','{nahoru / dolů}'],['{vpravo / vlevo}','{doprava / doleva}'],['{v Praze, ve škole}','{do Prahy, do školy}'],['{na poště}','{na poštu}']]},'For now, remember the right column as phrases. The rules come in Lessons 8 and 10.']},
+{h:'Typical mistakes',b:[{x:[['Bydlím v Praha.','Bydlím v Praze.','after v the ending changes'],['Jsem v poště.','Jsem na poště.','pošta takes na'],['Jsem domů.','Jsem doma.','kde? = doma'],['Jdu ve škole.','Jdu do školy.','going = kam?'],['Mluvíme o film.','Mluvíme o filmu.','o + 6th case']]}]}
+],
+G6:[
+{h:'Who sees whom?',b:['The 4th case marks the person or thing that the verb acts on: what you have, want, see, buy, eat, look for.',{l:[['Petr vidí Evu.','Petr sees Eva.'],['Evu vidí Petr.','Petr sees Eva. (the same!)']]},
+ 'In English you must keep the order. In Czech the ending -u shows that Eva is the one who is seen, wherever she stands. The question for it is {Koho? Co?} – Whom? What?']},
+{h:'Good news: only two groups change',b:[{t:[['1st case','4th case','rule'],['káva, voda','{káv*u*, vod*u*}','feminine -a → -u'],['rýže, večeře','{rýž*i*, večeř*i*}','feminine -e → -i'],['bratr, pan','{bratr*a*, pan*a*}','living masculine + -a'],['lékař, učitel','{lékař*e*, učitel*e*}','living, soft ending + -e'],['čaj, dům, byt','{čaj, dům, byt}','things: no change'],['pivo, auto','{pivo, auto}','neuter: no change'],['kancelář, místnost','{kancelář, místnost}','no change']]},
+ {n:'“Living” means people and animals. A tree and a flower are not living in Czech grammar.'}]},
+{q:'Dám si ___ . (I’ll have rice.)',o:['rýži','rýže','rýžu'],a:'rýži',y:'Feminine words in -e change to -i: {rýže → rýži}. Only -a becomes -u.'},
+{h:'People: some surprises',b:[{t:[['1st case','4th case','what happens'],['pes','{psa}','the e disappears'],['otec','{otce}','the e disappears'],['Petr','{Petra}','a man, not the woman Petra!'],['Tomáš','{Tomáše}','soft ending'],['kolega, Honza','{kolegu, Honzu}','men in -a change like káva'],['pan Novák','{pana Nováka}','both words change'],['paní Nováková','{paní Novákovou}','surnames in -ová → -ovou']]}]},
+{h:'The words around it change too',b:[{t:[['','1st case','4th case'],['feminine','ta nová káva','{t*u* nov*ou* káv*u*}'],['living masc.','ten nový kolega','{t*oho* nov*ého* koleg*u*}'],['thing','ten nový dům','no change'],['neuter','to nové auto','no change']]},
+ 'Remember the pair -ou / -ého and you have almost everything. Soft adjectives: {moderní bundu}, but {hlavního doktora}.',{l:[['Mám novou bundu.','I have a new jacket.'],['Znám dobrého doktora.','I know a good doctor.']]}]},
+{q:'Máte velkého ___ ? (Do you have a big dog?)',o:['psa','pes','psu'],a:'psa',y:'A dog is living, so it adds -a, and the {e} disappears: {pes → psa}. The adjective shows it too: {velkého}.'},
+{h:'Me, you, him, her',b:[{t:[['who','4th case','after pro, na…'],['já, ty','{mě, tě}','{pro mě, pro tebe}'],['on','{ho}','{pro něj}'],['ona','{ji}','{pro ni}'],['my, vy','{nás, vás}','{pro nás, pro vás}'],['oni','{je}','{pro ně}']]},
+ 'The short words {mě, tě, ho, ji} like the second place in the sentence.',{l:[['Vidím tě.','I can see you.'],['Znáš ho?','Do you know him?'],['Ta káva je pro ni.','The coffee is for her.']]}]},
+{h:'Prepositions with the 4th case',b:[{t:[['word','meaning','example'],['{pro}','for','{dárek pro mámu}'],['{na}','for (waiting, lunch)','{čekám na autobus}'],['{za}','in (time), for (thanks)','{za hodinu, děkuju za pomoc}'],['{přes}','across, over','{přes ulici}']]},
+ {x:[['Dám si káva.','Dám si kávu.','the thing you have'],['Mám bratr.','Mám bratra.','living: + -a'],['Mám nový psa.','Mám nového psa.','the adjective changes too'],['Čekám autobus.','Čekám na autobus.','čekat always with na']]}]}
+],
+G22:[
+{h:'Whose is it?',b:['The word for “my” agrees with the thing, not with the person who owns it. A man and a woman both say {můj bratr} and {moje sestra}.',{t:[['owner','ten …','ta … / to …'],['já','{můj} byt','{moje} sestra, auto'],['ty','{tvůj} byt','{tvoje} sestra, auto'],['on','{jeho} byt','{jeho} sestra, auto'],['ona','{její} byt','{její} sestra, auto'],['my','{náš} byt','{naše} sestra, auto'],['vy','{váš} byt','{vaše} sestra, auto'],['oni','{jejich} byt','{jejich} sestra, auto']]}]},
+{h:'Three that are easy to mix',b:[{t:[['','owner','note'],['{jeho}','one man','never changes'],['{její}','one woman','no change in the basic form'],['{jejich}','more people','never changes']]},
+ {l:[['Petr a jeho sestra','Petr and his sister'],['Eva a její bratr','Eva and her brother'],['Sousedi a jejich pes','the neighbours and their dog']]},'For more things or people: {moje knihy, moje děti}, but {moji kamarádi, naši sousedi} for groups of people with men.']},
+{q:'Eva and her brother',o:['Eva a její bratr','Eva a jeho bratr','Eva a jejich bratr'],a:'Eva a její bratr',y:'The owner is one woman, so {její}. {Jeho} = his, {jejich} = their.'},
+{h:'Svůj: one’s own',b:['When the owner is also the person who does the action, Czech prefers {svůj}. English has no such word, and it can change the meaning.',{l:[['Petr má rád svoji práci.','Petr likes his (own) job.'],['Petr má rád jeho práci.','Petr likes his job (another man’s).']]},
+ 'With {já} and {ty} you will hear both: {Hledám svůj telefon} and {Hledám můj telefon}. The first one is the better Czech.']},
+{h:'Petr’s brother, Eva’s car',b:['From a person’s name Czech makes a word that behaves like “my”.',{t:[['','a man: Petr','a woman: Eva'],['ten bratr','{Petr*ův* bratr}','{Ev*in* bratr}'],['ta sestra','{Petr*ova* sestra}','{Ev*ina* sestra}'],['to auto','{Petr*ovo* auto}','{Ev*ino* auto}']]},
+ 'Consonants change before -in: {babička → babi*čč*in dům}, {sestra → sest*ř*in byt}. With two words you can’t do this. Then the owner goes behind, in the 2nd case: {auto pana Nováka}.']},
+{h:'In a sentence they change',b:['After verbs and prepositions, {můj, tvůj, náš, váš} change like {nový}. You don’t need to learn the table now. Use it when you need it.',{t:[['','můj bratr','moje sestra'],['4th: Znáš…?','{mého bratra}','{moji sestru}'],['6th: o…','{o mém bratrovi}','{o mojí sestře}'],['7th: s…','{s mým bratrem}','{s mojí sestrou}'],['4th: náš','{našeho bratra}','{naši sestru}']]},
+ {n:'The shorter {má, mou, mé} (Bydlím s mou sestrou) means the same. It is a bit more formal.'}]},
+{q:'Znáš ___ bratra? (Do you know my brother?)',o:['mého','můj','moje'],a:'mého',y:'After {znát} comes the 4th case. {Bratra} is living, so {můj → mého}, like {nový → nového}.'},
+{h:'Typical mistakes',b:[{x:[['můj sestra','moje sestra','agree with sestra, not with you'],['Petr auto','Petrovo auto','use -ův, -ova, -ovo'],['Znám jejich bratra. (hers)','Znám jejího bratra.','její changes, jejich is “their”'],['pan Novák auto','auto pana Nováka','two words: the owner goes behind']]}]}
+]
+};
+
+Object.assign(DEEP,{
+G3:[
+{h:'Two more groups of verbs',b:['You know {dělat}. The endings here are the same, only the vowel is different: a long -í-, or -uje-.',{t:[['','mluvit','pracovat'],['já','{mluv*ím*}','{prac*uju*}'],['ty','{mluv*íš*}','{prac*uješ*}'],['on, ona','{mluv*í*}','{prac*uje*}'],['my','{mluv*íme*}','{prac*ujeme*}'],['vy','{mluv*íte*}','{prac*ujete*}'],['oni','{mluv*í*}','{prac*ujou*}']]}]},
+{h:'Which group is my verb?',b:['Look at the end of the infinitive. This tells you the group for most verbs.',{t:[['infinitive','forms','verbs'],['-ovat','-uju, -uješ','{studovat, kupovat, cestovat, potřebovat}'],['-it','-ím, -íš','{vařit, učit se, platit, prosit}'],['-et, -ět','mostly -ím, -íš','{bydlet, vidět, sedět, rozumět}'],['-at','mostly -ám, -áš','{dělat, hledat, čekat}']]},
+ {n:'Almost every new or foreign verb is in the -ovat group: {parkovat, sportovat, analyzovat, googlovat}. If you know the English word, try it.'}]},
+{q:'Já ___ v laboratoři. (pracovat)',o:['pracuju','pracovám','pracovím'],a:'pracuju',y:'-ovat never keeps the “ov”: {pracovat → pracuju}, {studovat → studuju}.'},
+{h:'He speaks or they speak?',b:['In the -í group, {on} and {oni} have the same form. The rest of the sentence tells you who it is.',{l:[['Petr mluví anglicky.','Petr speaks English.'],['Studenti mluví anglicky.','The students speak English.']]},
+ 'A few verbs also have a longer form for {oni}, and both are correct: {rozumí / rozumějí}, {umí / umějí}.']},
+{h:'Pracuju or pracuji?',b:['Both are correct. The difference is style.',{t:[['','speaking, messages','formal writing'],['já','{pracuju, děkuju}','{pracuji, děkuji}'],['oni','{pracujou}','{pracují}']]},
+ 'Say the left column, recognise the right one. In an official e-mail or at an office, write the right one.']},
+{h:'The little word se',b:['Some verbs come with {se} or {si}. Usually English has nothing for it, so learn it as a part of the verb.',{t:[['verb','meaning'],['{učit se}','learn (without se: teach)'],['{jmenovat se}','be called'],['{těšit se}','look forward'],['{dát si}','have (food, a drink)']]},
+ '{Se} never changes with the person, but its place is fixed: second in the sentence.',{l:[['Učím se česky.','I’m learning Czech.'],['Kde se učíš česky?','Where do you learn Czech?']]}]},
+{q:'I’m learning Czech.',o:['Učím se česky.','Učím česky.','Se učím česky.'],a:'Učím se česky.',y:'Without {se} it means “I teach”. And {se} can’t be the first word.'},
+{h:'Typical mistakes',b:[{x:[['Já pracovám.','Já pracuju.','-ovat → -uju'],['Já bydlu v Plzni.','Já bydlím v Plzni.','bydlet is in the -í group'],['Ona studuju.','Ona studuje.','-uju is only for já'],['Mluvím čeština.','Mluvím česky.','speak + -sky / -cky'],['Jak ty jmenuješ?','Jak se jmenuješ?','jmenovat always with se']]}]}
+],
+G4:[
+{h:'Irregular, but with a system',b:['The most common verbs change their stem. Still, the endings are always the same: -u, -eš, -e, -eme, -ete, -ou.',{t:[['','jít','psát'],['já','{jd*u*}','{píš*u*}'],['ty','{jd*eš*}','{píš*eš*}'],['on, ona','{jd*e*}','{píš*e*}'],['my','{jd*eme*}','{píš*eme*}'],['vy','{jd*ete*}','{píš*ete*}'],['oni','{jd*ou*}','{píš*ou*}']]}]},
+{h:'Learn two forms, get six',b:['Learn the infinitive with the {já} form. From {čtu} you make {čteš, čte, čteme, čtete, čtou} by yourself.',{t:[['infinitive','já','meaning'],['jet','{jedu}','go (by vehicle)'],['číst','{čtu}','read'],['pít','{piju}','drink'],['brát','{beru}','take'],['žít','{žiju}','live'],['hrát','{hraju}','play'],['mýt','{myju}','wash']]}]},
+{q:'číst → já čtu → vy ___',o:['čtete','čtíte','čtáte'],a:'čtete',y:'From {čtu}: {čteš, čte, čteme, čtete, čtou}.'},
+{h:'Chtít and moct',b:[{t:[['','chtít (want)','moct (can)'],['já','{chci}','{můžu}'],['ty','{chceš}','{můžeš}'],['on, ona','{chce}','{může}'],['my','{chceme}','{můžeme}'],['vy','{chcete}','{můžete}'],['oni','{chtějí}','{můžou}']]},
+ 'Watch out for {oni chtějí}. In formal Czech you will also see {mohu} and {mohou}.',{n:'{Chci} can sound hard in a shop. {Chtěl bych} (a man) or {chtěla bych} (a woman) = I would like.'}]},
+{h:'Jíst and vědět',b:[{t:[['','jíst (eat)','vědět (know)'],['já','{jím}','{vím}'],['ty','{jíš}','{víš}'],['on, ona','{jí}','{ví}'],['my','{jíme}','{víme}'],['vy','{jíte}','{víte}'],['oni','{jedí}','{vědí}']]},
+ 'Three short verbs look alike. {Jím} = I eat. {Jdu} = I go on foot. {Jedu} = I go by car, bus or train.']},
+{h:'Jít or jet?',b:['English “go” is two verbs in Czech. Ask yourself: feet or wheels?',{l:[['Jdu do obchodu.','I’m going to the shop. (on foot)'],['Jedu do Prahy.','I’m going to Prague. (train, car)'],['Kam jdeš?','Where are you going?']]},
+ 'Inside a town, {jít} is the usual word for cinema, school or work, even if you take the tram: {Jdu do kina.}']},
+{q:'Jana a Petr ___ kávu. (want)',o:['chtějí','chcou','chce'],a:'chtějí',y:'Two people = {oni}, and {chtít} has the special form {chtějí}.'},
+{h:'Typical mistakes',b:[{x:[['Já psám e-mail.','Já píšu e-mail.','psát → píšu'],['Jdu autobusem.','Jedu autobusem.','wheels = jet'],['Můžu jdu domů?','Můžu jít domů?','the second verb stays in the infinitive'],['Oni jí pizzu.','Oni jedí pizzu.','jí = he or she eats']]}]}
+],
+G23:[
+{h:'Full hours: why je and jsou',b:[{t:[['hour','sentence'],['1','{Je jedna hodin*a*.}'],['2, 3, 4','{Jsou dvě, tři, čtyři hodin*y*.}'],['5 – 12','{Je pět, šest… hodin.}']]},
+ 'This is not only about time. All Czech numbers work like this: 1 = singular, 2–4 = plural, 5 and more = a special form, and the verb goes back to {je}. You will use the same rule for prices, people and years.']},
+{h:'Half past: think of the next hour',b:['Czech looks at the hour that is coming. {Půl osmé} is “half of the eighth hour”, so 7:30.',{t:[['clock','Czech'],['7:15','{čtvrt na osm}'],['7:30','{půl osmé}'],['7:45','{tři čtvrtě na osm}'],['8:00','{osm hodin}'],['12:30','{půl jedné}']]},
+ {n:'You can always say the numbers: {sedm třicet}. It is correct and nobody will be late. But you need to understand {půl osmé}.'}]},
+{q:'Sejdeme se v půl šesté. What time is it?',o:['5:30','6:30','6:15'],a:'5:30',y:'Half of the sixth hour. The hour in the words is always the next one.'},
+{h:'V kolik? At what time?',b:[{t:[['Kolik je?','V kolik?'],['jedna hodina','{v jednu}'],['dvě, tři, čtyři','{ve dvě, ve tři, ve čtyři}'],['pět, šest…','{v pět, v šest}'],['půl osmé','{v půl osmé}'],['čtvrt na osm','{ve čtvrt na osm}'],['12:00, 24:00','{v poledne, o půlnoci}']]},
+ 'From–to is {od… do…}, and most numbers get -i.',{l:[['Pracuju od osmi do čtyř.','I work from eight to four.'],['Mají otevřeno od pondělí do pátku.','They are open Monday to Friday.']]}]},
+{h:'Days, months, seasons',b:[{t:[['when','Czech'],['days','{v pondělí, v úterý, ve středu, ve čtvrtek, v pátek, v sobotu, v neděli}'],['months','{v lednu, v květnu, v září}'],['seasons','{na jaře, v létě, na podzim, v zimě}'],['parts of the day','{ráno, odpoledne, večer, v noci}']]},
+ 'Notice two things: spring and autumn have {na}, and {ráno} or {večer} need no preposition at all.']},
+{h:'First, second, third',b:['Ordinal numbers are adjectives, so they change: {první, druhý, třetí, čtvrtý, pátý}. In Czech a dot after a number means “-th”: 5. = {pátý}.',{l:[['Bydlím ve třetím patře.','I live on the third floor.'],['Dneska je prvního května.','Today is the first of May.']]},
+ 'A date is in the 2nd case: {prvního, druhého, pátého, desátého} + {ledna, března, května, července, září}.']},
+{q:'It’s five o’clock.',o:['Je pět hodin.','Jsou pět hodiny.','Jsou pět hodin.'],a:'Je pět hodin.',y:'From five up: {je} + {hodin}. Only 2, 3 and 4 take {jsou} + {hodiny}.'},
+{h:'Typical mistakes',b:[{x:[['půl sedmé (7:30)','půl osmé (7:30)','name the next hour'],['v dvě hodiny','ve dvě hodiny','ve before dv-, tř-, čt-'],['na pondělí (on Monday)','v pondělí','na pondělí = for Monday'],['v ráno','ráno','no preposition'],['v jaře','na jaře','spring and autumn: na']]}]}
+],
+G13:[
+{h:'How to build the past',b:['Take the infinitive, change -t to -l, and add the right form of {být}. For he, she and they you add nothing.',{t:[['','dělat → dělal'],['já','{dělal jsem}'],['ty','{dělal jsi}'],['on, ona','{dělal, dělala}'],['my','{dělali jsme}'],['vy','{dělali jste}'],['oni','{dělali}']]},
+ 'Czech has only one past tense. {Dělal jsem} can be “I did”, “I was doing” or “I have done”.']},
+{h:'The ending shows who',b:[{t:[['who','ending','example'],['a man','-l','{Petr byl doma.}'],['a woman','-la','{Eva byla doma.}'],['neuter','-lo','{Auto bylo drahé.}'],['people (men or mixed)','-li','{Kluci byli doma.}'],['women, things','-ly','{Ženy byly doma.}'],['more neuter things','-la','{Auta byla drahá.}']]},
+ '-li and -ly sound the same. The difference is only in writing.',{n:'When you are polite to one person, only {jste} is plural: {Kde jste byl, pane Nováku?} {Kde jste byla, paní Nováková?}'}]},
+{q:'A woman says “I was at home”.',o:['Byla jsem doma.','Byl jsem doma.','Jsem byla doma.'],a:'Byla jsem doma.',y:'A woman uses -la. And {jsem} can’t be the first word.'},
+{h:'The second place',b:['The small words {jsem, jsi, jsme, jste, se, si} stand in the second place, after the first piece of information. That piece can be one word or more.',{l:[['Byl jsem doma.','I was at home.'],['Včera jsem byl doma.','Yesterday I was at home.'],['V sobotu večer jsem byl doma.','On Saturday evening I was at home.'],['Já jsem byl doma.','I was at home.']]},
+ 'When two small words meet, {jsem} goes first: {Učil jsem se}. With {ty} they join together: {Učil ses? Dal sis kávu?}']},
+{h:'Irregular forms',b:[{t:[['infinitive','man','woman'],['být','{byl}','{byla}'],['mít','{měl}','{měla}'],['jít','{šel}','{šla}'],['jíst','{jedl}','{jedla}'],['číst','{četl}','{četla}'],['chtít','{chtěl}','{chtěla}'],['moct','{mohl}','{mohla}'],['říct','{řekl}','{řekla}']]},
+ 'A long vowel often becomes short: {psát – psal, pít – pil, spát – spal}.']},
+{h:'No and questions',b:['{Ne} goes to the -l form, never to {jsem}.',{l:[['Nebyl jsem v práci.','I wasn’t at work.'],['Byl jsi včera v kině?','Were you at the cinema yesterday?'],['Nebyl. Byl jsem nemocný.','No, I wasn’t. I was ill.']]},
+ 'Words that go with the past: {včera} (yesterday), {předevčírem} (the day before yesterday), {minulý týden} (last week), {loni} (last year), {před hodinou} (an hour ago).']},
+{q:'Yesterday I was learning Czech. (a man)',o:['Včera jsem se učil česky.','Včera učil jsem se česky.','Včera se jsem učil česky.'],a:'Včera jsem se učil česky.',y:'Second place: first {jsem}, then {se}.'},
+{h:'Typical mistakes',b:[{x:[['On je byl doma.','On byl doma.','nothing for he, she, they'],['Já nejsem byl.','Já jsem nebyl.','ne- goes to byl'],['Jsem byl v kině.','Byl jsem v kině.','jsem is second'],['Petra byl nemocný.','Petra byla nemocná.','both words are feminine'],['Já jsem jdul.','Já jsem šel.','jít is irregular']]}]}
+],
+G7:[
+{h:'More than one: things',b:[{t:[['one','more','rule'],['dům, telefon','{dom*y*, telefon*y*}','masculine + -y'],['pokoj, počítač','{pokoj*e*, počítač*e*}','soft + -e'],['žena, kniha','{žen*y*, knih*y*}','-a → -y'],['ulice','{ulice}','-e: no change'],['místnost, věc','{místnost*i*, věc*i*}','feminine + -i'],['kancelář, postel','{kancelář*e*, postel*e*}','feminine, soft + -e'],['auto, město','{aut*a*, měst*a*}','-o → -a'],['nádraží','{nádraží}','no change']]}]},
+{h:'More than one: people',b:['Living masculine words are special. The basic ending is -i, and the consonant in front of it changes.',{t:[['one','more','change'],['student','{studenti}','+ -i'],['doktor','{doktoři}','r → ř'],['kluk','{kluci}','k → c'],['Čech','{Češi}','ch → š'],['učitel, Angličan','{učitelé, Angličané}','+ -é'],['syn, pan','{synové, pánové}','+ -ové']]},
+ 'After a verb (4th case) they are easier, like things: {Mám dva bratry. Vidím studenty.}']},
+{q:'Mám dvě ___ . (I have two sisters.)',o:['sestry','sester','sestra'],a:'sestry',y:'After 2, 3 and 4 use the normal plural: -a → -y.'},
+{h:'One, two, three, four',b:['1 and 2 change with the gender. 3 and 4 don’t.',{t:[['','ten','ta','to'],['1','{jeden} byt','{jedna} kniha','{jedno} auto'],['2','{dva} byty','{dvě} knihy','{dvě} auta'],['3, 4','{tři} byty','{čtyři} knihy','{tři} auta']]},'So “two” is {dva} only for masculine words. For feminine and neuter say {dvě}.']},
+{h:'Five and more',b:['After 5 and up, the noun takes the 2nd case plural, as if you said “five of houses”. The same after {hodně, málo, kolik, několik}.',{t:[['one','5 and more','rule'],['dům, byt','{domů, bytů}','masculine + -ů'],['žena, auto','{žen, aut}','-a, -o disappears'],['sestra, okno, kočka','{sester, oken, koček}','plus an -e- inside'],['ulice, restaurace','{ulic, restaurací}','no ending, or -í'],['místnost','{místností}','+ -í']]},
+ 'The verb is then like for “it”: {Je tady pět lidí. Přišlo pět lidí.}']},
+{q:'V domě je deset ___ . (There are ten flats in the house.)',o:['bytů','byty','byt'],a:'bytů',y:'5 and more + masculine = -ů.'},
+{h:'Irregular words you need',b:[{t:[['1','2 – 4','5 and more'],['člověk','{lidé, lidi}','{lidí}'],['dítě','{děti}','{dětí}'],['rok','{roky}','{let}'],['den','{dny}','{dní, dnů}'],['ruka, noha','{ruce, nohy}','{rukou, nohou}'],['oko, ucho','{oči, uši}','{očí, uší}'],['přítel','{přátelé}','{přátel}']]},
+ 'Some words exist only in the plural: {peníze} (money), {dveře} (door), {kalhoty} (trousers), {brýle} (glasses). So: {Kde jsou peníze?}']},
+{h:'Typical mistakes',b:[{x:[['dva knihy','dvě knihy','feminine: dvě'],['pět domy','pět domů','5+ = 2nd case'],['Jsou tady pět lidí.','Je tady pět lidí.','5+ takes je'],['Je mi dvacet roky.','Je mi dvacet let.','years after 5: let'],['Peníze je doma.','Peníze jsou doma.','only plural']]}]}
+]
+});
+
+Object.assign(DEEP,{
+G14:[
+{h:'Three ways to talk about the future',b:[{t:[['way','example','use it for'],['budu + infinitive','{Budu pracovat.}','most verbs: what you will be doing'],['půjdu, pojedu','{Půjdu domů.}','going somewhere'],['napíšu, koupím','{Zavolám ti.}','one finished action']]},
+ 'The present also works when the time is clear, as in English: {Zítra jedu do Prahy.} I’m going to Prague tomorrow.']},
+{h:'Budu',b:[{t:[['','budu + infinitive'],['já','{bud*u* vařit}'],['ty','{bud*eš* vařit}'],['on, ona','{bud*e* vařit}'],['my','{bud*eme* vařit}'],['vy','{bud*ete* vařit}'],['oni','{bud*ou* vařit}']]},
+ 'Alone, {budu} means “I will be”: {Zítra budu doma.} You never say “budu být”. For “no”, add {ne}: {Nebudu pracovat.}']},
+{q:'Tomorrow I will be at home.',o:['Zítra budu doma.','Zítra budu být doma.','Zítra jsem budu doma.'],a:'Zítra budu doma.',y:'{Budu} already means “I will be”.'},
+{h:'Going: půjdu and pojedu',b:['Verbs of going have their own future with {pů-} or {po-}.',{t:[['','on foot','by vehicle'],['já','{půjdu}','{pojedu}'],['ty','{půjdeš}','{pojedeš}'],['on, ona','{půjde}','{pojede}'],['my','{půjdeme}','{pojedeme}'],['vy','{půjdete}','{pojedete}'],['oni','{půjdou}','{pojedou}']]},
+ 'The same with flying: {poletím}. “Budu jít” and “budu jet” are not used.']},
+{h:'Kam? Where to?',b:['Plans need a direction. The place decides which word you use.',{t:[['word','for','examples'],['{do} + 2nd case','inside, towns, countries','{do kina, do Prahy, do Česka}'],['{na} + 4th case','events, open places','{na koncert, na výlet, na hory}'],['{k} + 3rd case','people, water','{k babičce, k doktorovi, k moři}']]},
+ {n:'Where you say {v} for “in”, you mostly say {do} for “to”. Where you say {na}, it stays {na}, only the ending changes: {na poště – na poštu}.'}]},
+{q:'V sobotu půjdeme ___ koncert.',o:['na','do','v'],a:'na',y:'A concert is an event, so {na} + 4th case.'},
+{h:'Verbs that need na',b:['Some verbs always come with {na} and the 4th case. English uses many different words here, so learn them as pairs.',{t:[['verb','meaning'],['{čekat na} autobus','wait for the bus'],['{dívat se na} televizi','watch TV'],['{těšit se na} víkend','look forward to the weekend'],['{myslet na} práci','think about work'],['{zeptat se na} cestu','ask about the way'],['{zapomenout na} schůzku','forget about a meeting']]}]},
+{h:'Typical mistakes',b:[{x:[['Budu jít do kina.','Půjdu do kina.','jít has its own future'],['Budu pracuju.','Budu pracovat.','after budu: infinitive'],['Budu napsat e-mail.','Napíšu e-mail.','finished action: one word'],['Půjdu v kině.','Půjdu do kina.','kam? = do'],['Těším se víkend.','Těším se na víkend.','always with na']]}]}
+],
+G17:[
+{h:'One changes, one stays',b:['After {muset, moct, chtít, umět, smět} the second verb stays in the infinitive, like in English “I must go”.',{t:[['','muset','umět'],['já','{musím}','{umím}'],['ty','{musíš}','{umíš}'],['on, ona','{musí}','{umí}'],['my','{musíme}','{umíme}'],['vy','{musíte}','{umíte}'],['oni','{musí}','{umí, umějí}']]},{l:[['Musím jít domů.','I have to go home.']]}]},
+{h:'Must, needn’t, mustn’t',b:['This is the most dangerous trap here. {Nemusíš} does not mean “you mustn’t”.',{t:[['Czech','English'],['{Musíš přijít.}','You have to come.'],['{Nemusíš přijít.}','You don’t have to come.'],['{Nesmíš přijít.}','You mustn’t come.'],['{Tady se nesmí kouřit.}','No smoking here.']]},
+ 'So a doctor who says {Nesmíte pít alkohol} forbids it. If the doctor says {Nemusíte brát léky}, you can choose.']},
+{q:'You don’t have to pay.',o:['Nemusíte platit.','Nesmíte platit.','Nemůžete platit.'],a:'Nemusíte platit.',y:'{Nemuset} = not necessary. {Nesmět} = forbidden.'},
+{h:'Three words for “can”',b:[{t:[['Czech','when','example'],['{umět}','you learned it','{Umím plavat.}'],['{moct}','it’s possible, or a polite request','{Můžu zaplatit kartou?}'],['{smět}','it’s allowed (formal)','{Smím vstoupit?}']]},
+ 'Compare: {Umím plavat, ale dneska nemůžu.} I can swim, but today I can’t (I am ill, I have no time).']},
+{h:'Three words for “know”',b:[{t:[['Czech','what you know','example'],['{vědět}','a fact, an answer','{Vím, kde to je.}'],['{znát}','a person, a place, a word','{Znám Petru.}'],['{umět}','a skill, a language','{Umím česky.}']]},
+ 'A simple test: if “that, where, when, how” follows, use {vědět}. If a noun follows, use {znát}.',{l:[['Nevím, kolik to stojí.','I don’t know how much it costs.'],['Znáš Plzeň?','Do you know Pilsen?']]}]},
+{q:'___ , kde je nádraží? (Do you know where the station is?)',o:['Víte','Znáte','Umíte'],a:'Víte',y:'“where” follows, so {vědět}: {Víte, kde…?} But: {Znáte to nádraží?}'},
+{h:'It hurts, I feel cold',b:['At the doctor’s, the person is not the subject of the sentence. Czech says “the head hurts me” and “to me is cold”.',{t:[['who','it hurts…','I feel…'],['já','{Bolí *mě* hlava.}','{Je *mi* zima.}'],['ty','{Bolí *tě*…?}','{Je *ti* špatně?}'],['on','{Bolí *ho*…}','{Je *mu* dobře.}'],['ona','{Bolí *ji*…}','{Je *jí* horko.}'],['my, vy','{Bolí *nás, vás*}','{Je *nám, vám*}']]},
+ 'After {bolí} comes the 4th case ({mě, tě}). After {je} with a feeling comes the 3rd case ({mi, ti}).']},
+{h:'Typical mistakes',b:[{x:[['Musím jdu.','Musím jít.','second verb: infinitive'],['Nemusíš tady kouřit. (forbidden)','Nesmíš tady kouřit.','nemusíš = no need'],['Znám, že je doma.','Vím, že je doma.','“that” → vědět'],['Můžu česky.','Umím česky.','a language is a skill'],['Jsem zima.','Je mi zima.','“Jsem zima” = I am winter']]}]}
+],
+G9:[
+{h:'When do you need the 2nd case?',b:[{t:[['after','examples'],['{do} to, into','{do školy, do Prahy}'],['{z, ze} from, out of','{z Prahy, ze školy}'],['{od} from a person; since','{od babičky, od pondělí}'],['{u} at a person’s, by','{u doktora, u okna}'],['{bez} without','{bez cukru}'],['{vedle, blízko} next to, near','{vedle banky}'],['amounts','{kilo rajčat, láhev vína}'],['“of”','{centrum města}']]}]},
+{h:'The endings',b:[{t:[['1st case','2nd case','rule'],['škola, Praha','{škol*y*, Prah*y*}','-a → -y'],['ulice','{ulice}','-e: no change'],['kancelář, místnost','{kancelář*e*, místnost*i*}','+ -e or -i'],['kino, město','{kin*a*, měst*a*}','-o → -a'],['nádraží','{nádraží}','no change'],['doktor, lékař','{doktor*a*, lékař*e*}','living + -a, soft -e'],['vlak, obchod','{vlak*u*, obchod*u*}','things: mostly + -u'],['pokoj, čaj','{pokoj*e*, čaj*e*}','soft + -e']]}]},
+{h:'Things: -u or -a?',b:['Most masculine things take -u. A smaller group takes -a, and you have to know them. The useful ones:',{t:[['group','examples'],['many places','{do les*a*, do kostel*a*, do mlýn*a*}'],['many towns','{z Berlín*a*, do Tábor*a*, z Londýn*a*}'],['some food','{kousek chleb*a*, sýr*a*}'],['many months','{do ledn*a*, od květn*a*}']]},
+ {n:'If you don’t know, say -u. It is right much more often.'}]},
+{q:'Jdu do ___ . (I’m going to the cinema.)',o:['kina','kinu','kině'],a:'kina',y:'Neuter -o → -a: {kino → do kina}. {V kině} is where you already are.'},
+{h:'Kde? Kam? Odkud?',b:['Every place has three forms. They come in fixed sets, so learn the set, not single endings.',{t:[['Where?','Where to?','Where from?'],['{v kině}','{do kina}','{z kina}'],['{ve škole}','{do školy}','{ze školy}'],['{na poště}','{na poštu}','{z pošty}'],['{na nádraží}','{na nádraží}','{z nádraží}'],['{u doktora}','{k doktorovi}','{od doktora}'],['{doma}','{domů}','{z domova}']]},
+ 'Three sets to remember: {v – do – z}, {na – na – z}, and for people {u – k – od}.']},
+{q:'I’m coming from the doctor’s.',o:['Jdu od doktora.','Jdu z doktora.','Jdu do doktora.'],a:'Jdu od doktora.',y:'People have {u – k – od}. “Z doktora” would mean out of his body.'},
+{h:'How much of it?',b:[{t:[['stuff you can’t count: singular','things you count: plural'],['{kilo masa}','{kilo jablek}'],['{litr mléka}','{pár minut}'],['{šálek kávy}','{hodně lidí}'],['{trochu cukru}','{málo peněz}']]},
+ 'An adjective changes with the noun: feminine -é, the others -ého.',{l:[['Bydlím blízko nové školy.','I live near the new school.'],['Jsem z malého města.','I’m from a small town.']]}]},
+{h:'Typical mistakes',b:[{x:[['Jsem z Praha.','Jsem z Prahy.','-a → -y'],['Jdu do pošty.','Jdu na poštu.','pošta goes with na'],['Jdu do doktora.','Jdu k doktorovi.','people: k'],['káva bez cukr','káva bez cukru','bez + 2nd case'],['kilo jablka','kilo jablek','more pieces: plural']]}]}
+],
+G10:[
+{h:'Three jobs of the 7th case',b:[{t:[['job','example'],['together with: {s, se}','{Jdu tam s kamarádem.}'],['the tool, the way: no word','{Jedu vlakem. Píšu perem.}'],['position: {před, za, pod, nad, mezi}','{Čekám před domem.}']]},
+ 'English says “with” for a friend and also for a pen. Czech does not. With a person or an ingredient you use {s}. With a tool or a vehicle the ending alone is enough.']},
+{h:'The endings',b:[{t:[['1st case','7th case','rule'],['vlak, kamarád','{vlak*em*, kamarád*em*}','masculine + -em'],['auto, mléko','{aut*em*, mlék*em*}','-o → -em'],['káva, sestra','{káv*ou*, sestr*ou*}','-a → -ou'],['ulice, tramvaj','{ulic*í*, tramvaj*í*}','other feminine: -í'],['nádraží','{nádraž*ím*}','-í → -ím'],['kolega','{koleg*ou*}','men in -a: -ou'],['pes, otec, den','{psem, otcem, dnem}','the e disappears']]},
+ {n:'This is the easiest case: two endings, {-em} and {-ou}, cover most words.'}]},
+{q:'Jedu do práce ___ . (by car)',o:['autem','s autem','auto'],a:'autem',y:'A vehicle is a tool, so there is no {s}. “S autem” would mean the car is your companion.'},
+{h:'S or se? With me, with you',b:['{Se} is only easier to say: before s, z, š, ž and some groups ({se sestrou, se psem, se mnou}).',{t:[['who','with'],['já, ty','{se mnou, s tebou}'],['on, ona','{s ním, s ní}'],['my, vy','{s námi, s vámi}'],['oni','{s nimi}']]},
+ {l:[['Půjdeš se mnou na kávu?','Will you go for a coffee with me?'],['Mluvil jsem s ní včera.','I talked to her yesterday.']]}]},
+{h:'Where is it?',b:['With {před} (in front of), {za} (behind), {pod} (under), {nad} (above), {mezi} (between):',{t:[['Kde? 7th case','Kam? 4th case'],['Auto stojí {před domem}.','Jdi {před dům}.'],['Kočka je {pod stolem}.','Kočka šla {pod stůl}.'],['Lampa je {nad stolem}.','Dám ji {nad stůl}.']]},
+ 'First learn the left column. The right one is the same idea as {na poště – na poštu}: movement changes the case.']},
+{q:'Čekám na tebe před ___ . (in front of the school)',o:['školou','školu','škole'],a:'školou',y:'You are standing there, so {kde?} and the 7th case: -a → -ou.'},
+{h:'Adjectives and more people',b:[{t:[['','one','more'],['masculine','{s nov*ým* koleg*ou*}','{s nov*ými* kamarád*y*}'],['feminine','{s nov*ou* sousedk*ou*}','{s nov*ými* sousedk*ami*}']]},
+ 'Two very common irregular ones: {s dětmi} (with the children), {s lidmi} (with people).',{n:'In everyday speech you will hear -ma for everything: {s kamarádama, s dětma}. Understand it, don’t write it.'}]},
+{h:'Typical mistakes',b:[{x:[['Jedu s vlakem.','Jedu vlakem.','the way you travel: no s'],['Píšu s perem.','Píšu perem.','a tool: no s'],['čaj s citron','čaj s citronem','s + 7th case'],['Jdu s já.','Jdu sám. / Pojď se mnou.','já → mnou'],['Jedu kolem.','Jedu na kole.','bike, horse: na + 6th case']]}]}
+],
+G16:[
+{h:'Four verbs for “go”',b:['Czech asks two questions before it says “go”. Feet or wheels? One trip or regularly?',{t:[['','one trip, now','regularly'],['on foot','{jdu} (jít)','{chodím} (chodit)'],['by vehicle','{jedu} (jet)','{jezdím} (jezdit)']]},
+ {l:[['Teď jdu do práce.','I’m walking to work now.'],['Do práce chodím pěšky.','I (usually) walk to work.'],['Jedu do Brna.','I’m going to Brno.'],['Často jezdím do Brna.','I often go to Brno.']]}]},
+{h:'Words that help you choose',b:[{t:[['one trip','regularly'],['{teď, zrovna}','{často, někdy}'],['{dneska, zítra}','{každý den, vždycky}'],['{v sobotu} (this Saturday)','{v sobotu} (every Saturday)'],['Kam {jdeš}?','{Chodíš} do školy?']]},
+ '{Chodit} and {jezdit} are also for general facts: {Tramvaj jezdí každých pět minut.} And {Chodím s Evou} means “Eva is my girlfriend”.']},
+{q:'Každé ráno ___ do práce autobusem.',o:['jezdím','jedu','chodím'],a:'jezdím',y:'{Každé ráno} = regularly, bus = wheels. So {jezdit}.'},
+{h:'All the forms',b:[{t:[['','jít','chodit','jet','jezdit'],['já','{jdu}','{chodím}','{jedu}','{jezdím}'],['on','{jde}','{chodí}','{jede}','{jezdí}'],['oni','{jdou}','{chodí}','{jedou}','{jezdí}'],['past','{šel, šla}','{chodil}','{jel}','{jezdil}'],['future','{půjdu}','{budu chodit}','{pojedu}','{budu jezdit}']]},
+ 'Only {chodit} and {jezdit} can stand after {budu}.']},
+{h:'I went to the cinema',b:['In English you say “I went to the cinema”. In Czech the most natural sentence is with {být}, because you went there and came back.',{l:[['Včera jsem byl v kině.','Yesterday I went to the cinema.'],['Když jsem šel do kina, potkal jsem Evu.','When I was on my way to the cinema, I met Eva.'],['Jako dítě jsem chodil do školy pěšky.','As a child I walked to school.']]},'So {šel jsem} puts you on the way, and {chodil jsem} means you did it again and again.']},
+{q:'When I was on my way home, it was raining.',o:['Když jsem šel domů, pršelo.','Když jsem chodil domů, pršelo.','Když jsem byl domů, pršelo.'],a:'Když jsem šel domů, pršelo.',y:'One trip, you are on the way: {jít → šel}.'},
+{h:'Small parts, new meanings',b:['A part in front of {jít} or {jet} tells you the direction. These verbs mean one finished trip, so {přijdu} is the future.',{t:[['part','meaning','on foot','by vehicle'],['při-','arrive','{přijít}','{přijet}'],['od-','leave','{odejít}','{odjet}'],['v-, ve-','in','{vejít}','{vjet}'],['vy-','out','{vyjít}','{vyjet}'],['pře-','across','{přejít}','{přejet}']]},
+ {l:[['Přijdu v pět.','I’ll come at five.'],['Vlak odjel před minutou.','The train left a minute ago.'],['Vlak odjíždí v osm.','The train leaves at eight.']]}]},
+{h:'Typical mistakes',b:[{x:[['Jdu do Prahy vlakem.','Jedu do Prahy vlakem.','a train has wheels'],['Každý den jdu do školy.','Každý den chodím do školy.','regularly'],['Budu jet do Brna.','Pojedu do Brna.','own future'],['Teď chodím domů.','Teď jdu domů.','now = one trip'],['Přijdu autem.','Přijedu autem.','a car: přijet']]}]}
+],
+G15:[
+{h:'A film or a photo',b:['Czech has two verbs where English has one. They show the same action in two ways.',{t:[['imperfective = a film','perfective = a photo'],['{psát}','{napsat}'],['the action is running, or repeats','the action is finished, there is a result'],['{Psal jsem dopis.}','{Napsal jsem dopis.}'],['I was writing a letter. (Maybe it isn’t finished.)','I wrote the letter. (Here it is.)']]}]},
+{h:'How the pairs are made',b:[{t:[['how','imperfective','perfective'],['a part in front','{dělat, vařit, číst}','{udělat, uvařit, přečíst}'],['','{platit, pít, volat}','{zaplatit, vypít, zavolat}'],['a change inside','{kupovat, dávat}','{koupit, dát}'],['','{otvírat, začínat}','{otevřít, začít}'],['another word','{brát, říkat}','{vzít, říct}']]},
+ 'There is no rule that tells you which small part to use, so learn the two verbs as one word: {psát – napsat}.']},
+{h:'What happens in time',b:[{t:[['','imperfective','perfective'],['past','{psal jsem}','{napsal jsem}'],['present','{píšu}','—'],['future','{budu psát}','{napíšu}']]},
+ 'A finished action can’t be happening now. That is why {napíšu} looks like the present but means the future: I’ll write it (and finish it).',{n:'So after {budu} you can only have the imperfective verb: {budu psát}, never “budu napsat”.'}]},
+{q:'I’ll call you tomorrow. (one call)',o:['Zítra ti zavolám.','Zítra ti budu zavolat.','Teď ti volám.'],a:'Zítra ti zavolám.',y:'One finished call = perfective, and its “present” form is the future.'},
+{h:'How to choose',b:[{t:[['film: imperfective','photo: perfective'],['{teď, celý den, dlouho}','{už, najednou, za hodinu}'],['{každý den, často}','{jednou, včera v pět}'],['after {začít, přestat, rád}','one thing after another'],['{Začal jsem vařit.}','{Vstal, najedl se a odešel.}']]},
+ 'The question “what were you doing?” wants a film: {Co jsi dělal? – Vařil jsem.} The question “is it done?” wants a photo: {Uvařil jsi večeři? – Uvařil.}']},
+{h:'No and please',b:['A negative past shows the difference well.',{l:[['Nečetl jsem tu knihu.','I haven’t read the book (at all).'],['Nepřečetl jsem tu knihu.','I haven’t finished the book.']]},
+ 'When you ask someone to do one thing, use the perfective. When you ask them not to do it, use the imperfective.',{l:[['Zavřete okno, prosím.','Close the window, please.'],['Nezavírejte okno, prosím.','Please don’t close the window.']]}]},
+{q:'___ jsem celý den. (I was cooking all day.)',o:['Vařil','Uvařil','Navařit'],a:'Vařil',y:'{Celý den} shows a long action, a film. So the imperfective verb.'},
+{h:'Typical mistakes',b:[{x:[['Budu napsat e-mail.','Napíšu e-mail.','perfective: no budu'],['Teď napíšu e-mail. (I’m doing it now)','Teď píšu e-mail.','now = imperfective'],['Začal jsem napsat.','Začal jsem psát.','after začít: imperfective'],['Rád přečtu knihy.','Rád čtu knihy.','in general: imperfective']]},
+ {n:'Some verbs have no partner, because they are states: {být, mít, bydlet, muset, chtít, umět}.'}]}
+]
+});
+
+/* --- drawing the explanation cards --- */
+const mk62=t=>esc(t).replace(/(^|[\s({„“”/])(-\p{L}+)/gu,'$1<span class="nb62">$2</span>').replace(/\{([^{}]*)\}/g,(m,a)=>`<b class="cz62" lang="cs">${a.replace(/(^|[\s(])([vzskou]|ve|na|do|ze|se|od|za|ke)\s(?=\p{L})/gu,'$1$2\u00a0')}</b>`).replace(/\*([^*]+)\*/g,'<i class="en62">$1</i>');
+const tab62=t=>`<div class="tb62"><table class="c${t[0].length}"><thead><tr>${t[0].map(c=>`<th>${mk62(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r=>`<tr>${r.map((c,i)=>`<td${i?'':' class="h"'}>${mk62(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const blk62=b=>typeof b==='string'?`<p>${mk62(b)}</p>`:b.t?tab62(b.t):b.n?`<p class="tip62">${ico('💡',20)}<span>${mk62(b.n)}</span></p>`:b.l?`<div class="ls62">${b.l.map(([c,e])=>`<button data-a="say62" data-v="${esc(c)}"><span><b lang="cs">${esc(c)}</b><small>${esc(e)}</small></span><i>${ico('🔊',18)}</i></button>`).join('')}</div>`:b.x?`<div class="ms62">${b.x.map(([w,r,y])=>`<div><s>${mk62(w)}</s><b>${mk62(r)}</b><small>${mk62(y)}</small></div>`).join('')}</div>`:'';
+const cards62=g=>DEEP[g].filter(c=>c.h), GR62=g=>GRAM.find(x=>x.id===g);
+const slide62=(g,i)=>{ const D=cards62(g), c=D[i], G=GR62(g); return `${task(G.t,`${esc(G.en)} · ${i+1}\u00a0of\u00a0${D.length}`)}<div class="d62"><h3>${esc(c.h)}</h3>${c.b.map(blk62).join('')}</div>`; };
+const _teach62=teachHTML; teachHTML=function(ex){ if(ex&&ex.slide&&ex.slide.kind==='deep'){ const {g,i}=ex.slide; if(DEEP[g]&&i===cards62(g).length-1&&!(P.deep||{})[g]){ P.deep=P.deep||{}; P.deep[g]=1; dirty(); } return slide62(g,i); } return _teach62.apply(this,arguments); };
+ACT.say62=v=>say(v,false);
+/* the whole explanation as steps of a lesson: cards, with a short check question after every second or third one */
+function steps62(g){ let i=0; return DEEP[g].map(c=>c.h?mk('teach',GRAM_ITEMS[g][0],[],{slide:{kind:'deep',g,i:i++},nograde:true}):qa({q:c.q,opts:c.o,ans:c.a,item:{id:'Q62-'+g+'-'+i,cz:c.a,img:'❓'},say:null,tt:'Rozumíš?',te:'A quick check of what you have just read.',note:`<span class="nt62">${mk62(c.y)}</span>`})); }
+/* first time: explanation, summary, then a shorter drill. Later: summary and the full drill */
+let DG62=null; const _bg62=begin; begin=function(kind,title,q,meta){ const g=meta&&meta.gid; DG62=null; if(kind==='gram'&&DEEP[g]&&!(P.deep||{})[g]){ DG62=g; if(q.length>11){ const head=q[0], tail=q.slice(-3), mid=q.slice(1,-3); q=[head,...mid.filter((e,i)=>i%2===0||e.g7).slice(0,8),...tail]; } } const r=_bg62.call(this,kind,title,q,meta); DG62=null; return r; };
+const _rs62=recallSteps; recallSteps=function(kind,q){ const r=_rs62.apply(this,arguments); if(kind==='gram'&&DG62){ const g=DG62; DG62=null; return [...steps62(g),...r]; } return r; };
+/* read it again at any time */
+function read62(g){ if(!DEEP[g]) return; S=null; begin('deep','📖 '+GR62(g).t,[...steps62(g),mk('gtab',GRAM_ITEMS[g][0],[],{gram:GR62(g),nograde:true})],{gid:g}); }
+ACT.deep=g=>{ const e=S&&view==='session'?cur():null; if(e&&e.t==='gtab'&&S.kind==='gram'){ S.queue.splice(S.i,0,...steps62(g)); prep(cur()); render(); return; } read62(g); };
+/* the summary card: endings never break in two, and a way back to the explanation */
+const HE62={'mužský':'masculine','ženský':'feminine','střední':'neuter','ten / ta / to':'that','nový':'new','konec slova':'ends in','- souhláska':'consonant','1. pád':'1st case','2. pád':'2nd case','4. pád':'4th case','6. pád':'6th case','7. pád':'7th case','v / na + 6. pád':'v / na + 6th case','příklad':'example','muž. rod':'with ten','žen. a stř. rod':'with ta, to','muž':'a man','žena':'a woman','více lidí':'more people','teď / jednou':'now, one trip','pravidelně':'regularly','pěšky':'on foot','autem, vlakem…':'by vehicle','budoucnost':'future','nedokonavé (proces)':'imperfective (film)','dokonavé (výsledek)':'perfective (photo)','5 a víc':'5 and more','budu + infinitiv':'budu + infinitive','jablko (mn.)':'jablka (plural)','nový (živý)':'nový (living)'};
+GR62('G5').table[3][3]='-o, -í, -um';
+Object.keys(DEEP).forEach(g=>{ const G=GR62(g); if(G) G.table=G.table.map((r,a)=>r.map((c,b)=>(a===0||b===0||c==='- souhláska')&&HE62[c]?HE62[c]:c)); });
+const _gt62=gtabHTML; gtabHTML=function(ex){ let h=_gt62.apply(this,arguments); const g=ex.gram&&ex.gram.id; if(DEEP[g]){ const old=explainBtn(ex,ex.gram.ex), btn=`<button class="rd62" data-a="deep" data-v="${g}">${ico('📖',26)}<span><b>Read the full explanation</b><small>${cards62(g).length} short cards</small></span></button>`; const after=S&&S.queue.slice(0,S.i).some(e=>e.slide&&e.slide.kind==='deep'); h=h.replace(old,()=>after?'':btn); } return h.replace(/(>|[\s(„,])(-\p{L}+)(?=[\s,.)<:;=]|$)/gu,'$1<span class="nb62">$2</span>'); };
+/* Grammar page: "Understand it" for every topic */
+const _gh62=vGramHub; vGramHub=function(){ let h=_gh62(); return h.replace(/<h3 class="sub42">Learn it<\/h3>((?:<button class="row42" data-a="gram"[\s\S]*?<\/button>)+)/g,(m,rows)=>{ const ids=[...rows.matchAll(/data-a="gram" data-v="(\w+)"/g)].map(a=>a[1]).filter(g=>DEEP[g]); if(!ids.length) return m; const R=rows.split(/(?=<button class="row42")/).filter(Boolean); return `<h3 class="sub42">Understand it</h3>${R.filter(r=>ids.some(g=>r.includes(`data-v="${g}"`))).map(r=>r.replace('data-a="gram"','data-a="deep"').replace(/<small>[\s\S]*?<\/small>/,s=>{ const g=/data-v="(\w+)"/.exec(r)[1]; return `<small>${esc(GR62(g).en)} · ${cards62(g).length} cards${(P.deep||{})[g]?' · read ✓':''}</small>`; })).join('')}`+m.replace('Learn it','Table and exercises'); }); };
 
 /* ============ v36.0: every exercise is one screen ============ */
 const FIT={k:null,lv:0}; 
