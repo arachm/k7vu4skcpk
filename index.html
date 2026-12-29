@@ -2340,7 +2340,7 @@ const player=new Audio(); player.preload='auto';
    While you practise, a silent tone keeps the output awake, so every recording starts and ends in full. */
 let KEEP=null, keepT=0;
 function audioWarm(){ try{ actx=actx||new (window.AudioContext||window.webkitAudioContext)(); if(actx.state==='suspended') actx.resume();
-  if(!KEEP){ const o=actx.createOscillator(), g=actx.createGain(); o.frequency.value=30; g.gain.value=0.0003; o.connect(g); g.connect(actx.destination); o.start(); KEEP={o,g}; }
+  if(!KEEP){ const g=actx.createGain(), o=actx.createConstantSource?actx.createConstantSource():actx.createOscillator(); if(o.offset) o.offset.value=1; else o.frequency.value=1; g.gain.value=0; g.gain.linearRampToValueAtTime(0.00004,actx.currentTime+.5); o.connect(g); g.connect(actx.destination); o.start(); KEEP={o,g}; }
   clearTimeout(keepT); keepT=setTimeout(audioSleep,90000); }catch(e){} }
 function audioSleep(){ try{ if(KEEP){ KEEP.o.stop(); KEEP.o.disconnect(); KEEP=null; } }catch(e){ KEEP=null; } }
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden') audioSleep(); });
@@ -2658,11 +2658,12 @@ function startMic(){
   rec.onresult=e=>{
     if(!S||S.token!==tok) return;
     const r=e.results[e.results.length-1];
-    if(!r.isFinal){ ex.live=[...e.results].map(x=>x[0].transcript).join(' '); const el=$('#live'); if(el) el.textContent='„'+ex.live+'…“'; return; }
+    if(!r.isFinal){ ex.live=coll61([...e.results].map(x=>x[0].transcript).join(' '),(ex.item||{}).cz||''); const el=$('#live'); if(el) el.textContent='„'+ex.live+'…“'; return; }
     finished=true;
     const alts=[...r].map(a=>a.transcript); let best=null;
     const targets=ex.item.alts?ex.item.alts.flatMap(GALL):[ex.item.cz];
-    for(const a of alts) for(const t of targets){const v=evalSpeech(a,t); if(!best||v.score>best.score) best={...v,heard:a,target:t};}
+    for(const a of alts) for(const t of targets){const v=evalSpeech(a,t); if(!best||v.score>best.score) best={...v,heard:v.heard||a,target:t};}
+    if(best.score<(ex.thr||.75)||ex.item.rlk==='re'&&best.score<.9){ const o=own61(ex,alts); if(o){ best=o; ex.own=true; } }
     ex.listening=false; ex.live=null; ex.heard=best.heard; ex.score=best.score; ex.marks=best.marks; ex.tries++;
     ex.best=Math.max(ex.best||0,best.score);
     const pct=Math.round(best.score*100); P.pron=P.pron||{}; if(pct>(P.pron[ex.item.id]||0)){P.pron[ex.item.id]=pct; dirty();}
@@ -2681,7 +2682,7 @@ function check(){
   const ex=cur(); if(!ex||ex.done) return; const i=$('#wr'); const v=i?i.value:(ex.val||''); ex.val=v;
   if(!norm(v)) return;
   const tg=ex.gtype?altForms(ex.item.w):[ex.item.cz];
-  const ok=tg.some(t=>norm(v)===norm(t)); ex.done=true; ex.ok=ok;
+  const ok=tg.some(t=>norm(v)===norm(t)||norm(coll61(v,t))===norm(t)); ex.done=true; ex.ok=ok;
   ex.near=!ok&&tg.some(t=>strip(norm(v))===strip(norm(t)));
   if(ok){ding();setTimeout(()=>say(ex.item.cz,false,ex.item.id),180);} else buzz();
   finishEx(ex,ok); fb(ok,ex); render();
@@ -7903,7 +7904,7 @@ function vGuide(){
   ${T.map(([e,t,en])=>`<div class="gitem">${ico(e,34)}<div><b>${t}</b><span class="en">${en}</span></div></div>`).join('')}
   <button class="cta alt" data-a="introagain" style="margin-top:12px">${bl('▶️','Spustit úvod znovu')}</button>`;
 }
-const APP_VER='36.0', APP_DATE='27. 12. 2026';
+const APP_VER='36.1', APP_DATE='27. 12. 2026';
 function vProfile(){
   const L=learnedAll().length, sk=streakNow(), vis=TOWNS.slice(1).filter(townDone).length;
   return `<div class="phero"><span class="pav">${chr(samId(),'happy',84)}</span><div><b>Sam</b><span>${esc(curTown().n)} · ${plW(L)}</span></div></div>
@@ -8497,7 +8498,7 @@ teachHTML=function(ex){ const s=ex.slide||{}, x=ex.item;
 const _auto34=autoplay; autoplay=function(){ const ex=cur(); if(ex&&ex.t==='teach'&&ex.slide&&ex.slide.kind==='rl34'){ say(ex.item.cz,false,ex.item.id); return; } return _auto34(); };
 function rlDo(uid){ curUnit=uid; S=null; begin('rl','Do it for real',[mk('teach',RL34[uid].PH[0][0],[],{slide:{kind:'rldo34',uid},nograde:true})],{uid}); if(S) S.rlk='do'; }
 /* --- lesson path: speak from the first step; words, conversation, grammar and real life take turns; the book extras stay open --- */
-LPG.push(['s1','🗣️','1 · Start talking','First phrases and first words'],['s2','🏠','2 · Everyday phrases','More phrases and words'],['s3','💬','3 · Conversation','Understand and answer'],['s4','🧩','4 · Your own sentences','Grammar you need, then build sentences'],['s5','🌍','5 · Real life','Out of the app: shops, streets, phone calls'],['s6','🏁','6 · Check','80 % opens the next lesson'],['sx','📚','More from the book','Everything else the textbook has in this lesson. Always open, in any order.']);
+LPG.push(['s1','🗣️','1 · Start talking','First phrases and first words'],['s2','🏠','2 · Everyday phrases','More phrases and words'],['s3','💬','3 · Conversation','Understand and answer'],['s4','🧩','4 · Your own sentences','Grammar, your own sentences, quick replies'],['s5','🌍','5 · Real life','Out of the app: shops, streets, phone calls'],['s6','🏁','6 · Check','80 % opens the next lesson'],['sx','📚','More from the book','Everything else the textbook has in this lesson. Always open, in any order.']);
 const _lp34=lpNodes;
 lpNodes=function(uid){ const N=_lp34(uid); if(CRS[uid]||!RL34[uid]) return N; const D=RL34[uid], out=[], used=new Set();
   const put=(g,L)=>L.forEach(n=>{ if(n&&!used.has(n.k)){ used.add(n.k); out.push({...n,g}); } });
@@ -8506,8 +8507,8 @@ lpNodes=function(uid){ const N=_lp34(uid); if(CRS[uid]||!RL34[uid]) return N; co
   const mi=k=>D.MI[k]&&add(k?'s5':'s3','rm'+k,D.MI[k].icon,D.MI[k].en,'Role-play · you speak, '+rol42(D.MI[k].role)+' answers',()=>startMission(D.MI[k].id));
   put('s1',K(/^over$/)); ph(0); put('s1',W.slice(0,h)); put('s1',K(/^r0$/));
   ph(1); ph(3); put('s2',W.slice(h)); put('s2',K(/^r1$/));
-  put('s3',K(/^dD/)); add('s3','qr','💬','Quick replies','Someone asks, you answer',()=>rlRep(uid)); mi(0);
-  put('s4',K(/^gG/)); D.PT.forEach((_,k)=>{ if(k%2) return; const ks=[k,k+1].filter(j=>D.PT[j]); add('s4','qt'+(k/2),'🧩',D.pt[k][1]+(D.pt[k+1]?' · '+D.pt[k+1][1]:''),'Build your own sentences',()=>rlPat(uid,ks)); }); if(K(/^gG/).length) put('s4',K(/^r2$/));
+  put('s3',K(/^dD/)); mi(0);
+  put('s4',K(/^gG/)); D.PT.forEach((_,k)=>{ if(k%2) return; const ks=[k,k+1].filter(j=>D.PT[j]); add('s4','qt'+(k/2),'🧩',D.pt[k][1]+(D.pt[k+1]?' · '+D.pt[k+1][1]:''),'Build your own sentences',()=>rlPat(uid,ks)); }); add('s4','qr','💬','Quick replies','Someone asks, you answer',()=>rlRep(uid)); if(K(/^gG/).length) put('s4',K(/^r2$/));
   ph(2); ph(4); put('s5',K(/^lP/)); mi(1); add('s5','qx','🔀','Mixed practice','16 tasks, different every time',()=>rlMix(uid)); add('s5','do','🌍','Do it for real','Three small tasks outside the app',()=>rlDo(uid));
   put('s6',K(/^big$/)); put('sx',N.filter(n=>!/^mRM/.test(n.k))); return out; };
 const core34=N=>N.filter(n=>n.g!=='sx');
@@ -9216,7 +9217,7 @@ if(S&&view==='session') render();
    "html #app.one60.one60.one60" = the lesson page. Height = what you can see (also with the keyboard open). The picture takes the space that is left. */
 html.one60,html.one60 body{overflow:hidden!important;height:100%;overscroll-behavior:none}
 html #app.one60.one60.one60{--pt:25px;--av:54px;--g:12px;--op:50px;--of:18px;--pmin:128px;--pmax:210px;--ab:52px;--mic:80px;--ph:18px;--foot:76px;
- height:var(--H,100dvh)!important;min-height:0!important;padding:8px 16px 0!important;display:flex!important;flex-direction:column;overflow:hidden;box-sizing:border-box}
+ height:var(--H,100dvh)!important;min-height:0!important;padding:14px 16px 0!important;display:flex!important;flex-direction:column;overflow:hidden;box-sizing:border-box}
 html #app.one60.one60.one60[data-lv="1"]{--pt:23px;--av:46px;--g:10px;--op:48px;--of:17px;--pmin:104px;--ab:48px;--mic:72px}
 html #app.one60.one60.one60[data-lv="2"]{--pt:21px;--av:40px;--g:8px;--op:45px;--of:16px;--pmin:84px;--ab:44px;--mic:66px}
 html #app.one60.one60.one60[data-lv="3"]{--pt:19px;--av:0px;--g:7px;--op:44px;--of:16px;--pmin:70px;--ab:44px;--mic:60px}
@@ -9226,7 +9227,7 @@ html #app.one60.one60.one60 .rsm{position:absolute;left:16px;right:16px;top:58px
 html #app.one60.one60.one60 .ex{flex:1 1 0;min-height:0!important;margin:0!important;padding:4px 0 0!important;display:flex!important;flex-direction:column;gap:var(--g);overflow-x:hidden;overflow-y:auto;scrollbar-width:none;position:relative}
 html #app.one60.one60.one60 .ex::-webkit-scrollbar{display:none}
 html #app.one60.one60.one60:not(.has-foot) .ex{margin-bottom:var(--foot)!important}
-html #app.one60.one60.one60 .ex{padding-bottom:10px!important}
+html #app.one60.one60.one60 .ex{padding:4px 5px 10px!important;margin-left:-5px!important;margin-right:-5px!important}
 html #app.one60.one60.one60.air60{--op:54px;--av:58px}html #app.one60.one60.one60.air60 .tlist{gap:10px!important}html #app.one60.one60.one60.air60 .qaplay .cta{min-height:58px!important;font-size:18px!important}
 html #app.one60.one60.one60 .ex>*{flex:0 0 auto;margin:0!important;max-width:100%}
 /* the space above and below the middle part is always equal */
@@ -9376,6 +9377,11 @@ html #app.one60.one60.one60[data-lv="1"] .pt34 .ptl34,html #app.one60.one60.one6
 html #app.one60.one60.one60[data-lv="1"] .pt34 .ptr34{padding:5px 10px!important;min-height:44px!important;margin:0!important;line-height:1.2!important}
 html #app.one60.one60.one60[data-lv="2"] .pt34 .ptr34{padding:3px 10px!important;min-height:42px!important;margin:0!important;line-height:1.15!important}
 html #app.one60.one60.one60[data-lv="2"] .pt34 .ptr34 b{font-size:15.5px!important}html #app.one60.one60.one60[data-lv="2"] .pt34 .ptr34 small{font-size:13px!important}
+.say61{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;background:var(--card);border-radius:14px;padding:10px 14px;text-align:left}
+.say61 span{display:flex;flex-direction:column;gap:2px;min-width:0}.say61 small{font-size:11.5px;font-weight:800;letter-spacing:.05em;color:var(--blue)}
+.say61 b{font-size:18px;line-height:1.25}.say61 em{font-style:normal;font-size:13.5px;line-height:1.25;color:var(--mute)}
+.own61{margin:0;text-align:center;font-size:14.5px;font-weight:700;color:var(--ok,#1F7A3D)}
+.dhead .you61{display:inline!important;font-size:inherit!important}
 </style>
 <script>/*V360START*/
 /* ============ v36.0: one memory for words, phrases, sentences and mistakes ============
@@ -9474,6 +9480,49 @@ const _nav60=navHTML; navHTML=function(){ const n=nToday60(); let h=_nav60().rep
 const _rs60=render; render=function(){ _rs60.apply(this,arguments); try{ if(view==='settings'){ const f=[...app.querySelectorAll('.fold42')].find(d=>/After a correct answer/.test(d.querySelector('summary').textContent)), b=f&&f.querySelector('.sb42'); if(b&&!b.querySelector('[data-c=rcn]')) b.insertAdjacentHTML('beforeend',`<h3 class="h60">Reminders from earlier lessons</h3><div class="themepick">${[['few','Few'],['normal','Normal'],['many','Many']].map(([v,l])=>`<label><input type="radio" name="rcn" data-c="rcn" value="${v}" ${rcn60()===v?'checked':''}><span>${l}</span></label>`).join('')}</div>`); } }catch(z){} };
 document.addEventListener('change',e=>{ if(e.target&&e.target.dataset&&e.target.dataset.c==='rcn'){ P.settings.rcn=e.target.value; dirty(); } });
 
+/* ============ v36.1: speaking tasks say what to say, own answers count, formal forms count, soft end of sounds ============ */
+/* děkuji = děkuju, jmenuji = jmenuju, pracují = pracujou, mohu = můžu: both are correct Czech. The phone always writes the formal one. */
+const PAIR61={mohu:'můžu',mohou:'můžou',nemohu:'nemůžu',nemohou:'nemůžou',píši:'píšu',myslím:'myslim',lépe:'líp',méně:'míň',děkuji:'děkuju',mně:'mě'};
+const same61=(h,t)=>h===t||(h.endsWith('ji')&&t===h.slice(0,-1)+'u')||(h.endsWith('ju')&&t===h.slice(0,-1)+'i')||(h.endsWith('jí')&&t===h.slice(0,-1)+'ou')||(h.endsWith('jou')&&t===h.slice(0,-2)+'í')||PAIR61[h]===t||PAIR61[t]===h;
+function coll61(heard,target){ const T=new Set(norm(target).split(' ')); return String(heard).split(/(\s+)/).map(w=>{ const h=norm(w); if(!h||T.has(h)||h.includes(' ')) return w; for(const t of T) if(same61(h,t)) return /^\p{Lu}/u.test(w)?t[0].toUpperCase()+t.slice(1):t; return w; }).join(''); }
+/* your own name is always right */
+function name61(heard,target){ const m=/(jsem|[jJ]menuju se) (Adam|Eva|Sam)(?!\p{L})/u.exec(target); if(!m) return target; const h=/(?:^| )(?:jsem|jmenuju se|jmenuji se) (\p{L}{2,})/u.exec(norm(heard)); return h&&!NOTN61.has(h[1])?target.replace(m[2],h[1][0].toUpperCase()+h[1].slice(1)):target; }
+const NOTN61=new Set('tady rád ráda z ze v ve na doma student studentka učitel učitelka dobře moc taky se ten ta to unavený unavená nemocný nemocná'.split(' '));
+const _ev61=evalSpeech; evalSpeech=function(h,t){ const t2=name61(h,t), h2=coll61(h,t2), r=_ev61(h2,t2); r.heard=h2; if(t2!==t) r.said=t2; return r; };
+/* questions about you: any answer in the right form is right */
+const NOM61=new Set('praha ostrava kanada amerika čína varšava moskva ukrajina austrálie anglie|x německo polsko rakousko slovensko česko maďarsko rusko turecko španělsko portugalsko chorvatsko brno'.split(' '));
+const ow61=(...a)=>new RegExp('^(?:ano|ne|jo|jasně|určitě)$'+(a.length?'|'+a.join('|'):''),'u'), oq61=t=>new RegExp(t,'u');
+const PLACE61='(?:v|ve|na|u) \\p{L}{2,}|doma|tady|venku';
+const OWN61=[
+ [/^jak se jmenujete/,oq61('(?:jmenuju se|^jsem|^já jsem) \\p{L}{2,}')],[/^odkud (jste|jsi)/,oq61('^(?:já )?(?:jsem )?(?:z|ze) (\\p{L}{3,})'),1],[/^co děláte\??$/,oq61('^(?:já )?(?:jsem|dělám|pracuju|studuju) (?!doma|dobře)\\p{L}{2,}')],[/^jak se máte/,oq61('dobře|skvěle|výborně|ujde|špatně|nic moc|fajn')],[/^mluvíte česky/,ow61('trochu|málo|učím se|mluvím')],
+ [/^kde bydlíte/,oq61('^(?:bydlím )?(?:v|ve|na|u) (\\p{L}{2,})'),1],[/^kam jdeš/,oq61('^(?:jdu )?(?:do|na|k|ke) \\p{L}{2,}|^(?:jdu )?domů$')],[/^kde jsi/,oq61('^(?:jsem )?(?:'+PLACE61+')')],[/^jak jedeš do práce/,oq61('^(?:jedu |jezdím |jdu |chodím )?(?:tramvají|autobusem|autem|vlakem|metrem|trolejbusem|na kole|pěšky)')],[/^líbí se vám/,ow61('^(?:ano |ne )?(?:moc|trochu|líbí|nelíbí)')],
+ [/^kde pracujete/,oq61('^(?:pracuju )?(?:'+PLACE61+')')],[/^jak dlouho se učíte|^jak dlouho jste v/,oq61('(?:rok|roky|roku|let|měsíc|měsíce|měsíců|týden|týdny|týdnů)$|dlouho$|krátce$')],[/^proč se učíte/,oq61('^protože \\p{L}+')],
+ [/^co si dáte k pití/,oq61('^(?:dám si|chci|chtěl bych|chtěla bych)? ?(?:\\p{L}+ )?(?:vodu|pivo|čaj|kávu|kafe|víno|limonádu|džus|kolu|minerálku|mléko|kakao|espresso)')],[/^a k jídlu/,oq61('^(?:dám si|chci|chtěl bych|chtěla bych) (?!vodu|pivo|čaj|kávu|víno|limonádu|džus|kolu)\\p{L}{2,}')],[/^malou, nebo velkou/,oq61('malou|velkou')],[/^zvlášť, nebo/,oq61('^zvlášť|^dohromady')],[/^kartou, nebo/,oq61('kartou|hotově')],[/^chcete tašku/,ow61('^(?:ano prosím|ne děkuju|ne nechci|ano chci)')],[/^máte kartičku/,ow61('mám kartičku|^ano mám$|^ne nemám$|^nemám$|^mám$')],[/^rozumíte/,ow61('rozumím|nerozumím|trochu')],
+ [/^máte sourozence/,ow61('mám .*(?:bratr|sestr|sourozen)|^(?:ne )?nemám')],[/^kolik je vám let/,oq61('^je mi \\p{L}{3,}|^(?!mám|jsou|jsem)\\p{L}{4,}(?: \\p{L}{3,}){0,2}(?: let)?$')],[/^jak se jmenuje vaše/,oq61('^jmenuje se \\p{L}{2,}')],[/^co dělá tvůj/,oq61('^(?:můj bratr )?(?:je(?! mu)|pracuje|studuje|dělá) \\p{L}{2,}|nemám bratra')],[/^jaká je vaše/,oq61('^(?:moje šéfová )?je (?:moc )?(?!v |mi )\\p{L}{3,}|nemám')],[/^jste (ženatý|vdaná)/,ow61('ženatý|vdaná|manžel|přítel|rozveden|svobodn|^(?:ano )?jsem$|^(?:ne )?nejsem$')],[/^příjmení/,oq61('^(?!je |mám )\\p{L}{2,}$|napíšu to$')],[/^bydlíte tady s rodinou/,ow61('bydlím|rodina|^ne sám$|^ne sama$')],
+ [/^máš v sobotu čas/,ow61('mám čas|nemám čas|nemůžu|můžu|bohužel')],[/^sejdeme se/,ow61('hodí|nehodí|můžu|nemůžu|dobře|dobrý nápad')],[/^nechceš jít/,ow61('chci|nechci|rád|ráda|nemůžu|nemám čas|umím|neumím|dobrý nápad')],[/^hodí se vám/,ow61('hodí|nehodí|můžu|nemůžu|mám čas|nemám čas')],[/^znáš petru/,ow61('znám|neznám')],[/^už jsi/,ow61('ještě ne|^(?:ano )?už')],
+ [/^co děláš večer|^co budeš dělat|^co děláš na silvestra/,oq61('^(?:večer |o víkendu )?(?:budu|nic|jdu|jedu|pojedu|půjdu|vařím|čtu|dívám|učím|ještě nevím|nevím)(?: |$)')],[/^co (rád|ráda) děláš|^co děláte, když/,oq61('^(?:rád|ráda) \\p{L}{2,}|^(?:baví mě|chodím|hraju|čtu|vařím|sportuju|spím|cestuju)(?: |$)')],[/^jak vypadá váš normální den/,oq61('(?:vstávám|jdu|jedu|pracuju|učím|snídám|obědvám|večeřím)')],[/^jak vypadá váš byt/,oq61('má \\p{L}+|je (?:moc )?(?:malý|velký|hezký|světlý|starý|nový|moderní|útulný)')],[/^jak vypadá váš kolega/,oq61('má \\p{L}+ (?:vlasy|oči|vousy)|je (?:moc )?(?:vysoký|malý|mladý|starý|hubený|silný|hezký)')],
+ [/^v kolik začínáte/,oq61('^(?:začínám )?(?:v|ve) \\p{L}+')],[/^co jsi (dělal|dělala) včera/,oq61('(?:^| )(?:byl|byla|dělal|dělala|pracoval|pracovala|vařil|vařila|četl|četla|spal|spala|učil|učila|díval|dívala|hrál|hrála|šel|šla)(?: |$)|^nic$')],[/^kde jste (byl|byla) na dovolené|^kde jste byli|^kde jste se narodil/,oq61('^(?:(?:byl|byla|byli|narodil|narodila) (?:jsem|jsme)(?: se)? )?(?:'+PLACE61+')')],
+ [/^ve kterém patře/,oq61('^(?:bydlím )?(?:v|ve) (?:\\p{L}+ patře|přízemí)')],[/^na jak dlouho/,oq61('^na \\p{L}+')],[/^kam pojedete/,oq61('^(?:pojedu |pojedeme )?(?:do|na|k|ke) \\p{L}+|^nikam$|^domů$')],[/^pojedeš autem/,oq61('^(?:pojedu )?(?:autem|vlakem|autobusem|letadlem)$')],[/^hraješ na něco/,ow61('hraju|nehraju|^(?:ano )?na \\p{L}+')],[/^půjdeš s námi/,ow61('půjdu|nepůjdu|dneska ne|možná|nemůžu|nemám čas|rád|ráda')],[/^nepůjdeme/,ow61('dobrý nápad|půjdeme|nemůžu|nemám čas|rád|ráda')],
+ [/^co vás bolí/,oq61('^bolí mě \\p{L}+|^mám (?:horečku|teplotu|rýmu|kašel|migrénu|chřipku|angínu)|v krku|^nic$')],[/^máte teplotu/,ow61('mám teplotu|nemám teplotu|^nemám$|třicet \\p{L}+')],[/^máte na něco alergii/,ow61('^(?:ano )?(?:mám alergii )?na \\p{L}+|nemám')],[/^jak dlouho vás/,oq61('^(?:od včera|\\p{L}+ (?:dny|den|dní|týden|týdny|týdnů|hodiny|hodin)|týden|od \\p{L}+)$')],[/^co je ti/,oq61('^mám (?!čas)\\p{L}+|bolí mě|^je mi (?:špatně|zima|horko|smutno)|^nic$')],
+ [/^kde přesně bydlíš/,oq61('^(?:bydlím )?(?:u|vedle|kousek od|blízko|naproti|v|ve|na) \\p{L}+')],[/^odkud jdeš/,oq61('^(?:jdu )?(?:z|ze|od) \\p{L}+')],[/^na které zastávce/,oq61('^(?:vystupuju )?(?:u|na) \\p{L}+')],[/^jakou máte velikost/,oq61('^(?:myslim (?:že )?|mám )?(?:s|m|l|xl|xs|třicet|čtyřicet|padesát)(?: |$)')],[/^máte nějakou slevu/,ow61('^(?:ano )?mám(?: \\p{L}+)*$|nemám')],[/^je tady volno/,ow61('volno|obsazeno|^ano prosím$')],[/^kdy chcete jet/,oq61('^(?:chci jet )?(?:dneska|zítra|ráno|večer|teď|hned|v \\p{L}+)')],[/^jak často/,oq61('krát|^často|každ|^nikdy|^jednou|^někdy')],[/^kdo dneska vaří/,oq61('vařím|^já$|nikdo')]];
+function own61(ex,alts){ const q=ex.ctx&&ex.item&&ex.item.rlk==='re'?norm(ex.ctx.cz):''; if(!q) return null; const qn=String(ex.ctx.cz).toLowerCase(), r=OWN61.find(o=>o[0].test(qn)); if(!r) return null;
+  for(const a of alts){ const h0=coll61(a,'jmenuju pracuju studuju hraju sportuju cestuju vystupuju myslim děkuju můžu nemůžu'), h=norm(h0), m=r[1].exec(h); if(!m) continue; if(r[2]&&m[1]&&(NOM61.has(m[1])||/o$/.test(m[1]))) continue; const L=h.split(' '); return {score:.96,heard:h0,target:ex.item.cz,own:1,marks:h0.split(/\s+/).filter(Boolean).map(w=>({w,m:'g'}))}; } return null; }
+/* what to say, in English, before you speak */
+const cue61=ex=>{ const x=ex.item, q=String(ex.ctx.cz).toLowerCase(), own=OWN61.some(o=>o[0].test(q)); return `<div class="say61">${ico('🎯',26)}<span><small>SAY IN CZECH</small><b>${esc(x.en)}</b>${own?'<em>Or answer about yourself. It counts too.</em>':''}</span></div>`; };
+const _vs61=vSession; vSession=function(){ let h=_vs61.apply(this,arguments); try{ const e=cur(); if(e&&e.t==='speak'&&e.ctx&&e.item&&e.item.rlk==='re'&&e.item.en){ if(!e.done&&e.hide) h=h.replace(/(<\/div>\s*)(<div class="prompt")/,(m,a,b)=>a+cue61(e)+b); if(e.done&&e.own) h=h.replace(/(<div class="models">|<div class="heard">|💡?\s*You can say:)/,(m)=>`<p class="own61">Your own answer is right too.</p>`+m); } }catch(z){} return h; };
+/* the man's version of the conversations gets its English too */
+try{ Object.values(RLM).forEach(m=>m.lines.forEach((l,i)=>{ if(l[0]!=='B') return; const it=BYID[`${m.id}-${i}`]; if(!it) return; const f=[].concat(...(it.alts||[]).slice(0,1))[1]||'', F=EN43[f]||EN52[f]||it.en||''; const own=Object.getOwnPropertyDescriptor(it,'en'); if(own&&!own.configurable) return; Object.defineProperty(it,'en',{configurable:true,enumerable:true,get(){ const e=EN43[it.cz]||EN52[it.cz]; if(e) return e; return meF()?F:F.replace(/\bEva\b/g,'Adam').replace(/\(woman\)/g,'(man)').replace(/ (I'm|I’m) a woman/,''); },set(){} }); })); }catch(z){}
+/* who you are in this conversation */
+const you61=d=>{ try{ for(const i of dItems(d)) if(i.who==='B'){ const m=/(?:jsem|[jJ]menuju se) (Adam|Eva|Sam)(?!\p{L})/u.exec(i.cz); if(m) return m[1]; } }catch(z){} return ''; };
+try{ RLM['RM-L1-0'].cast='petra'; }catch(z){}
+const _vd61=vSession; vSession=function(){ let h=_vd61.apply(this,arguments); try{ const e=cur(); if(e&&e.t==='dlisten'){ const n=you61(e.dlg); h=h.replace(/ Ty<\/span>/,n?` You are <b class="you61">${n}</b></span>`:' You</span>'); } }catch(z){} return h; };
+/* --- soft end: the sound fades out right after the last word, so nothing is heard after it (and long silent endings do not slow down a conversation) --- */
+const END61={}; let watch61=0;
+async function end61(id,b64){ if(END61[id]!==undefined||!b64) return; END61[id]=0; try{ actx=actx||new (window.AudioContext||window.webkitAudioContext)(); const bin=atob(b64), u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i); const B=await actx.decodeAudioData(u.buffer), d=B.getChannelData(0), n=Math.round(B.sampleRate*.01), L=[]; let mx=0; for(let i=0;i+n<=d.length;i+=n){ let s=0; for(let j=i;j<i+n;j+=2) s+=d[j]*d[j]; const r=Math.sqrt(s*2/n); L.push(r); if(r>mx) mx=r; } let k=L.length-1; while(k>0&&L[k]<mx*.006) k--; END61[id]=(k+1)*.01; }catch(e){} }
+function soft61(){ clearInterval(watch61); const id=player.dataset.id; try{ player.volume=1; }catch(e){} watch61=setInterval(()=>{ if(player.dataset.id!==id||player.ended||player.paused){ clearInterval(watch61); return; } const e=END61[id]; if(!e) return; const over=player.currentTime-(e+.07); if(over<0) return; if(over<.09*(player.playbackRate||1)&&player.duration-player.currentTime>.02){ try{ player.volume=Math.max(0,1-over/.08); }catch(z){} return; } clearInterval(watch61); player.pause(); try{ player.volume=1; }catch(z){} player.dispatchEvent(new Event('ended')); },16); }
+player.addEventListener('playing',soft61);
+const _say61=say; say=function(text,slow,idOver,onEnd){ _say61(text,slow,idOver,onEnd); try{ const id=player.dataset.id; if(id&&typeof AUDIO_DATA!=='undefined'&&AUDIO_DATA[id]) end61(id,AUDIO_DATA[id]); }catch(e){} };
+
 /* ============ v36.0: every exercise is one screen ============ */
 const FIT={k:null,lv:0}; 
 const seeH60=()=>{ const v=window.visualViewport; return Math.round(v&&v.scale<1.05?Math.min(v.height,innerHeight):innerHeight); };
@@ -9488,13 +9537,24 @@ const over60=ex=>ex.scrollHeight>ex.clientHeight+1;
 function fit60(){ const on=view==='session'&&!!S&&!!app.querySelector('.ex'); document.documentElement.classList.toggle('one60',on); app.classList.toggle('one60',on); if(!on){ app.classList.remove('kb60'); app.removeAttribute('data-lv'); return; }
   const ex=shape60(), H=seeH60(), e=cur(); app.style.setProperty('--H',H+'px'); const kb=H<540&&!!app.querySelector('.wr:not([disabled])'); app.classList.toggle('kb60',kb); if(window.scrollY) window.scrollTo(0,0);
   const long=['teach','gtab','ltrans','dlisten','fintro','pintro','lplay'].includes(e.t)&&!(e.slide&&e.slide.kind==='rl34'), max=long?2:4, key=S.token+'|'+S.i+'|'+H; let lv=FIT.k===key?FIT.lv:0; const y=ex.scrollTop; ex.classList.remove('long60','end60'); if(FIT.k!==key) FIT.air=null; app.classList.toggle('air60',!!FIT.air);
-  app.dataset.lv=lv; while(lv<max&&over60(ex)) app.dataset.lv=++lv; if(long&&over60(ex)) app.dataset.lv=lv=1; FIT.k=key; FIT.lv=lv; tidy60();
+  ex.dataset.k=posKey(); app.dataset.lv=lv; while(lv<max&&over60(ex)) app.dataset.lv=++lv; if(long&&over60(ex)) app.dataset.lv=lv=1; FIT.k=key; FIT.lv=lv; tidy60();
   if(FIT.air===null){ let f=ex.clientHeight-14; [...ex.children].forEach(c=>{ f-=c.offsetHeight+12; }); FIT.air=!kb&&lv===0&&f>130&&!!ex.querySelector(':scope>.tlist')&&!ex.querySelector('.bigpic>span:not(.mean43)'); if(FIT.air){ app.classList.add('air60'); if(over60(ex)){ FIT.air=false; app.classList.remove('air60'); } } }
-  if(over60(ex)){ ex.classList.add('long60'); ex.scrollTop=y; more60(); if(!ex.dataset.l){ ex.dataset.l=1; ex.addEventListener('scroll',more60,{passive:true}); } } }
+  { const q=ex.querySelector('.qactx'); if(q&&HOLD61.k===posKey()&&HOLD61.q&&!q.querySelector('.hi')) q.scrollTop=HOLD61.q; }
+  if(over60(ex)){ ex.classList.add('long60'); ex.scrollTop=HOLD61.k===posKey()?HOLD61.y:y; more60(); if(!ex.dataset.l){ ex.dataset.l=1; ex.addEventListener('scroll',more60,{passive:true}); } } }
 /* long pages: the button turns the page until everything was on the screen, then it says Next */
 function more60(){ const ex=app.querySelector('.ex.long60'); if(!ex) return; const end=ex.scrollTop+ex.clientHeight>=ex.scrollHeight-6; ex.classList.toggle('end60',end); const b=app.querySelector('.foot [data-a="next"].cta'); if(b){ const t=end?'Next →':'More ↓'; if(b.textContent!==t) b.textContent=t; } }
-document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('#app.one60 .foot [data-a="next"].cta'), ex=b&&app.querySelector('.ex.long60'); if(!ex||ex.classList.contains('end60')) return; e.stopPropagation(); e.preventDefault(); ex.scrollBy({top:ex.clientHeight-44,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); },true);
-const _rf60=render; render=function(){ _rf60.apply(this,arguments); try{ fit60(); }catch(z){} };
+document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('#app.one60 .foot [data-a="next"].cta'), ex=b&&app.querySelector('.ex.long60'); if(!ex||ex.classList.contains('end60')) return; e.stopPropagation(); e.preventDefault(); hand61(); const y=ex.scrollTop, H=ex.clientHeight; let to=y+H-44; const L=[...ex.querySelectorAll('.bub,.card,tr,.line,li,.ptr34,.phr,.note,.why,p,:scope>*')].filter(q=>q.offsetHeight&&q.offsetHeight<H*.8).map(q=>[topIn(ex,q),q.offsetHeight]).filter(q=>q[0]+q[1]>y+H-20&&q[0]>y+H*.35&&q[0]<=y+H).sort((a,b)=>a[0]-b[0]); if(L.length) to=L[0][0]-8; go61(ex,to); },true);
+/* v36.1: the same task drawn again (after every spoken line, for example) keeps its place; new task = top */
+const HOLD61={k:null,y:0,q:0,t:0,p:''}; const posKey=()=>view==='session'&&S?S.token+'|'+S.i:null;
+const keep61=()=>{ const ex=app.querySelector('.ex'); if(ex&&ex.dataset.k===posKey()){ const q=ex.querySelector('.qactx'); HOLD61.k=ex.dataset.k; HOLD61.y=ex.scrollTop; HOLD61.q=q?q.scrollTop:0; } else HOLD61.k=null; };
+const _rf60=render; render=function(){ keep61(); _rf60.apply(this,arguments); try{ fit60(); follow61(); }catch(z){} };
+/* the spoken line comes into view by itself. It never pulls you back up, and it waits when you have just moved the page yourself */
+const hand61=()=>{ HOLD61.t=Date.now(); };
+['touchstart','touchmove','wheel'].forEach(t=>document.addEventListener(t,e=>{ if(e.target&&e.target.closest&&e.target.closest('#app.one60 .ex')&&!(t==='touchstart')) hand61(); },{passive:true}));
+const go61=(ex,y)=>ex.scrollTo({top:Math.max(0,Math.min(y,ex.scrollHeight-ex.clientHeight)),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const topIn=(ex,el)=>el.getBoundingClientRect().top-ex.getBoundingClientRect().top+ex.scrollTop;
+function follow61(){ const ex=app.querySelector('.ex.long60'); if(!ex) return; const b=ex.querySelector('.playing'); if(!b||b.closest('.qactx')) return; if(Date.now()-HOLD61.t<2500) return;
+  const t=topIn(ex,b), h=b.offsetHeight, y=ex.scrollTop, H=ex.clientHeight; if(t+h>y+H-34) go61(ex,t-Math.max(10,Math.min(H*.3,H-h-60))); }
 let rz60=0; const refit60=()=>{ cancelAnimationFrame(rz60); rz60=requestAnimationFrame(()=>{ if(view==='session'&&S) try{ fit60(); }catch(z){} }); };
 addEventListener('resize',refit60); if(window.visualViewport){ visualViewport.addEventListener('resize',refit60); visualViewport.addEventListener('scroll',()=>{ if(app.classList.contains('one60')&&(window.scrollY||visualViewport.offsetTop)) window.scrollTo(0,0); }); }
 try{ document.fonts&&document.fonts.ready.then(refit60); }catch(z){}
