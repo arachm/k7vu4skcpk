@@ -2,7 +2,7 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
@@ -2421,7 +2421,7 @@ function introNew(q,kind){
   if(kind==='test'||kind==='big') return q;
   const DRILL=['gapx','write','arrange','speak','choose','pic2text','mcq','find'];
   const out=[], done=new Set(q.filter(e=>e.t==='kwintro').map(e=>e.item.id));
-  q.forEach(e=>{ const x=e.item; if(x&&x.gen&&!x.nointro&&DRILL.includes(e.t)&&!done.has(x.id)&&!sSeen(x.id)){
+  q.forEach(e=>{ const x=e.item; if(x&&!e.rc&&x.gen&&!x.nointro&&DRILL.includes(e.t)&&!done.has(x.id)&&!sSeen(x.id)){
     const k=mk('kwintro',x,[],{nograde:true}); out.push(k); done.add(x.id);
     // one step earlier when the step before is a task, so you do not answer straight after seeing the answer
     const i=out.length-1; if(i>0&&DRILL.includes(out[i-1].t)&&out[i-1].item.id!==x.id){ [out[i-1],out[i]]=[out[i],out[i-1]]; } }
@@ -4550,7 +4550,7 @@ const missKey=x=>x&&x.id&&BYID[x.id]&&!/^(CR|Q|MW)/.test(x.id)?x.id:(x&&x.w?'T:'
 function noteMiss(ex,ok){ try{ if(!ex||!ex.item||['intro','kwintro','teach','gtab','fintro','pintro','dlisten','lplay','ltrans'].includes(ex.t)) return; const x=ex.item, k=missKey(x); if(!k) return;
   P.miss=P.miss||{}; const r=P.miss[k];
   if(ok){ if(r){ r.n=Math.max(0,r.n-1); if(!r.n) delete P.miss[k]; } return; }
-  P.miss[k]={n:Math.min(9,((r&&r.n)||0)+1),t:Date.now(),c:String((S&&S.title)||'').replace(/^\P{L}+/u,'').slice(0,40),d:k.startsWith('T:')?{cz:x.cz,w:x.w,wrong:x.wrong,img:x.img,en:x.en,why:x.why}:undefined};
+  P.miss[k]={n:Math.min(4,((r&&r.n)||0)+1),t:Date.now(),c:String((S&&S.title)||'').replace(/^\P{L}+/u,'').slice(0,40),d:k.startsWith('T:')?{cz:x.cz,w:x.w,wrong:x.wrong,img:x.img,en:x.en,why:x.why}:undefined};
   const ks=Object.keys(P.miss); if(ks.length>200) ks.sort((a,b)=>P.miss[a].t-P.miss[b].t).slice(0,ks.length-200).forEach(k=>delete P.miss[k]); }catch(e){} }
 function weakItems(){ return Object.entries(P.miss||{}).sort((a,b)=>b[1].n-a[1].n||b[1].t-a[1].t).map(([k,r])=>({k,r,x:k.startsWith('T:')?(r.d?{...r.d,id:'WK'+k.length+k.charCodeAt(3)}:null):BYID[k]})).filter(o=>o.x); }
 function weakEx(o){ const x=o.x;
@@ -5861,8 +5861,8 @@ const VARIETY=(x,pool)=>{ const r=Math.random(), one=toks(x.cz).length===1, ok=(
   if((x.gen||x.pat)&&r<.75) return mk('gapx',x,[],{nograde:true}); const P=pool.filter(y=>withImg(y)&&y.cz!==x.cz); return P.length>=3&&withImg(x)?mk(Math.random()<.5?'choose':'pic2text',x,[x,...sample(P,3)],{audio:1,nograde:true}):mk('intro',x,[]); };
 
 /* ---- more review: daily mix, weekly review, "Pamatuješ si?" recall inside lessons ---- */
-function mixQueue(n){ const L=learnedAll(), due=dueList().slice(0,6), W=weakItems().filter(o=>!o.k.startsWith('T:')).map(o=>o.x).slice(0,4); const base=[...new Set([...due,...W,...sample(L,n)])].slice(0,n);
-  VC={}; const pool=L.length>=8?L:ALL; const q=base.map(x=>VARIETY(x,pool)); const r=replyEx(), o=oddEx(); if(r) q.splice(3,0,r); if(o) q.splice(7,0,o);
+function mixQueue(n){ const L=learnedAll(), due=sample(dueList(),6), W=sample(weakItems().filter(o=>!o.k.startsWith('T:')).map(o=>o.x),4); const base=[...new Set([...due,...W,...sample(L,n)])].slice(0,n);
+  VC={}; const pool=L.length>=8?L:ALL; const q=base.map(x=>{ const e=VARIETY(x,pool); if(e&&e.item===x&&e.t!=='intro'&&st(x.id)&&st(x.id).d<=Date.now()) e.nograde=false; return e; }); const r=replyEx(), o=oddEx(); if(r) q.splice(3,0,r); if(o) q.splice(7,0,o);
   try{ const L7=g7Unlocked(); if(L7.length) sample(L7,2).forEach((id,i)=>g7Make(id,1).forEach(e=>q.splice(Math.min(q.length,4+i*5),0,e))); }catch(e){}
   try{ const U2=Object.keys(UEXTRA).filter(id=>Object.keys((P.lp||{})[id]||{}).some(k=>k[0]==='x')); if(U2.length) bookPool(sample(U2,1)[0],2).forEach((e,i)=>q.splice(Math.min(q.length,5+i*4),0,e)); }catch(e){}
   return q; }
@@ -7903,7 +7903,7 @@ function vGuide(){
   ${T.map(([e,t,en])=>`<div class="gitem">${ico(e,34)}<div><b>${t}</b><span class="en">${en}</span></div></div>`).join('')}
   <button class="cta alt" data-a="introagain" style="margin-top:12px">${bl('▶️','Spustit úvod znovu')}</button>`;
 }
-const APP_VER='35.2', APP_DATE='27. 12. 2026';
+const APP_VER='36.0', APP_DATE='27. 12. 2026';
 function vProfile(){
   const L=learnedAll().length, sk=streakNow(), vis=TOWNS.slice(1).filter(townDone).length;
   return `<div class="phero"><span class="pav">${chr(samId(),'happy',84)}</span><div><b>Sam</b><span>${esc(curTown().n)} · ${plW(L)}</span></div></div>
@@ -9212,5 +9212,294 @@ const _vs52=vSession; vSession=function(){ let h=_vs52.apply(this,arguments); tr
 if(S&&view==='session') render();
 
 /*V352END*/</script>
+<style id="v360">/* ============ v36.0: every exercise is exactly one screen ============
+   "html #app.one60.one60.one60" = the lesson page. Height = what you can see (also with the keyboard open). The picture takes the space that is left. */
+html.one60,html.one60 body{overflow:hidden!important;height:100%;overscroll-behavior:none}
+html #app.one60.one60.one60{--pt:25px;--av:54px;--g:12px;--op:50px;--of:18px;--pmin:128px;--pmax:210px;--ab:52px;--mic:80px;--ph:18px;--foot:76px;
+ height:var(--H,100dvh)!important;min-height:0!important;padding:8px 16px 0!important;display:flex!important;flex-direction:column;overflow:hidden;box-sizing:border-box}
+html #app.one60.one60.one60[data-lv="1"]{--pt:23px;--av:46px;--g:10px;--op:48px;--of:17px;--pmin:104px;--ab:48px;--mic:72px}
+html #app.one60.one60.one60[data-lv="2"]{--pt:21px;--av:40px;--g:8px;--op:45px;--of:16px;--pmin:84px;--ab:44px;--mic:66px}
+html #app.one60.one60.one60[data-lv="3"]{--pt:19px;--av:0px;--g:7px;--op:44px;--of:16px;--pmin:70px;--ab:44px;--mic:60px}
+html #app.one60.one60.one60[data-lv="4"]{--pt:17.5px;--av:0px;--g:5px;--op:44px;--of:15px;--pmin:54px;--ab:44px;--mic:56px}
+html #app.one60.one60.one60 .sbar{flex:none;margin:0 0 8px!important;padding:0!important;position:static!important;min-height:44px}
+html #app.one60.one60.one60 .rsm{position:absolute;left:16px;right:16px;top:58px;z-index:12;margin:0!important}
+html #app.one60.one60.one60 .ex{flex:1 1 0;min-height:0!important;margin:0!important;padding:4px 0 0!important;display:flex!important;flex-direction:column;gap:var(--g);overflow-x:hidden;overflow-y:auto;scrollbar-width:none;position:relative}
+html #app.one60.one60.one60 .ex::-webkit-scrollbar{display:none}
+html #app.one60.one60.one60:not(.has-foot) .ex{margin-bottom:var(--foot)!important}
+html #app.one60.one60.one60 .ex{padding-bottom:10px!important}
+html #app.one60.one60.one60.air60{--op:54px;--av:58px}html #app.one60.one60.one60.air60 .tlist{gap:10px!important}html #app.one60.one60.one60.air60 .qaplay .cta{min-height:58px!important;font-size:18px!important}
+html #app.one60.one60.one60 .ex>*{flex:0 0 auto;margin:0!important;max-width:100%}
+/* the space above and below the middle part is always equal */
+html #app.one60.one60.one60 .ex>.task~*:not(.task):nth-child(2 of :not(.rc60)){margin-top:auto!important}
+html #app.one60.one60.one60 .ex>:last-child{margin-bottom:auto!important}
+html #app.one60.one60.one60 .ex>.ans{margin-top:auto!important;margin-bottom:0!important}
+html #app.one60.one60.one60 .ex>.ans~:last-child{margin-bottom:0!important}
+/* instruction: smaller, one glance */
+html #app.one60.one60.one60 .task{gap:10px!important;align-items:center!important;margin:0 3px!important}
+html #app.one60.one60.one60 .task .guide,html #app.one60.one60.one60 .task .guide .chav,html #app.one60.one60.one60 .task .guide .av325{width:var(--av)!important;height:var(--av)!important;flex:none}
+html #app.one60.one60.one60 .task .guide img,html #app.one60.one60.one60 .task .guide svg{max-width:100%;max-height:100%}
+html #app.one60.one60.one60[data-lv="3"] .task .guide,html #app.one60.one60.one60[data-lv="4"] .task .guide{display:none!important}
+html #app.one60.one60.one60 .task .tbub{padding:8px 34px 8px 13px!important;min-height:0!important;flex:1 1 auto;margin:0!important}
+html #app.one60.one60.one60 .task .tbub b{font-size:16.5px!important;line-height:1.22!important}
+html #app.one60.one60.one60 .task .tbub .en{font-size:13.5px!important;line-height:1.28!important;margin-top:1px!important}
+html #app.one60.one60.one60[data-lv="3"] .task .tbub::before,html #app.one60.one60.one60[data-lv="4"] .task .tbub::before,html #app.one60.one60.one60[data-lv="3"] .task .tbub::after,html #app.one60.one60.one60[data-lv="4"] .task .tbub::after{display:none!important}
+html #app.one60.one60.one60[data-lv="3"] .task .tbub,html #app.one60.one60.one60[data-lv="4"] .task .tbub{padding:6px 34px 6px 12px!important}
+/* picture */
+html #app.one60.one60.one60 .bigpic{flex:1 1 0!important;min-height:var(--pmin)!important;max-height:var(--pmax)!important;height:auto!important;width:auto!important;aspect-ratio:1/1;margin-left:auto!important;margin-right:auto!important;padding:0!important}
+html #app.one60.one60.one60 .bigpic>span:not(.mean43),html #app.one60.one60.one60 .bigpic>svg,html #app.one60.one60.one60 .bigpic>img{width:84%!important;height:84%!important;display:grid!important;place-items:center}
+html #app.one60.one60.one60 .bigpic>span>img,html #app.one60.one60.one60 .bigpic>span>svg{width:100%!important;height:100%!important;object-fit:contain!important;margin:0!important;position:static!important}
+html #app.one60.one60.one60 .bigpic:has(>.mean43){flex:0 0 auto!important;aspect-ratio:auto;min-height:0!important;max-height:none!important;max-width:100%}
+html #app.one60.one60.one60 .bigpic>.mean43{font-size:clamp(17px,calc(var(--pt) - 3px),22px)!important;padding:13px 18px!important;line-height:1.3!important}
+/* text */
+html #app.one60.one60.one60 .ptext{font-size:var(--pt)!important;line-height:1.25!important;margin:0!important}
+html #app.one60.one60.one60 .ptext.gapline{line-height:1.35!important}
+html #app.one60.one60.one60 .prompt{margin:0!important;padding:0!important;gap:var(--g)!important;display:flex;flex-direction:column;align-items:center}
+html #app.one60.one60.one60 .qaq{margin:0!important;padding:0!important}html #app.one60.one60.one60 .qaq b{font-size:calc(var(--of) + 1px)!important;line-height:1.3}
+html #app.one60.one60.one60 .abtns{margin:0!important;gap:12px!important}
+html #app.one60.one60.one60 .abtn{width:var(--ab)!important;height:var(--ab)!important}html #app.one60.one60.one60 .abtn.slow{width:44px!important;height:44px!important}
+html #app.one60.one60.one60 .abtn svg{max-width:60%;max-height:60%}
+html #app.one60.one60.one60 .qaplay{margin:0!important}html #app.one60.one60.one60 .qaplay .cta{min-height:var(--op)!important;height:auto!important;font-size:17px!important;padding:5px 14px!important;margin:0!important}
+/* answers */
+html #app.one60.one60.one60 .tlist{gap:8px!important;margin:0!important}
+html #app.one60.one60.one60 .topt{min-height:var(--op)!important;padding-top:7px!important;padding-bottom:7px!important;font-size:var(--of)!important;line-height:1.25!important;margin:0!important}
+html #app.one60.one60.one60[data-lv="3"] .tlist,html #app.one60.one60.one60[data-lv="4"] .tlist{gap:6px!important}
+html #app.one60.one60.one60 .grid.ans{flex:1 1 0!important;min-height:min(300px,44vh)!important;max-height:340px!important;grid-auto-rows:minmax(0,1fr)!important;gap:10px!important;margin-top:0!important}
+html #app.one60.one60.one60 .ex>.prompt:has(~.grid.ans){margin-top:auto!important;margin-bottom:auto!important}
+html #app.one60.one60.one60 .grid.ans .tile{height:100%!important;min-height:0!important;aspect-ratio:auto!important;padding:6px!important;overflow:hidden}
+html #app.one60.one60.one60 .grid.ans .tile>.gpic32,html #app.one60.one60.one60 .grid.ans .tile>.emo3{width:auto!important;height:84%!important;aspect-ratio:1/1;max-width:90%!important;display:grid!important;place-items:center}
+html #app.one60.one60.one60 .grid.ans .tile>span>img,html #app.one60.one60.one60 .grid.ans .tile>span>svg{width:100%!important;height:100%!important;object-fit:contain!important;margin:0!important;position:static!important}
+html #app.one60.one60.one60 .grid.ans:has(.mean43){grid-template-columns:1fr!important;flex:0 0 auto!important;min-height:0!important;max-height:none!important;gap:8px!important}
+html #app.one60.one60.one60 .grid.ans:has(.mean43) .tile{min-height:var(--op)!important;height:auto!important}
+html #app.one60.one60.one60 .grid.ans .tile>.mean43{font-size:var(--of)!important;line-height:1.25!important}
+/* new word, phrase card */
+html #app.one60.one60.one60 .intro,html #app.one60.one60.one60 .ex>.card.rl34{flex:1 1 0!important;min-height:0!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:var(--g)!important;margin:0!important;position:relative}
+html #app.one60.one60.one60 .intro .bigpic{--pmax:240px;margin:0 auto!important}
+html #app.one60.one60.one60 .intro .en.ctr{margin:0!important;font-size:17px!important}
+html #app.one60.one60.one60 .intro .star{position:absolute!important;right:0;top:0;margin:0!important;width:44px;height:44px}
+html #app.one60.one60.one60 .ex>.card.rl34{padding:12px 14px!important;max-height:560px;margin:auto 0!important}
+html #app.one60.one60.one60 .rl34>*{margin:0!important;flex:none}
+html #app.one60.one60.one60 .rl34 .rp44{flex:1 1 0!important;min-height:var(--pmin)!important;max-height:200px!important;aspect-ratio:1/1;width:auto!important;height:auto!important;display:grid!important;place-items:center;overflow:hidden}
+html #app.one60.one60.one60 .rl34 .rp44>span{width:100%!important;height:100%!important;display:grid!important;place-items:center;min-height:0}
+html #app.one60.one60.one60 .rl34 .rp44 img{width:100%!important;height:100%!important;object-fit:contain!important}
+html #app.one60.one60.one60 .rl34 .rs34{padding:8px 12px!important;width:100%;box-sizing:border-box}html #app.one60.one60.one60 .rl34 .rs34 span{font-size:15px!important;line-height:1.3!important}
+html #app.one60.one60.one60 .rl34 .rcz34{font-size:var(--pt)!important;line-height:1.22!important}html #app.one60.one60.one60 .rl34 .ren34{font-size:16px!important;line-height:1.3!important}
+/* new grammar sentence */
+html #app.one60.one60.one60 .kwhead{margin:0!important;padding:10px 12px!important}html #app.one60.one60.one60 .kwintro{padding:0!important}
+/* typing */
+html #app.one60.one60.one60 .wt60{flex:1 1 0!important;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--g);width:100%}
+html #app.one60.one60.one60 .wt60>*{margin:0!important;flex:none}
+html #app.one60.one60.one60 .wr{height:52px!important;padding:6px 14px!important;font-size:22px!important;margin:0!important;flex:none}
+html #app.one60.one60.one60 .keys{margin:0!important;gap:6px 4px!important}html #app.one60.one60.one60 .key{height:44px!important;font-size:19px!important}
+html #app.one60.one60.one60 .ex:has(>.wt60)>.wt60{margin-top:0!important}
+/* building a sentence */
+html #app.one60.one60.one60 .ansline{min-height:56px!important;margin:0!important;padding:4px 0 6px!important}
+html #app.one60.one60.one60 .bank{margin:0!important;gap:8px!important}html #app.one60.one60.one60 .wtile{min-height:44px!important;padding:8px 13px!important;font-size:calc(var(--of) + 1px)!important;line-height:1.2!important}
+html #app.one60.one60.one60 .fb{margin:0!important}
+/* speaking */
+html #app.one60.one60.one60 .mic{width:var(--mic)!important;height:var(--mic)!important;margin:0 auto!important}html #app.one60.one60.one60 .mic svg{max-width:48%;max-height:48%}
+html #app.one60.one60.one60 .mgoal{margin:0!important;padding:10px 12px!important;gap:12px!important}
+html #app.one60.one60.one60 .mgoal .gp44,html #app.one60.one60.one60 .mgoal .gp44 *{width:calc(var(--pmin) - 34px)!important;height:calc(var(--pmin) - 34px)!important;min-width:0}
+html #app.one60.one60.one60 .mgoal .gp44{flex:none!important}
+html #app.one60.one60.one60 .mgoal b{font-size:16px!important;line-height:1.28!important}html #app.one60.one60.one60 .mgoal small{font-size:15px!important}
+html #app.one60.one60.one60 .marks{margin:0!important;font-size:calc(var(--pt) - 2px)!important;line-height:1.3!important}html #app.one60.one60.one60 .meter.big{margin:0!important;width:100%}
+html #app.one60.one60.one60 .ex>.note,html #app.one60.one60.one60 .ex>.en{margin:0 auto!important;font-size:14px!important;line-height:1.35!important;text-align:center}
+html #app.one60.one60.one60[data-lv]:not([data-lv="0"]) .ex[data-t="speak"]>.en{display:none!important}
+html #app.one60.one60.one60 .heard{margin:0!important}
+html #app.one60.one60.one60 .cta.sm{margin:0!important;min-height:44px!important}
+html #app.one60.one60.one60 .tbar.think{width:100%;margin:0!important}
+html #app.one60.one60.one60 .chat.ctx{margin:0!important;gap:6px!important}html #app.one60.one60.one60 .chat.ctx .bub{margin:0!important}
+html #app.one60.one60.one60 .chat.ctx .bt{padding:9px 12px!important}
+html #app.one60.one60.one60 .ladder{margin:0!important}html #app.one60.one60.one60 .models{margin:0!important}
+/* text with questions: the text box may scroll inside when it is long */
+html #app.one60.one60.one60 .qactx,html #app.one60.one60.one60 .ex>.card{margin:0!important}
+html #app.one60.one60.one60 .qactx{padding:12px 14px!important}
+html #app.one60.one60.one60[data-lv="2"] .qactx,html #app.one60.one60.one60[data-lv="3"] .qactx,html #app.one60.one60.one60[data-lv="4"] .qactx{font-size:15px!important;line-height:1.4!important;padding:9px 12px!important}
+html #app.one60.one60.one60[data-lv="4"] .qactx{flex:0 1 auto;min-height:110px;overflow:auto;max-height:none!important}
+html #app.one60.one60.one60 .ex .why{position:static!important;margin:0!important;font-size:14.5px!important;line-height:1.35!important;padding:9px 12px!important}
+/* pairs */
+html #app.one60.one60.one60 .match{flex:1 1 0!important;min-height:0;max-height:420px;margin:auto 0!important;gap:10px}
+html #app.one60.one60.one60 .mcol{display:flex!important;flex-direction:column;gap:8px!important;min-height:0;height:100%}
+html #app.one60.one60.one60 .mcol>*{flex:1 1 0!important;min-height:46px!important;height:auto!important;padding:4px 8px!important;margin:0!important;line-height:1.2!important}
+html #app.one60.one60.one60 .mword{font-size:var(--of)!important}
+html #app.one60.one60.one60 .mtile>span,html #app.one60.one60.one60 .mtile img{max-height:100%}
+/* one bar at the bottom: Check, Skip and the result all have the same place and the same height */
+html #app.one60.one60.one60 .foot{position:static!important;flex:none;height:var(--foot);padding:10px 0 calc(14px + env(safe-area-inset-bottom))!important;background:none!important;box-sizing:border-box;z-index:9}
+html #app.one60.one60.one60 .foot>div{height:100%;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:10px;max-width:none!important;margin:0!important}
+html #app.one60.one60.one60 .foot .cta{min-height:0!important;height:50px;margin:0!important;padding:0 16px!important;font-size:18px!important}
+html #app.one60.one60.one60 .foot .row{flex:1;margin:0!important;display:flex;gap:10px}
+html #app.one60.one60.one60 .foot .ghost{margin:0!important;min-height:44px;padding:0 18px!important}
+html #app.one60.one60.one60 .foot .nospk{margin:0!important;flex:0 1 auto}
+html #app.one60.one60.one60.has-toast .foot{padding-left:0!important}
+html #app.one60.one60.one60.has-toast .foot>div{justify-content:flex-end}
+html #app.one60.one60.one60.has-toast .foot .cta[data-a="next"]{width:138px!important;flex:none}
+html #app.one60.one60.one60.has-toast .foot .ghost,html #app.one60.one60.one60.has-toast .foot .nospk{display:none!important}
+html #app.one60.one60.one60 .toast{position:absolute!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;height:var(--foot)!important;max-width:none!important;padding:8px 16px calc(12px + env(safe-area-inset-bottom))!important;box-sizing:border-box;display:grid!important;grid-template-columns:40px auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:10px;row-gap:0!important;align-content:center;align-items:center;border-top:0!important}
+html #app.one60.one60.one60.has-foot .toast{padding-right:168px!important}
+html #app.one60.one60.one60 .toast .chav{grid-row:1/3;grid-column:1;margin:0!important}
+html #app.one60.one60.one60 .toast>b{grid-column:2/4;grid-row:1;font-size:18px!important;line-height:1.15!important;text-align:left!important;white-space:nowrap;margin:0!important}
+html #app.one60.one60.one60 .toast>span:not([class]){grid-column:3;grid-row:2;font-size:15px!important;line-height:1.2!important;text-align:left!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html #app.one60.one60.one60 .toast>em{grid-column:2;grid-row:2;justify-self:start;font-size:12px!important;padding:2px 7px!important;margin:0!important;white-space:nowrap}
+html #app.one60.one60.one60 .toast .tskip{grid-column:3;grid-row:2;font-size:12.5px!important;line-height:1.2!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0!important;text-align:left!important}
+html #app.one60.one60.one60 .toast .tskip .en{display:none!important}
+/* long pages (tables, dialogues): page by page */
+html #app.one60.one60.one60 .ex.long60{-webkit-mask:linear-gradient(#000 calc(100% - 26px),transparent);mask:linear-gradient(#000 calc(100% - 26px),transparent)}
+html #app.one60.one60.one60 .ex.long60.end60{-webkit-mask:none;mask:none}
+html #app.one60.one60.one60 .ex.long60>*{margin-top:0!important;margin-bottom:0!important}
+/* with the keyboard open */
+html #app.one60.one60.one60.kb60{--foot:60px;padding-top:4px!important;--g:8px;--pmin:64px;--pt:21px}
+html #app.one60.one60.one60.kb60 .sbar{margin-bottom:2px!important}
+html #app.one60.one60.one60.kb60 .foot{padding:4px 0 8px!important}html #app.one60.one60.one60.kb60 .foot .cta{height:48px}
+html #app.one60.one60.one60.kb60 .task .guide,html #app.one60.one60.one60.kb60 .task .en,html #app.one60.one60.one60.kb60 .task .spk{display:none!important}
+html #app.one60.one60.one60.kb60 .task .tbub{background:none!important;box-shadow:none!important;padding:0!important;text-align:center!important}html #app.one60.one60.one60.kb60 .task .tbub::before,html #app.one60.one60.one60.kb60 .task .tbub::after{display:none!important}
+html #app.one60.one60.one60.kb60 .task .tbub b{font-size:14.5px!important;color:var(--mute)}
+html #app.one60.one60.one60.kb60 .wt60{flex-direction:row;flex-wrap:nowrap;gap:14px;min-height:64px}
+html #app.one60.one60.one60.kb60 .wt60 .bigpic{flex:0 0 auto!important;height:100%!important;max-height:104px!important;min-height:60px!important}
+html #app.one60.one60.one60.kb60 .wt60 .wx60{flex:0 1 auto;min-width:0}
+html #app.one60.one60.one60.kb60 .key{height:38px!important}html #app.one60.one60.one60.kb60 .keys{gap:5px 4px!important}html #app.one60.one60.one60.kb60 .wr{height:46px!important}
+html #app.one60.one60.one60.kb60 .rc60{display:none}
+html #app.one60.one60.one60 .wx60{display:flex;flex-direction:column;align-items:center;gap:var(--g);max-width:100%}html #app.one60.one60.one60 .wx60>*{margin:0!important}
+/* "Do you remember?" line, memory card, small things */
+.rc60{display:flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mute);line-height:1.2;padding:0 4px}.rc60 b{color:var(--ink);font-weight:800}.rc60>span:last-child{margin-left:auto;text-align:right}
+.mem60{margin:22px 0 8px;padding:16px;border-radius:14px;background:var(--card)}.mem60>b{font:800 19px/1.25 var(--hd,inherit)}
+.mb60{display:flex;gap:3px;height:12px;margin:12px 0 10px}.mb60 i{border-radius:4px;min-width:8px}
+.m0{background:#E9A23B}.m1{background:#4C8FD6}.m2{background:#1F9D55}
+.mem60 ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:15px}.mem60 li{display:flex;align-items:center;gap:6px}.mem60 li i{width:11px;height:11px;border-radius:3px}
+.mem60 p{margin:10px 0 0;color:var(--mute);font-size:14px;line-height:1.4}
+.rsum60{display:flex;align-items:center;gap:12px;margin:12px 0 14px;padding:12px 16px;border-radius:14px;background:var(--card);text-align:left}.rsum60 span{display:flex;flex-direction:column}.rsum60 small{color:var(--mute);font-size:14px}
+.h60{margin:18px 0 8px}
+html[data-theme=dark] #app.one60 .bigpic:has(>.gpic32),html[data-theme=dark] #app.one60 .grid.ans .tile:has(>.gpic32):not(.ok):not(.bad){background:#E6E3DC!important}
+html #app.one60.one60.one60[data-lv="1"] .pt34,html #app.one60.one60.one60[data-lv="2"] .pt34{padding:10px 12px!important;display:flex!important;flex-direction:column;gap:7px}
+html #app.one60.one60.one60[data-lv="1"] .pt34>*,html #app.one60.one60.one60[data-lv="2"] .pt34>*{margin:0!important}
+html #app.one60.one60.one60[data-lv="1"] .pt34 .rcz34,html #app.one60.one60.one60[data-lv="2"] .pt34 .rcz34{font-size:20px!important}
+html #app.one60.one60.one60[data-lv="1"] .pt34 .why32,html #app.one60.one60.one60[data-lv="2"] .pt34 .why32{padding:7px 10px!important;font-size:14px!important;line-height:1.35!important}
+html #app.one60.one60.one60[data-lv="1"] .pt34 .ptl34,html #app.one60.one60.one60[data-lv="2"] .pt34 .ptl34{display:grid!important;gap:5px!important}
+html #app.one60.one60.one60[data-lv="1"] .pt34 .ptr34{padding:5px 10px!important;min-height:44px!important;margin:0!important;line-height:1.2!important}
+html #app.one60.one60.one60[data-lv="2"] .pt34 .ptr34{padding:3px 10px!important;min-height:42px!important;margin:0!important;line-height:1.15!important}
+html #app.one60.one60.one60[data-lv="2"] .pt34 .ptr34 b{font-size:15.5px!important}html #app.one60.one60.one60[data-lv="2"] .pt34 .ptr34 small{font-size:13px!important}
+</style>
+<script>/*V360START*/
+/* ============ v36.0: one memory for words, phrases, sentences and mistakes ============
+   Before: every lesson asked for the two things with the most mistakes (always the same two), and phrases, sentences and extra words never came back.
+   Now: everything you practise gets a date. Right = it comes back later and later, wrong = it comes back in the same lesson and again tomorrow.
+   Each time the question is a little harder: recognise → understand → fill in / build → say or write. */
+const D60=86400e3, MI60=[0,1,3,7,16,35,70];
+const day60=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/D60);
+const XW60={}, XT60={}, n60=t=>norm(String(t||'').replace(/<[^>]+>/g,''));
+Object.keys(XW).forEach(u=>(XW[u]||[]).forEach(r=>{ if(!r) return; const id='XW-'+u+'-'+r[0]; if(XW60[id]) return; XW60[id]={id,cz:r[0],en:r[1],img:r[2],unit:u,xw:1,sent:[r[3],r[4],r[5]||r[0]]}; [r[0],r[3]].forEach(t=>{ const k=n60(t); if(!XT60[k]) XT60[k]=id; }); }));
+const it60=id=>BYID[id]||XW60[id]||null;
+const isSent60=id=>/^(SL|SF|GR|P)\d|^RT-/.test(id);
+function mmMark(id,ok){ P.mm=P.mm||{}; const t=day60(), m=(P.mm[id]||[0,0,0]).slice(); if(ok){ if(m[0]===0||(m[2]!==t&&m[1]<=t)){ m[0]=Math.min(MI60.length-1,m[0]+1); m[1]=t+MI60[m[0]]; } } else { m[0]=1; m[1]=t+1; } m[2]=t; P.mm[id]=m; }
+/* phrases: a right answer moves a phrase on only when its day has come */
+function rl60(id,ok){ const r=(P.rl||{})[id]; if(ok&&r&&r[0]>0&&r[1]>Date.now()) return; rlMark(id,ok); }
+/* what you did before this version gets a place too, spread over the next days so that it does not all come at once */
+function seed60(){ if(P.v60) return; P.v60=1; P.mm=P.mm||{}; P.rl=P.rl||{}; const t=day60(); let i=0; const add=id=>{ if(it60(id)&&!P.mm[id]) P.mm[id]=[1,t+(i++*7)%10,0]; }, addP=x=>{ if(x&&RLI[x.id]&&!P.rl[x.id]) P.rl[x.id]=[1,Date.now()+((i++*7)%10-.5)*D60,'']; };
+  try{ Object.keys(P.seenS||{}).forEach(id=>{ if(isSent60(id)&&keep60(id)) add(id); });
+    Object.entries(P.lp||{}).forEach(([u,r])=>{ const D=RL34[u]; Object.keys(r||{}).forEach(k=>{ let m; if(D&&(m=/^q(\d)$/.exec(k))) (D.PH[+m[1]]||[]).forEach(addP); else if(D&&k==='qr') D.RE.forEach(addP); else if(D&&(m=/^qt(\d)$/.exec(k))) [2*m[1],2*m[1]+1].forEach(j=>(D.PT[j]||[]).slice(0,3).forEach(x=>add(x.id))); else if(k==='xw') (XW[u]||[]).forEach(q=>q&&add('XW-'+u+'-'+q[0])); }); });
+    Object.keys(P.gram||{}).forEach(g=>(GRAM_ITEMS[g]||[]).slice(0,5).forEach(x=>add(x.id)));
+    Object.keys(P.pat||{}).forEach(p=>{ const q=PATTERNS.find(z=>z.id===p); if(q) pItems(q).slice(0,3).forEach(x=>x&&add(x.id)); });
+    /* questions without a picture (before 35.2) could only be guessed: those mistakes were not yours */
+    Object.values(P.miss||{}).forEach(r=>{ r.n=Math.min(r.n||1,2); }); }catch(e){} dirty(); }
+/* everything in memory, with a score: 1 = its day is today, more = you are about to forget it */
+function pool60(){ seed60(); const now=Date.now(), t=day60(), L=[], M=P.miss||{}, C=P.rc||{};
+  const put=(k,id,x,b,due,int,nl)=>{ if(!x||!x.cz||!(b>=1)||(k!=='g'&&!en43(x)&&!real43(x))) return; const last=due-int, c=C[id], age=(now-last)/Math.max(int,D60*.4); L.push({k,id,x,b,u:x.unit||'',last:!nl&&last>0&&last<=now?last:0,due,age,blk:!!(c&&c[0]===t),miss:M[id]?M[id].n:0,s:Math.min(age,4)+(k==='t'?0:.5)+.35*Math.min(3,M[id]?M[id].n:0)}); };
+  Object.keys(P.items).forEach(id=>{ const s=P.items[id]; put('w',id,BYID[id],s.b,s.d,INT[Math.min(s.b,INT.length-1)]*D60); });
+  Object.keys(P.rl||{}).forEach(id=>{ const r=P.rl[id]; put('h',id,RLI[id],r[0],r[1],RLD[r[0]]*D60,!r[2]); });
+  Object.keys(P.mm||{}).forEach(id=>{ const m=P.mm[id], off=now-t*D60; put(XW60[id]?'w':'t',id,it60(id),m[0],now+(m[1]-t)*D60-Math.min(off,D60*.3),MI60[m[0]]*D60,!m[2]); });
+  Object.keys(M).forEach(k=>{ const r=M[k]; if(k.startsWith('T:')&&r.d&&r.d.w) put('g',k,{...r.d,id:'WK'+k.length+'-'+(k.charCodeAt(3)||0)},1,r.t+D60*.8,D60*.8); });
+  return L; }
+const dueAll60=()=>pool60().filter(e=>!e.blk&&e.age>=1);
+const dueN60=()=>dueAll60().length;
+/* choose n: the most fragile first, but mixed (words, phrases, sentences; different lessons), never the same thing twice in one day */
+function pick60(n,o={}){ const skip=o.skip||new Set(), all=pool60().filter(e=>!e.blk&&!skip.has(n60(e.x.cz))); all.forEach(e=>{ e.s+=Math.random()*.4; });
+  const by=(f)=>all.filter(f).sort((a,b)=>b.s-a.s), T=[by(e=>e.age>=1),by(e=>e.age<1&&e.age>=.4),by(e=>e.age<.4&&e.age>=.09)], out=[], used=new Set(), nk={}, nu={}, ck=Math.max(1,Math.ceil(n*.45)), cu=Math.max(1,Math.ceil(n*.4)), g=k=>k==='g'?'t':k;
+  T.slice(0,o.due?1:3).forEach((L,ti)=>{ const lim=ti===2?Math.min(n,out.length+2):n; for(const strict of [1,0]) for(const e of L){ if(out.length>=lim) return; const c=n60(e.x.cz); if(used.has(c)) continue; if(strict&&((nk[g(e.k)]||0)>=ck||(nu[e.u]||0)>=cu)) continue; used.add(c); nk[g(e.k)]=(nk[g(e.k)]||0)+1; nu[e.u]=(nu[e.u]||0)+1; out.push(e); } });
+  const K={w:[],h:[],t:[]}; out.forEach(e=>K[g(e.k)].push(e)); const mix=[]; while(mix.length<out.length) ['h','w','t'].forEach(k=>{ if(K[k].length) mix.push(K[k].shift()); }); return mix; }
+/* the question: harder every time, and never the same kind twice in a row */
+const kind60=t=>{ t=String(t||'').trim(); const n=toks(t).length; return n<=1&&!/[.?!…]$/.test(t)?'w':/[.?!…]$/.test(t)||/^[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]/.test(t)?'s':'p'; };
+/* wrong answers: same kind and similar length, from this lesson or earlier, another meaning, another picture; words you have met come first */
+function near60(x,n){ const k=kind60(x.cz), lim=unitIdx(x.unit)<0?99:Math.max(unitIdx(x.unit),1), ex=n60(en43(x)), im=imgKey(x), L=(x.xw?Object.values(XW60).filter(y=>y.unit===x.unit):x.rlk==='ph'?RL34[x.unit].PH.flat():ALL.filter(y=>unitIdx(y.unit)<=lim)).filter(y=>y.cz&&n60(y.cz)!==n60(x.cz)&&(x.xw||kind60(y.cz)===k)&&en43(y)&&n60(en43(y))!==ex&&(x.xw||x.rlk||imgKey(y)!==im));
+  if(L.length<n+1&&!x.xw&&!x.rlk) L.push(...ALL.filter(y=>unitIdx(y.unit)<=lim&&!L.includes(y)&&kind60(y.cz)!=='s'&&k!=='s'&&n60(en43(y))!==ex&&en43(y)));
+  const len=x.cz.length, sc=y=>Math.abs(y.cz.length-len)/Math.max(6,len)-(st(y.id)||(P.rl||{})[y.id]?.5:0)-(y.unit===x.unit?.25:0)+Math.random()*.6; const out=[], u=new Set([n60(x.cz),ex]); for(const y of L.map(y=>[sc(y),y]).sort((a,b)=>a[0]-b[0]).map(a=>a[1])){ if(out.length>=n) break; const a=n60(y.cz), b=n60(en43(y)); if(u.has(a)||u.has(b)) continue; u.add(a); u.add(b); out.push(y); } return out; }
+const oEn60=(x,n)=>near60(x,n).map(en43), oCz60=(x,n)=>near60(x,n).map(y=>y.cz);
+const Q60={
+  see(x){ const o=oCz60(x,2), k=kind60(x.cz); if(o.length<2||(!real43(x)&&!en43(x))) return null; return qa({q:k==='s'?'Která věta sedí k obrázku?':'Co to je?',qen:k==='s'?'Which sentence fits the picture?':'What is it?',opts:[x.cz,...o],item:x,pic:true,img:x.img,say:null,tt:'Vzpomeň si',te:'Choose the right Czech words.'}); },
+  hear(x){ const en=en43(x), o=en?oEn60(x,2):[]; if(o.length<2) return null; return qa({item:x,say:x.cz,sayId:x.xw?undefined:x.id,q:'Co to znamená?',qen:'What does it mean?',opts:[en,...o],ans:en,tt:'Poslechni si to',te:'Listen. What does it mean?'}); },
+  sit(x){ return x.goal?sit34(x):null; },
+  gap(x){ let y=x; if(x.xw){ const [s,en,w0]=x.sent, m=s.match(new RegExp('(^|[^\\p{L}])('+w0.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?=[^\\p{L}]|$)','iu')); if(!m) return null; const up=m[2][0]!==m[2][0].toLowerCase(), c=t=>up?t[0].toUpperCase()+t.slice(1):t.toLowerCase(), wr=sample(Object.values(XW60).filter(z=>z.unit===x.unit&&z!==x),2).map(z=>c(z.sent[2])).filter(z=>z!==m[2]); y={id:x.id,cz:s,en,img:x.img,w:m[2],wrong:wr,unit:x.unit,xw:1}; }
+    else if(!x.w){ const L=(GENBY[x.id]||[]).filter(g=>g.w&&(g.wrong||[]).length&&sSeen(g.id)); if(!L.length) return null; y=sample(L,1)[0]; } if(!y.w||!(y.wrong||[]).length||/[–]/.test(y.cz)&&y.cz.length>60) return null; return mk('gapx',y,[],{nograde:true,re:true,enq:real43(y)?0:1}); },
+  build(x){ const n=toks(x.cz).length; if(n<3||n>7||!en43(x)||/[–/]/.test(x.cz)) return null; return mk('arrange',x.en?x:{...x,en:en43(x)},[],{ans:x.cz,extra:[],noAudio:true,enq:1,nograde:true,re:true}); },
+  say(x){ if(toks(x.cz).length>9||!en43(x)) return null; if(x.rlk==='ph') return {...spk34(x),rl:null}; return mk('speak',x,[],{hide:true,thr:.65,nograde:true,re:true}); },
+  write(x){ if(x.xw||toks(x.cz).length>2||x.cz.length>14) return null; return mk('write',x,[],{nograde:true,re:true}); },
+  reply(x){ return x.q34?rq34(x,true):null; }, rsay(x){ return x.q34?{...ra34(x,14),rl:null}:null; } };
+function kinds60(e,easy){ const b=easy?1:e.b, x=e.x; if(x.rlk==='re') return b<=2?['reply']:['rsay','reply']; if(e.k==='h') return b<=1?['sit','hear']:b===2?['build','hear','sit']:['say','build'];
+  if(e.k==='w') return b<=1?['see','hear']:b===2?['hear','see','gap']:b===3?['gap','build','say','hear']:['say','write','gap','build']; return b<=1?['gap','hear']:b<=3?['build','gap']:['say','build','gap']; }
+function ask60(e,easy){ const lastT=((P.rc||{})[e.id]||[])[1]; let T=kinds60(e,easy).slice(); if(!easy) T=shuffle(T); if(T.length>1&&lastT) T=[...T.filter(k=>k!==lastT),...T.filter(k=>k===lastT)];
+  for(const k of [...T,'see','hear','gap','build','sit']){ let q=null; try{ q=Q60[k](e.x); }catch(z){} if(q){ q.recall=undefined; q.rc={id:e.id,k:e.k,t:k,u:e.u,d:e.last?Math.max(0,day60()-Math.floor((e.last-new Date().getTimezoneOffset()*6e4)/D60)):-1,again:easy?1:0}; return q; } } return null; }
+/* --- after an answer --- */
+function rcDone(ex,ok){ const c=ex.rc, t=day60(); P.rc=P.rc||{}; if(!c.again){ P.rc[c.id]=[t,c.t,ok?1:0]; if(c.k==='w'&&!XW60[c.id]) grade(BYID[c.id],ok); else if(c.k==='h') rl60(c.id,ok); else if(c.k!=='g') mmMark(c.id,ok); if(S){ S.rcn=(S.rcn||0)+1; if(ok) S.rco=(S.rco||0)+1; } }
+  if(c.k==='g'){ const r=(P.miss||{})[c.id]; if(r){ if(ok){ r.n--; if(r.n<=0) delete P.miss[c.id]; else r.t=Date.now(); } else r.t=Date.now(); } }
+  if(!ok&&S&&!c.again){ const e=pool60().find(z=>z.id===c.id); const q=e&&ask60(e,true); if(q) S.queue.splice(Math.min(S.i+5,S.queue.length),0,q); }
+  const ks=Object.keys(P.rc); if(ks.length>600) ks.sort((a,b)=>P.rc[a][0]-P.rc[b][0]).slice(0,ks.length-500).forEach(k=>delete P.rc[k]); dirty(); }
+/* drill sentences: all your mistakes and one in three of the rest, otherwise hundreds would wait for you */
+const keep60=id=>{ let h=7; for(const c of id) h=(h*31+c.charCodeAt(0))>>>0; return h%3===0; };
+function learn60(ex,ok){ const x=ex.item; if(!x||['teach','intro','kwintro','gtab','fintro','pintro','dlisten','lplay','ltrans','match'].includes(ex.t)) return; const id=x.id||'';
+  if(RLI[id]){ if(!ex.rl){ const r=(P.rl||{})[id]; if(ok?(!r||r[0]===0||r[1]<=Date.now()):r) rl60(id,ok); } return; }
+  if(isSent60(id)&&BYID[id]){ if((P.mm||{})[id]||!ok||keep60(id)) mmMark(id,ok); return; } if(BYID[id]&&!/^(CR|Q)\d/.test(id)) return;
+  const xid=XT60[n60(x.cz)]||XT60[n60(ex.q)]||(ex.say?XT60[n60(ex.say)]:null); if(xid) mmMark(xid,ok); }
+const _fin60=finishEx; finishEx=function(ex,ok){ const was=ex.graded; if(ex.rc&&ex.rl) ex.rl=null; _fin60(ex,ok); if(was||!ex.graded) return; try{ if(ex.rc) rcDone(ex,ok); else learn60(ex,ok); }catch(e){} };
+/* --- inside lessons: about every sixth task is something from before --- */
+const RCK={few:.45,normal:1,many:1.7}, rcn60=()=>RCK[P.settings.rcn]?P.settings.rcn:'normal';
+recallSteps=function(kind,q){ const mid=['part','lesson','course','unit','speaking','rl','gram','pattern','sent','lread','write','mrev'].includes(kind), end=['dialog','listen'].includes(kind); if(!(mid||end)||q.length<6) return q;
+  try{ const N=end?2:Math.max(1,Math.min(9,Math.round(Math.max(2,Math.min(6,q.length/5.5))*RCK[rcn60()]))), skip=new Set(q.map(e=>n60(e.item&&e.item.cz))), P1=pick60(N,{skip}).map(e=>ask60(e)).filter(Boolean); if(!P1.length) return q; if(end) return [...q,...P1];
+    const out=[], step=(q.length-2)/(P1.length+.35), hold=e=>!e||e.t==='teach'||e.t==='intro'||e.t==='kwintro'||e.t==='pintro'||e.t==='fintro'||e.t==='gtab'||e.hear; let k=0; q.forEach((e,i)=>{ out.push(e); if(k<P1.length&&i>=2&&i+1>=Math.round(2+step*(k+.55))&&!hold(e)&&!(q[i+1]&&q[i+1].back)) out.push(P1[k++]); }); while(k<P1.length) out.push(P1[k++]); return out; }catch(z){ return q; } };
+/* --- the daily review: everything whose day has come, 15 at a time --- */
+const RN60=15, nToday60=()=>Math.min(RN60,dueN60());
+startReview=function(){ let L=pick60(RN60,{due:true}); if(L.length<6) L=pick60(10); const q=L.map(e=>ask60(e)).filter(Boolean); if(q.length<3){ return rlEnd(); } curUnit=curUnit||'L1'; S=null; begin('review','Smart review',q,{}); };
+ACT.review=()=>startReview();
+const th60=n=>`${n} thing${n===1?'':'s'}`, min60=n=>Math.max(2,Math.round(n/3.5));
+function mem60(){ const L=pool60(), t=[0,0,0]; L.forEach(e=>{ if(e.k!=='g') t[e.b<=2?0:e.b<=4?1:2]++; }); const n=t[0]+t[1]+t[2]; if(!n) return ''; const now=Date.now(), tom=L.filter(e=>e.due>now&&e.due<=now+D60).length;
+  return `<section class="mem60"><b>Your memory</b><div class="mb60">${t.map((v,i)=>v?`<i class="m${i}" style="flex:${v}"></i>`:'').join('')}</div><ul><li><i class="m0"></i><b>${t[0]}</b> new</li><li><i class="m1"></i><b>${t[1]}</b> growing</li><li><i class="m2"></i><b>${t[2]}</b> strong</li></ul><p>Right answers come back after 1, 3, 7, 16 and 35 days. A wrong one comes back in the same lesson and again tomorrow.${tom?` Tomorrow: ${th60(tom)}.`:''}</p></section>`; }
+const _hub60=vReviewHub; vReviewHub=function(){ let h=_hub60(); const d=dueN60(), n=Math.min(d,RN60); const hero=d?hero42('TODAY',`${th60(n)} to repeat`,`Words, phrases and sentences you would soon forget. About ${min60(n)} minutes.${d>RN60?' More are waiting after that.':''}`,'review','Start'):hero42('TODAY','Nothing to repeat','You are up to date. Do 20 mixed tasks if you like.','rlend','Mixed practice');
+  h=h.replace(/<section class="hero42">[\s\S]*?<\/section>/,hero); return h+mem60(); };
+const _plan60=dayPlan; dayPlan=function(D,nu){ const n=nToday60(); let h=_plan60(n,nu); return h.replace(/(<button class="ptile[^>]*data-a="review"[\s\S]*?<small>)[^<]*(<\/small>)/,`$1${th60(n)}$2`); };
+const _say60=homeSay; homeSay=function(D,n){ const k=nToday60(), r=_say60(k,n); if(k&&r&&r.en) r.en=r.en.replace(/\d+ words? to review/,`${th60(k)} to repeat`); if(k&&r&&r.cz) r.cz=r.cz.replace(/(čekají|čeká) \d+ slov\S*/,k>=2&&k<=4?`čekají ${k} věci`:k===1?'čeká 1 věc':`čeká ${k} věcí`); return r; };
+const _sum60=vSummary; vSummary=function(){ let h=_sum60(); try{ const n=last&&last.rcn||0, d=nToday60(); let a=''; if(n&&last.kind!=='review') a+=`<div class="rsum60">${ico('🧠',26)}<span><b>From earlier lessons: ${last.rco||0} of ${n} right</b><small>${(last.rco||0)===n?'They will come back later.':'The others come back tomorrow.'}</small></span></div>`; if(d>=5) a+=`<button class="cta alt rbtn60" data-a="review">${bl('🔁',(last&&last.kind==='review'?'Next ':'Repeat ')+th60(d)+' · '+min60(d)+' min')}</button>`; if(a){ const i=h.indexOf('<div class="actions">'); if(i>0) h=h.slice(0,i)+a.replace(/<button[\s\S]*$/,'')+h.slice(i).replace(/(<button class="cta alt" data-a="home">)/,(a.match(/<button[\s\S]*$/)||[''])[0]+'$1'); } }catch(e){} return h; };
+/* the line above such a question: where it is from and when you saw it last */
+const ago60=d=>d<0?'':d===0?'earlier today':d===1?'yesterday':d<14?`${d} days ago`:d<60?`${Math.round(d/7)} weeks ago`:`${Math.round(d/30)} months ago`;
+const chip60=c=>`<div class="rc60">${ico('🧠',20)}<b>Pamatuješ si?</b><span>${[c.u?(c.u==='F1'?'Intro':'Lesson '+String(c.u).replace(/^L/,'')):'',c.again?'once more':c.d>=0?ago60(c.d):''].filter(Boolean).join(' · ')}</span></div>`;
+const _vs60=vSession; vSession=function(){ let h=_vs60.apply(this,arguments); try{ const e=cur(); if(e&&e.rc){ if(!e.rc.again&&!e.graded){ P.rc=P.rc||{}; if(!(P.rc[e.rc.id]&&P.rc[e.rc.id][0]===day60())) P.rc[e.rc.id]=[day60(),e.rc.t,2]; } h=h.replace(/(<div class="ex[^>]*>)/,'$1'+chip60(e.rc)); } }catch(z){} return h; };
+/* the number on the Practice tab = the review of today */
+const _nav60=navHTML; navHTML=function(){ const n=nToday60(); let h=_nav60().replace(/<em>\d+<\/em>/,''); if(n) h=h.replace(/(data-v="reviewhub"><span class="bi">[\s\S]*?)(<\/span><span class="bl">)/,`$1<em>${n}</em>$2`); return h; };
+/* how many reminders: Me → Learning */
+const _rs60=render; render=function(){ _rs60.apply(this,arguments); try{ if(view==='settings'){ const f=[...app.querySelectorAll('.fold42')].find(d=>/After a correct answer/.test(d.querySelector('summary').textContent)), b=f&&f.querySelector('.sb42'); if(b&&!b.querySelector('[data-c=rcn]')) b.insertAdjacentHTML('beforeend',`<h3 class="h60">Reminders from earlier lessons</h3><div class="themepick">${[['few','Few'],['normal','Normal'],['many','Many']].map(([v,l])=>`<label><input type="radio" name="rcn" data-c="rcn" value="${v}" ${rcn60()===v?'checked':''}><span>${l}</span></label>`).join('')}</div>`); } }catch(z){} };
+document.addEventListener('change',e=>{ if(e.target&&e.target.dataset&&e.target.dataset.c==='rcn'){ P.settings.rcn=e.target.value; dirty(); } });
+
+/* ============ v36.0: every exercise is one screen ============ */
+const FIT={k:null,lv:0}; 
+const seeH60=()=>{ const v=window.visualViewport; return Math.round(v&&v.scale<1.05?Math.min(v.height,innerHeight):innerHeight); };
+function shape60(){ const ex=app.querySelector('.ex'), e=cur(); if(!ex||!e||ex.dataset.t) return ex; ex.dataset.t=e.t;
+  /* "I can't speak now" sits next to Skip, so the microphone always has its place */
+  const ns=ex.querySelector(':scope>.nospk'), fd=app.querySelector('.foot>div'); if(ns&&fd) fd.insertBefore(ns,fd.firstChild);
+  /* typing: picture and sound can stand side by side when the keyboard is open */
+  if(e.t==='write'){ const inp=ex.querySelector(':scope>.wr'), t=ex.querySelector(':scope>.task'); if(inp&&t){ const w=document.createElement('div'), r=document.createElement('div'); w.className='wt60'; r.className='wx60'; let n=t.nextSibling; while(n&&n!==inp){ const m=n.nextSibling; if(n.nodeType===1&&n.classList.contains('bigpic')) w.appendChild(n); else if(n.nodeType===1) r.appendChild(n); n=m; } if(r.childNodes.length) w.appendChild(r); ex.insertBefore(w,inp); } }
+  return ex; }
+const tidy60=()=>{ const t=app.querySelector('.toast>span:not([class])'); if(t&&t.scrollWidth>t.clientWidth+1) t.textContent=''; };
+const over60=ex=>ex.scrollHeight>ex.clientHeight+1;
+function fit60(){ const on=view==='session'&&!!S&&!!app.querySelector('.ex'); document.documentElement.classList.toggle('one60',on); app.classList.toggle('one60',on); if(!on){ app.classList.remove('kb60'); app.removeAttribute('data-lv'); return; }
+  const ex=shape60(), H=seeH60(), e=cur(); app.style.setProperty('--H',H+'px'); const kb=H<540&&!!app.querySelector('.wr:not([disabled])'); app.classList.toggle('kb60',kb); if(window.scrollY) window.scrollTo(0,0);
+  const long=['teach','gtab','ltrans','dlisten','fintro','pintro','lplay'].includes(e.t)&&!(e.slide&&e.slide.kind==='rl34'), max=long?2:4, key=S.token+'|'+S.i+'|'+H; let lv=FIT.k===key?FIT.lv:0; const y=ex.scrollTop; ex.classList.remove('long60','end60'); if(FIT.k!==key) FIT.air=null; app.classList.toggle('air60',!!FIT.air);
+  app.dataset.lv=lv; while(lv<max&&over60(ex)) app.dataset.lv=++lv; if(long&&over60(ex)) app.dataset.lv=lv=1; FIT.k=key; FIT.lv=lv; tidy60();
+  if(FIT.air===null){ let f=ex.clientHeight-14; [...ex.children].forEach(c=>{ f-=c.offsetHeight+12; }); FIT.air=!kb&&lv===0&&f>130&&!!ex.querySelector(':scope>.tlist')&&!ex.querySelector('.bigpic>span:not(.mean43)'); if(FIT.air){ app.classList.add('air60'); if(over60(ex)){ FIT.air=false; app.classList.remove('air60'); } } }
+  if(over60(ex)){ ex.classList.add('long60'); ex.scrollTop=y; more60(); if(!ex.dataset.l){ ex.dataset.l=1; ex.addEventListener('scroll',more60,{passive:true}); } } }
+/* long pages: the button turns the page until everything was on the screen, then it says Next */
+function more60(){ const ex=app.querySelector('.ex.long60'); if(!ex) return; const end=ex.scrollTop+ex.clientHeight>=ex.scrollHeight-6; ex.classList.toggle('end60',end); const b=app.querySelector('.foot [data-a="next"].cta'); if(b){ const t=end?'Next →':'More ↓'; if(b.textContent!==t) b.textContent=t; } }
+document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('#app.one60 .foot [data-a="next"].cta'), ex=b&&app.querySelector('.ex.long60'); if(!ex||ex.classList.contains('end60')) return; e.stopPropagation(); e.preventDefault(); ex.scrollBy({top:ex.clientHeight-44,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); },true);
+const _rf60=render; render=function(){ _rf60.apply(this,arguments); try{ fit60(); }catch(z){} };
+let rz60=0; const refit60=()=>{ cancelAnimationFrame(rz60); rz60=requestAnimationFrame(()=>{ if(view==='session'&&S) try{ fit60(); }catch(z){} }); };
+addEventListener('resize',refit60); if(window.visualViewport){ visualViewport.addEventListener('resize',refit60); visualViewport.addEventListener('scroll',()=>{ if(app.classList.contains('one60')&&(window.scrollY||visualViewport.offsetTop)) window.scrollTo(0,0); }); }
+try{ document.fonts&&document.fonts.ready.then(refit60); }catch(z){}
+render();
+
+/*V360END*/</script>
 </body>
 </html>
