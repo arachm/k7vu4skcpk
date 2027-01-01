@@ -1,4672 +1,598 @@
 {
- "VM1moicow": [
-  "Promiňte, kde je tady pošta?",
+ "VM1d0x5x8": [
+  "Dám si kávu a dort.",
   "m"
  ],
- "VMcr3vxi": [
-  "Je to daleko?",
+ "VMm8joi3": [
+  "Mám bratra a sestru.",
   "m"
  ],
- "VMx2ew7h": [
-  "A kde je zastávka tramvaje?",
+ "VM1k7ug26": [
+  "Do práce jezdím tramvají.",
   "m"
  ],
- "VM1kghudw": [
-  "Děkuju moc, na shledanou.",
+ "VM1nsjvsk": [
+  "Umyj si ruce!",
   "m"
  ],
- "VM4hp4fh": [
-  "Dobrý den, dám si kávu s mlékem.",
+ "VMjnjff9": [
+  "To je všechno, děkuju.",
   "m"
  ],
- "VM126ejc9": [
-  "Malou, prosím. A ještě jeden koláč.",
+ "VMdj7dkf": [
+  "Děkuju. A kde je zastávka?",
   "m"
  ],
- "VMoz1lu2": [
-  "Zaplatím, prosím. Kolik to stojí?",
+ "VM1twxqj6": [
+  "Ne, děkuju, to je všechno.",
   "m"
  ],
- "VMc832p0": [
-  "Platím kartou. Děkuju, na shledanou.",
+ "VMp7ctmn": [
+  "Jenom se dívám, děkuju.",
   "m"
  ],
- "VM1c0nglc": [
-  "Zítra ráno pracuju, ale odpoledne mám volno.",
+ "VMq0kdy2": [
+  "Děkuju, na shledanou!",
   "m"
  ],
- "VMb2k6fu": [
-  "Dobře, to je dobrý nápad.",
-  "m"
- ],
- "VMnlf0pc": [
-  "Ve tři hodiny?",
-  "m"
- ],
- "VM1xj2tn1": [
-  "Platí. Zatím ahoj!",
-  "m"
- ],
- "VM3kzejw": [
-  "Je to hezké a světlé. Kolik má byt pokojů?",
-  "m"
- ],
- "VMb7f8qh": [
-  "Je byt zařízený?",
-  "m"
- ],
- "VM1g4jbxu": [
-  "Kolik stojí nájem?",
-  "m"
- ],
- "VMmd5mhh": [
-  "Dobře. Můžu si to ještě rozmyslet?",
-  "m"
- ],
- "VM11j9fcf": [
-  "Kilo jablek a půl kila rajčat, prosím.",
-  "m"
- ],
- "VM1xp3u8k": [
-  "Dobře, dejte mi jednu krabičku jahod.",
-  "m"
- ],
- "VMwtbvc5": [
-  "Ano, děkuju. Kolik to dělá?",
-  "m"
- ],
- "VMnpnhmr": [
-  "Dobrý den, mám rezervaci na jméno Smith.",
-  "m"
- ],
- "VM27vv00": [
-  "Je snídaně v ceně?",
-  "m"
- ],
- "VM19xygcf": [
-  "Jaké je heslo na wifi?",
-  "m"
- ],
- "VM1tw78ee": [
-  "Ano, je hrozná zima. Včera sněžilo.",
-  "m"
- ],
- "VM1gcfsaw": [
-  "To snad ne! Už se těším na jaro.",
-  "m"
- ],
- "VM2flu7q": [
-  "Vám taky, na shledanou.",
-  "m"
- ],
- "VMldn9ma": [
-  "Dobrý den, kape mi kohoutek v koupelně.",
-  "m"
- ],
- "VM18wbsw3": [
-  "Můžete přijít zítra dopoledne?",
-  "m"
- ],
- "VM1hnlier": [
-  "Husova dvanáct, třetí patro.",
-  "m"
- ],
- "VFjnf2ul": [
-  "Ahoj! Už jsi koupil dárky?",
-  "f"
- ],
- "VM1vtcmhi": [
-  "Ještě ne. Zítra půjdu nakupovat.",
-  "m"
- ],
- "VM1r98wgc": [
-  "Ano. Ale nejdřív musím uklidit byt.",
-  "m"
- ],
- "VM4x4rud": [
-  "Super, děkuju! Kdo koupí stromeček?",
-  "m"
- ],
- "VMbcys4o": [
-  "Tak to je všechno. Veselé Vánoce!",
-  "m"
- ],
- "VM1jmwycy": [
-  "Promiňte, nerozumím. Můžete mluvit pomaleji?",
-  "m"
- ],
- "VMwyge5e": [
-  "Promiňte, co znamená věrnostní?",
-  "m"
- ],
- "VM1g3w5b": [
-  "Ne, kartu nemám.",
-  "m"
- ],
- "VMf8sd7c": [
-  "Můžete to zopakovat, prosím?",
-  "m"
- ],
- "VMdvsbsp": [
-  "Ano, děkuju.",
-  "m"
- ],
- "VM1ljewdw": [
-  "Chci prodloužit povolení k pobytu.",
-  "m"
- ],
- "VM169vqbp": [
-  "Pas mám, ale fotku nemám.",
-  "m"
- ],
- "VMrmeyvh": [
-  "Můžu to napsat anglicky?",
-  "m"
- ],
- "VMgkjo0g": [
-  "Děkuju za pomoc.",
-  "m"
- ],
- "VMajm6aj": [
-  "Bydlím v Plzni, Americká deset.",
-  "m"
- ],
- "VM16vg6dy": [
-  "Ne, děkuju, mám svoji.",
-  "m"
- ],
- "VM1p2to0o": [
-  "Ta karta nefunguje.",
-  "m"
- ],
- "VM1nx4j6e": [
-  "Tak zaplatím hotově.",
-  "m"
- ],
- "VM1inn233": [
-  "V bytě nefunguje topení.",
-  "m"
- ],
- "VMnoblfx": [
-  "Od včera.",
-  "m"
- ],
- "VMlt73nm": [
-  "Jsem doma každý den od pěti.",
-  "m"
- ],
- "VM1yjqub9": [
-  "V koupelně teče kohoutek.",
-  "m"
- ],
- "VM1jejclw": [
-  "Moc děkuju.",
-  "m"
- ],
- "VM14k4ihh": [
-  "Ano, je zima. Prý bude sněžit.",
-  "m"
- ],
- "VM11d9gio": [
-  "Pojedu do Prahy za kamarády.",
-  "m"
- ],
- "VMcyaw5p": [
-  "Bydlím tady už rok.",
-  "m"
- ],
- "VMjq7pli": [
-  "Ano, líbí. Je to tady klidné.",
-  "m"
- ],
- "VM14q9p8q": [
-  "Děkuju. Hezký víkend!",
-  "m"
- ],
- "VMqsqmsm": [
-  "Ne, nemám.",
-  "m"
- ],
- "VM18a2fde": [
-  "Ne, děkuju.",
-  "m"
- ],
- "VMejdw2v": [
-  "Ještě jednou, prosím.",
-  "m"
- ],
- "VM1ogu08f": [
-  "Kartou, prosím.",
-  "m"
- ],
- "VM1nu1zfc": [
-  "Jsem z Kanady.",
-  "m"
- ],
- "VMrxjxsx": [
-  "Ahoj, ty taky.",
-  "m"
- ],
- "VMtaiblp": [
-  "Já to napíšu.",
-  "m"
- ],
- "VMblvt4t": [
-  "Moje číslo je šest nula osm.",
-  "m"
- ],
- "VMbj7r67": [
-  "Děkuju, jen trochu.",
-  "m"
- ],
- "VMpvnaw2": [
-  "Prosím vás, kde je nádraží?",
-  "m"
- ],
- "VM1lzmaov": [
-  "A kde je zastávka?",
-  "m"
- ],
- "VMmylzcj": [
-  "Rovně a potom doprava?",
-  "m"
- ],
- "VM8li8rp": [
-  "Ahoj, jsem v práci.",
-  "m"
- ],
- "VM2sdvo4": [
-  "Jdu do centra.",
-  "m"
- ],
- "VM14cqp8v": [
-  "Jedu tramvají.",
-  "m"
- ],
- "VM1ohbxxv": [
-  "Kavárna je vlevo?",
-  "m"
- ],
- "VM3eixrc": [
-  "Ahoj!",
-  "m",
-  "-20%"
- ],
- "VM1edmys4": [
-  "Dám si vodu bez ledu.",
-  "m"
- ],
- "VM7ytup9": [
-  "Nejím maso. Dám si smažený sýr.",
-  "m"
- ],
- "VM13uyx1q": [
-  "S hranolky, prosím.",
-  "m"
- ],
- "VM1e4bnix": [
-  "Ano, bylo to výborné. Zaplatím, prosím.",
-  "m"
- ],
- "VM1c30byl": [
-  "Mám se dobře, ale mám hlad.",
-  "m"
- ],
- "VM13ejzh4": [
-  "Dám si čaj a čokoládový dort.",
-  "m"
- ],
- "VFb7s6mn": [
-  "Ty nemáš rád kávu?",
-  "f"
- ],
- "VMp38bc4": [
-  "Děkuju, jsi moc hodná.",
-  "m"
- ],
- "VM1dp4pv4": [
-  "Ano, mám bratra.",
-  "m"
- ],
- "VM2jwjj6": [
-  "Je mu dvacet pět.",
-  "m"
- ],
- "VMuta4dk": [
-  "Je učitel.",
-  "m"
- ],
- "VM1ladoi3": [
-  "Jsou krásné!",
-  "m"
- ],
- "VM1vjspkj": [
-  "A máš taky psa?",
-  "m"
- ],
- "VM1l6dfsm": [
-  "Kolik stojí ta bunda?",
-  "m"
- ],
- "VM1238h1k": [
-  "To je moc drahé.",
-  "m"
- ],
- "VM1ya4qsx": [
-  "Máte nějakou slevu?",
-  "m"
- ],
- "VMscesfu": [
-  "Dobře, vezmu si ji.",
-  "m"
- ],
- "VMfpvl4h": [
-  "Ano, kartou.",
-  "m"
- ],
- "VM1yavzen": [
-  "V pátek nemůžu, musím pracovat.",
-  "m"
- ],
- "VM1iijkw3": [
-  "V sobotu můžu. V kolik hodin?",
-  "m"
- ],
- "VM1i48ilh": [
-  "A kdy a kde se sejdeme?",
-  "m"
- ],
- "VMobnsrk": [
-  "Ano, to se mi hodí.",
-  "m"
- ],
- "VM7burc7": [
-  "Já taky.",
-  "m"
- ],
- "VM18jyqa2": [
-  "Ve středu ráno pracuju.",
-  "m"
- ],
- "VM1ar8a3a": [
-  "Novák.",
-  "m",
-  "-20%"
- ],
- "VM1ns5tit": [
-  "A co jsi dělala ty?",
-  "m"
- ],
- "VMrzn36y": [
-  "To je hezké.",
-  "m"
- ],
- "VM1y5hvza": [
-  "Už je to dobré.",
-  "m"
- ],
- "VMlf4ggq": [
-  "Dobrý den, volám kvůli bytu.",
-  "m"
- ],
- "VM1lmvrsi": [
-  "Kolik je nájem?",
-  "m"
- ],
- "VM17ivfl7": [
-  "Jsou v ceně energie?",
-  "m"
- ],
- "VM1pyfeez": [
-  "Dobře, zítra v pět. Děkuju.",
-  "m"
- ],
- "VMwh4srw": [
-  "Od pátého do sedmého května.",
-  "m"
- ],
- "VM11nczxs": [
-  "Je v ceně snídaně?",
-  "m"
- ],
- "VM194sx9m": [
-  "Dobře. Můžete mi ho rezervovat?",
-  "m"
- ],
- "VM1ugnp0k": [
-  "Ještě nevím. A ty?",
-  "m"
- ],
- "VMo36pm4": [
-  "To je dobrý nápad!",
-  "m"
- ],
- "VM15z0qjw": [
-  "Radši vlakem.",
-  "m"
- ],
- "VM12y4yfq": [
-  "Koupím chleba a sýr.",
-  "m"
- ],
- "VM1aenyyk": [
-  "Těším se!",
-  "m"
- ],
- "VM1786qj": [
-  "Budu doma a budu spát.",
-  "m"
- ],
- "VMs53xom": [
-  "Zítra pracuju. Možná příště.",
-  "m"
- ],
- "VM1jgudc3": [
-  "Mám teplotu a bolí mě v krku.",
-  "m"
- ],
- "VM2292zv": [
-  "Dva dny.",
-  "m"
- ],
- "VM10pyth8": [
-  "Ano, v jedenáct přijdu.",
-  "m"
- ],
- "VM1l0kne6": [
-  "Dobře, děkuju. Na shledanou.",
-  "m"
- ],
- "VM18n3v98": [
-  "Dobrý den, potřebuju něco na kašel a na rýmu.",
-  "m"
- ],
- "VM1s5zbp7": [
-  "Ano, na penicilin.",
-  "m"
- ],
- "VM14zq8z1": [
-  "Kolikrát denně?",
-  "m"
- ],
- "VMlmn17w": [
-  "Třikrát denně po jídle.",
-  "m"
- ],
- "VM1z015b3": [
-  "Kartou, prosím. Děkuju.",
-  "m"
- ],
- "VM16eq1fi": [
-  "Dobrý den, dvacet deka šunky, prosím.",
-  "m"
- ],
- "VM1j4dhi6": [
-  "Nevadí.",
-  "m",
-  "-20%"
- ],
- "VMxhwa9c": [
-  "Deset deka sýra a pět rohlíků.",
-  "m"
- ],
- "VM19t2ned": [
-  "Ne, děkuju, mám tašku.",
-  "m"
- ],
- "VM2hixq1": [
-  "Tady je dvě stě.",
-  "m"
- ],
- "VM1p6svvp": [
-  "Ano. Jak se k vám dostanu?",
-  "m"
- ],
- "VMt0wa95": [
-  "Čtyřkou a vystoupím u parku.",
-  "m"
- ],
- "VM18xf9h3": [
-  "Co mám přinést?",
-  "m"
- ],
- "VMzrrzxl": [
-  "Koupím víno. Těším se!",
-  "m"
- ],
- "VM1bfkcst": [
-  "Zpáteční, prosím.",
-  "m"
- ],
- "VM1hka73g": [
-  "Z kterého nástupiště?",
-  "m"
- ],
- "VMozmml7": [
-  "Kolik minut?",
-  "m"
- ],
- "VM1aml1vw": [
-  "Nevadí, děkuju.",
-  "m"
- ],
- "VM1t5vk4l": [
-  "Je velký a černý.",
-  "m"
- ],
- "VM1vqx39r": [
-  "Pas, peníze a klíče.",
-  "m"
- ],
- "VM1oje9wf": [
-  "Z vlaku z Prahy v osm hodin.",
-  "m"
- ],
- "VM1le5nn6": [
-  "Budu tady v Plzni.",
-  "m"
- ],
- "VMto48j7": [
-  "Ještě ne, koupím je zítra.",
-  "m"
- ],
- "VMuldsdm": [
-  "Ano, slavíme.",
-  "m"
- ],
- "VM11l5kic": [
-  "Veselé Vánoce!",
-  "m"
- ],
- "VMlfsrpx": [
-  "Jasně. A koupím taky víno.",
-  "m"
- ],
- "VFk8reln": [
-  "Jdu do školy.",
-  "f"
- ],
- "VFr24o1l": [
-  "Dám si pivo.",
-  "f"
- ],
- "VMx402r8": [
-  "Vstávám v šest.",
-  "m"
- ],
- "VFc618bg": [
-  "Večer se dívám na televizi.",
-  "f"
- ],
- "VF1k0iv96": [
-  "Kde jsi byl včera?",
-  "f"
- ],
- "VM4rnn66": [
-  "Ten dům má pět oken.",
-  "m"
- ],
- "VF12d6mcj": [
-  "Bolí mě hlava.",
-  "f"
- ],
- "VFlhywld": [
-  "Jdu do pekařství.",
-  "f"
- ],
- "VFanznhp": [
-  "Co by sis dal?",
-  "f"
- ],
- "VMii2l5x": [
-  "Vlak je rychlejší než autobus.",
-  "m"
- ],
- "VMybn2kd": [
-  "Piju čaj s citronem.",
-  "m"
- ],
- "VM5vzlpt": [
-  "Deset deka, prosím.",
-  "m"
- ],
- "VMuqnwri": [
-  "Honza pracuje v bance.",
-  "m"
- ],
- "VM1d4druy": [
-  "Na kopci je hrad.",
-  "m"
- ],
- "VM10ackzc": [
-  "Ano, rozumím.",
-  "m"
- ],
- "VMiupqrp": [
-  "Ano, prosím. Kde je toaleta?",
-  "m"
- ],
- "VFj1le9v": [
-  "Promiňte, nerozumím.",
-  "f"
- ],
- "VF1r9pe2g": [
-  "Mluvíte anglicky?",
-  "f"
- ],
- "VF10lea41": [
-  "Můžu platit kartou?",
-  "f"
- ],
- "VF1yq3g6j": [
-  "Kde je toaleta, prosím?",
-  "f"
- ],
- "VM7qgqin": [
-  "Kde je pokladna, prosím?",
-  "m"
- ],
- "VM77n96u": [
-  "Kde je východ, prosím?",
-  "m"
- ],
- "VF1i0h97w": [
-  "Kde je zastávka, prosím?",
-  "f"
- ],
- "VMjq5r6n": [
-  "Kde je lékárna, prosím?",
-  "m"
- ],
- "VM1wtc4l9": [
-  "Děkuju, dobře. A vy?",
-  "m"
- ],
- "VM1ogxfck": [
-  "To nic.",
-  "m"
- ],
- "VMrsp20h": [
-  "Děkuju, vy taky.",
-  "m"
- ],
- "VM1kcs0pp": [
-  "Jen trochu.",
-  "m"
- ],
- "VM1lh72id": [
-  "Prosím.",
-  "m",
-  "-20%"
- ],
- "VF10xqfvf": [
-  "Jaký máte e-mail?",
-  "f"
- ],
- "VF16vh1o4": [
-  "Mám otázku.",
-  "f"
- ],
- "VM1avat7a": [
-  "Nevím.",
-  "m",
-  "-20%"
- ],
- "VMci3vbe": [
-  "Studuju tady, takže mluvím trochu česky.",
-  "m"
- ],
- "VMijnt1x": [
-  "Dám si espresso, prosím.",
-  "m"
- ],
- "VM1ll51fv": [
-  "Nerozumím tomu cvičení.",
-  "m"
- ],
- "VM7i8m0p": [
-  "Zkontrolujte to, prosím.",
-  "m"
- ],
- "VM1bdw5qi": [
-  "Jsem z Polska.",
-  "m"
- ],
- "VM9esmzc": [
-  "Ona je lékařka.",
-  "m"
- ],
- "VM1cxm3qx": [
-  "Ona je policistka.",
-  "m"
- ],
- "VM14bt9hg": [
-  "Ona je manažerka.",
-  "m"
- ],
- "VM15ci72q": [
-  "Co dělá Tomáš?",
-  "m"
- ],
- "VMsfa3jy": [
-  "Vy nejste z Prahy?",
-  "m"
- ],
- "VM1lgkkth": [
-  "Promiň!",
-  "m",
-  "-20%"
- ],
- "VM17ykppn": [
-  "Měj se hezky!",
-  "m"
- ],
- "VM1w9fkkp": [
-  "Rozumíš?",
-  "m",
-  "-20%"
- ],
- "VMpn4mjo": [
-  "Promiňte, nejsem odsud.",
-  "m"
- ],
- "VMuream8": [
-  "Ne, pět minut pěšky.",
-  "m"
- ],
- "VM1wz6en": [
-  "Bydlím v Plzni.",
-  "m"
- ],
- "VMzl5c9d": [
-  "Tramvají.",
-  "m",
-  "-20%"
- ],
- "VM1qv9lld": [
-  "Na náměstí vlevo.",
-  "m"
- ],
- "VM1i9ncrq": [
-  "Ano, moc.",
-  "m"
- ],
- "VM123ml9r": [
-  "Pracuju na univerzitě v laboratoři.",
-  "m"
- ],
- "VMjl9ae8": [
-  "Asi půl roku.",
-  "m"
- ],
- "VMmsi970": [
-  "Protože bydlím a pracuju v Česku.",
-  "m"
- ],
- "VM15uf6n6": [
-  "Je to blízko, pět minut pěšky.",
-  "m"
- ],
- "VM19g04k2": [
-  "Jdete rovně a potom doleva.",
-  "m"
- ],
- "VMj3xa54": [
-  "Nejsem odsud.",
-  "m"
- ],
- "VMdakot9": [
-  "Musíte jet tramvají číslo čtyři.",
-  "m"
- ],
- "VM1oinpnm": [
-  "Bydlím v Plzni v centru.",
-  "m"
- ],
- "VMrney2j": [
-  "Teď jsem v práci.",
-  "m"
- ],
- "VFu6zpjx": [
-  "Jsem doma.",
-  "f"
- ],
- "VM1e2d60c": [
-  "Toaleta je dole vpravo.",
-  "m"
- ],
- "VM1ak69o": [
-  "To je dobrá lokalita.",
-  "m"
- ],
- "VMe0axeg": [
-  "Můžete mi odpovědět anglicky?",
-  "m"
- ],
- "VMlucon0": [
-  "Tamhle je zastávka.",
-  "m"
- ],
- "VM1h6fxd": [
-  "Jedu na univerzitu tramvají číslo čtyři.",
-  "m"
- ],
- "VMczjdxr": [
-  "Je tady nějaký hotel?",
-  "m"
- ],
- "VFoef8a6": [
-  "Je tady nějaká banka?",
-  "f"
- ],
- "VMxoilya": [
-  "Je tady nějaké kino?",
-  "m"
- ],
- "VM1ho4x2o": [
-  "Je tady nějaký supermarket?",
-  "m"
- ],
- "VF17z20ra": [
-  "Jedu autobusem.",
-  "f"
- ],
- "VF7bqlkd": [
-  "Jedu vlakem.",
-  "f"
- ],
- "VFa8jsa0": [
-  "Jdu pěšky.",
-  "f"
- ],
- "VF1gasxac": [
-  "Jsem na poště.",
-  "f"
- ],
- "VF1u8yd23": [
-  "Jedu do práce.",
-  "f"
- ],
- "VM17kddgg": [
-  "Jděte nahoru.",
-  "m"
- ],
- "VM17oezxl": [
-  "Dám si čaj s citronem.",
-  "m"
- ],
- "VM18pzqp3": [
-  "Dám si guláš.",
-  "m"
- ],
- "VM6hb9g6": [
-  "Dohromady, prosím.",
-  "m"
- ],
- "VMhjphrr": [
-  "Ano, bylo to výborné.",
-  "m"
- ],
- "VMry1wwz": [
-  "Malou, prosím.",
-  "m"
- ],
- "VM1b7subj": [
-  "To je škoda.",
-  "m"
- ],
- "VM1c00v3p": [
-  "Děkuju, nápodobně.",
+ "VM1mcivnc": [
+  "Dneska vařím já.",
   "m"
  ],
  "VM186vvb1": [
   "Na zdraví!",
   "m"
  ],
- "VM1tb7oeq": [
-  "Ještě jedno pivo, prosím.",
-  "m"
- ],
- "VM14wblz0": [
-  "Zvlášť, prosím.",
-  "m"
- ],
- "VMlddlrv": [
-  "Bylo to výborné.",
-  "m"
- ],
- "VM1l7vs1y": [
-  "Dáte si něco k pití?",
-  "m"
- ],
- "VF16v91ag": [
-  "Dneska nemám čas.",
+ "XBi1xn23": [
+  "Vyber správnou odpověď",
   "f"
  ],
- "VM1d60ji6": [
-  "Ten dort je fantastický!",
-  "m"
- ],
- "VMolt4hq": [
-  "Hledám jazykovou školu.",
-  "m"
- ],
- "VM1p06xvs": [
-  "Kávu s mlékem, prosím.",
-  "m"
- ],
- "VMjullw7": [
-  "Kávu bez cukru, prosím.",
-  "m"
- ],
- "VM1ciaf2n": [
-  "Kávu bez mléka, prosím.",
-  "m"
- ],
- "VM1hf47as": [
-  "Dvakrát polévku, prosím.",
-  "m"
- ],
- "VM1mastt": [
-  "Třikrát pivo, prosím.",
-  "m"
- ],
- "VMsbml4f": [
-  "Ještě jednou vodu, prosím.",
-  "m"
- ],
- "VMpfn744": [
-  "Nepiju alkohol.",
-  "m"
- ],
- "VM1mf95dx": [
-  "Petra nejí maso.",
-  "m"
- ],
- "VM1isbhan": [
-  "Honza pije pivo.",
-  "m"
- ],
- "VMn52dy8": [
-  "Ano, mám jednu sestru.",
-  "m"
- ],
- "VM194nus0": [
-  "Je mi dvacet osm.",
-  "m"
- ],
- "VMr6bgvf": [
-  "Jmenuje se Anna.",
-  "m"
- ],
- "VMg7ef4d": [
-  "Je doktor.",
-  "m"
- ],
- "VM18n0fgs": [
-  "Je moc milá.",
-  "m"
- ],
- "VM1m7yuhz": [
-  "Ta je krásná! Kolik jí je?",
-  "m"
- ],
- "VM1uuzkhx": [
-  "Novák. Napíšu to.",
-  "m"
- ],
- "VM11imrww": [
-  "Ne, rodina je v Kanadě.",
-  "m"
- ],
- "VM5zi86q": [
-  "Můj šéf je přísný, ale hodný.",
-  "m"
- ],
- "VM1xs3nb7": [
-  "Jaký je tvůj učitel?",
-  "m"
- ],
- "VM1004cjg": [
-  "Kde je elektronika?",
-  "m"
- ],
- "VM6vx4wt": [
-  "To jsou dvě různé věci.",
-  "m"
- ],
- "VM5eped6": [
-  "Moje oblíbená skupina hraje v Plzni.",
-  "m"
- ],
- "VF16j22io": [
-  "To je můj bratr.",
+ "XBo0xqb1": [
+  "Ten, ta, nebo to?",
   "f"
  ],
- "VM39ikj": [
-  "To je tvoje auto?",
-  "m"
- ],
- "VMf1y98i": [
-  "Naše babička bydlí v Brně.",
-  "m"
- ],
- "VMv8n5hp": [
-  "Máme psa.",
-  "m"
- ],
- "VM1s005i9": [
-  "Mají syna a dceru.",
-  "m"
- ],
- "VM1uvr56c": [
-  "Ten dům je starý.",
-  "m"
- ],
- "VMnjtyjy": [
-  "To auto je nové.",
-  "m"
- ],
- "VM1rhfcma": [
-  "Je mu deset let.",
-  "m"
- ],
- "VMl56lyb": [
-  "Je mi dvacet pět let.",
-  "m"
- ],
- "VMantu79": [
-  "Kolik vám je?",
-  "m"
- ],
- "VM13mzbqg": [
-  "V osm hodin.",
-  "m"
- ],
- "VM1ft7f5g": [
-  "V sobotu bohužel ne. A co v neděli?",
-  "m"
- ],
- "VM126uht": [
-  "Ne, neumím plavat.",
-  "m"
- ],
- "VMns4hly": [
-  "Od devíti do šesti.",
-  "m"
- ],
- "VM1ii2i5c": [
-  "Nic. Budu doma.",
-  "m"
- ],
- "VM1cc88on": [
-  "Ano, v pondělí můžu.",
-  "m"
- ],
- "VMp1ve8z": [
-  "Ráno jdu do práce a večer se učím česky.",
-  "m"
- ],
- "VMorukg4": [
-  "Máte dneska otevřeno?",
-  "m"
- ],
- "VMc0355l": [
-  "Třeba v šest před kinem.",
-  "m"
- ],
- "VM134u94g": [
-  "Pracuju od devíti do pěti.",
-  "m"
- ],
- "VM1ok7sm0": [
-  "O víkendu dlouho spím.",
-  "m"
- ],
- "VM1yt6u72": [
-  "Máme společný oběd ve dvanáct.",
-  "m"
- ],
- "VM1h6sg3": [
-  "Jaké aktivity tady máte?",
-  "m"
- ],
- "VMmjdcou": [
-  "Můžete navrhnout jiný čas?",
-  "m"
- ],
- "VM1cyk08v": [
-  "Je sedm hodin.",
-  "m"
- ],
- "VM1gnyt76": [
-  "Sejdeme se ve dvě.",
-  "m"
- ],
- "VM166i7qd": [
-  "Ve středu mám kurz.",
-  "m"
- ],
- "VMxc93rq": [
-  "V neděli jdeme na výlet.",
-  "m"
- ],
- "VM1ykjzki": [
-  "Ve čtvrtek pracuju doma.",
-  "m"
- ],
- "VM1j54xho": [
-  "Musím pracovat.",
-  "m"
- ],
- "VMd6zya5": [
-  "Umíte vařit?",
-  "m"
- ],
- "VF1egtknk": [
-  "Chci jít domů.",
+ "XB17gj971": [
+  "Poslechni si to",
   "f"
  ],
- "VM53zkep": [
-  "Můžu zavolat později?",
-  "m"
- ],
- "VM90b1s0": [
-  "Pracuju od osmi do čtyř.",
-  "m"
- ],
- "VM158hhwp": [
-  "Spím do deseti.",
-  "m"
- ],
- "VM1kcgjxp": [
-  "Obědvám od dvanácti do jedné.",
-  "m"
- ],
- "VMr0ylkp": [
-  "Skvěle, bylo to super.",
-  "m"
- ],
- "VMv2pu3x": [
-  "V Itálii.",
-  "m"
- ],
- "VMqgys0t": [
-  "V Německu.",
-  "m"
- ],
- "VM1uvtopp": [
-  "Jeden rok.",
-  "m"
- ],
- "VMxn22oz": [
-  "Ano, znám ji z práce.",
-  "m"
- ],
- "VMwa1fgy": [
-  "Ještě ne. A ty?",
-  "m"
- ],
- "VM11mcay3": [
-  "Byl to český skladatel. Umřel v Praze.",
-  "m"
- ],
- "VFx2u28s": [
-  "Co jsi dělala o víkendu?",
+ "XB1pwcqx2": [
+  "Řekni to česky",
   "f"
  ],
- "VMro611t": [
-  "Měla ses dobře?",
-  "m"
- ],
- "VF1u86z0y": [
-  "Ujel mi autobus.",
+ "XB1yj6el": [
+  "Věta do života",
   "f"
  ],
- "VM1gakxht": [
-  "Na jaké pozici pracujete?",
-  "m"
- ],
- "VMtpr9yj": [
-  "Moje kolegyně je moc pracovitá.",
-  "m"
- ],
- "VM1hos3n2": [
-  "Petr byl v kině.",
-  "m"
- ],
- "VMcevlxb": [
-  "Oni byli na výletě.",
-  "m"
- ],
- "VM1bfa8yq": [
-  "Honza jel vlakem.",
-  "m"
- ],
- "VMbo4720": [
-  "Nevím, kde je klíč.",
-  "m"
- ],
- "VMnqd2kp": [
-  "Neznám Brno.",
-  "m"
- ],
- "VMwad3ss": [
-  "Ano. Je ještě volný?",
-  "m"
- ],
- "VM1cn4zr4": [
-  "Můžu zítra odpoledne.",
-  "m"
- ],
- "VMtbn4y2": [
-  "A jsou v ceně energie?",
-  "m"
- ],
- "VM1h7y6z2": [
-  "Ve druhém patře.",
-  "m"
- ],
- "VM17fnygb": [
-  "Na tři noci.",
-  "m"
- ],
- "VM17rjcjn": [
-  "Dvoulůžkový, prosím.",
-  "m"
- ],
- "VM159kxjy": [
-  "Je moc hezký a světlý.",
-  "m"
- ],
- "VMfxrkgk": [
-  "Potřebuju lampu a skříň.",
-  "m"
- ],
- "VM18cpz9l": [
-  "Neteče teplá voda.",
-  "m"
- ],
- "VMvs9i5b": [
-  "Dvacátého prosince.",
-  "m"
- ],
- "VM239q8c": [
-  "Má dva pokoje, kuchyň a balkon.",
-  "m"
- ],
- "VF1j7qzwj": [
-  "Můžu se přijít podívat?",
+ "XB1slyzip": [
+  "Řekni celou větu nahlas",
   "f"
  ],
- "VM1f6dh9j": [
-  "Ten byt se mi líbí.",
-  "m"
+ "XBp8z8zi": [
+  "Je to pravda?",
+  "f"
  ],
- "VM1jfssbi": [
-  "Kde máte koupelnu?",
-  "m"
+ "XBdthz0j": [
+  "Nové slovo ve větě",
+  "f"
  ],
- "VM9wwkyu": [
-  "Samozřejmě, můžete přijít zítra.",
-  "m"
+ "XB16kf1hm": [
+  "Někdo ti něco říká",
+  "f"
  ],
- "VM1yqccr9": [
-  "Kolik metrů čtverečních má ten byt?",
-  "m"
+ "XBwmxxuj": [
+  "Gramatika ve větě",
+  "f"
  ],
- "VMcekvj8": [
-  "Je to družstevní byt, nebo osobní vlastnictví?",
-  "m"
+ "XB10lowpp": [
+  "Co slyšíš?",
+  "f"
  ],
- "VMxlnnon": [
-  "Hledám ubytování od září.",
-  "m"
+ "XBsfb69a": [
+  "Teď ty: slož větu",
+  "f"
  ],
- "VMl68qxn": [
-  "Ta lednička dělá divný zvuk.",
-  "m"
+ "XB1jf1lez": [
+  "Co řekneš?",
+  "f"
  ],
- "VMqijeav": [
-  "Chci obyčejnou židli, nic drahého.",
-  "m"
+ "XB12ec7ua": [
+  "Poslechni a doplň",
+  "f"
  ],
- "VM1ooaweb": [
-  "Mám světlemodrou kuchyň.",
-  "m"
+ "XBlqsflh": [
+  "Jak se to staví",
+  "f"
  ],
- "VM1mj6lyc": [
-  "Máte internetové stránky?",
-  "m"
+ "XB143nuly": [
+  "To není ono.",
+  "f"
  ],
- "VMuu6i6a": [
-  "Máte místo pro karavan?",
-  "m"
+ "XBlc5gqn": [
+  "Zkus to znovu.",
+  "f"
  ],
- "VM1tklr7s": [
-  "Máme dva pokoje.",
-  "m"
+ "XBc8h5ef": [
+  "Odpověz na otázku",
+  "f"
  ],
- "VM1581qjm": [
-  "Tady jsou dvě okna.",
-  "m"
+ "XB1hi18nj": [
+  "Poslechni a slož větu",
+  "f"
  ],
- "VMh1428t": [
-  "Mám pět klíčů.",
-  "m"
+ "XB1smwu2s": [
+  "Řekni česky nahlas",
+  "f"
  ],
- "VM16phqus": [
-  "Lednička je v kuchyni.",
-  "m"
+ "XB14p92rf": [
+  "Poslouchej",
+  "f"
  ],
- "VMbqrxjr": [
-  "Vana je v koupelně.",
-  "m"
+ "XB1f9m531": [
+  "Nejdřív jen poslouchej",
+  "f"
  ],
- "VMs6eob3": [
-  "Boty jsou v předsíni.",
-  "m"
+ "XB1anj112": [
+  "Napiš správný tvar",
+  "f"
  ],
- "VM1uwyzc7": [
-  "Líbí se mi ten byt.",
-  "m"
+ "XBxywhe0": [
+  "Najdi chybu",
+  "f"
  ],
- "VM174935n": [
-  "Líbí se ti ta lampa?",
-  "m"
+ "XB1brz5l4": [
+  "Přehled lekce",
+  "f"
  ],
- "VM5qgf9i": [
-  "Líbí se mi modrá kuchyň.",
-  "m"
+ "XB1vub3lg": [
+  "Nová slova",
+  "f"
  ],
- "VM13n5axs": [
-  "Dneska je prvního ledna.",
-  "m"
+ "XBgjmu5q": [
+  "Gramatika lekce",
+  "f"
  ],
- "VMuwlbeq": [
-  "Mám narozeniny třetího června.",
-  "m"
+ "XB3b4a47": [
+  "Teď doopravdy",
+  "f"
  ],
- "VMpfgnfw": [
-  "Pokoj je volný od druhého října.",
-  "m"
+ "XBqk67gq": [
+  "Gramatika ve větách",
+  "f"
  ],
- "VMp2opc3": [
-  "Dneska ne, možná příště.",
-  "m"
+ "XBo004em": [
+  "Výslovnost",
+  "f"
  ],
- "VM1e1akr9": [
-  "K moři do Chorvatska.",
-  "m"
+ "XB1b9qnru": [
+  "Jak psát česky",
+  "f"
  ],
- "VMe0rv0f": [
-  "Ne, bude hezky.",
-  "m"
+ "XBt3fz6m": [
+  "Hlavní rozhovor",
+  "f"
  ],
- "VMt9no0g": [
-  "Budu se dívat na film.",
-  "m"
+ "XBzw39od": [
+  "Teď s textem",
+  "f"
  ],
- "VMm82oj7": [
-  "Vlakem.",
+ "XBu1x8ck": [
+  "Rod a přídavná jména",
+  "f"
+ ],
+ "XB18navox": [
+  "Sloveso být",
+  "f"
+ ],
+ "XB15guyq9": [
+  "Přetvoř větu",
+  "f"
+ ],
+ "XB1s5aso2": [
+  "Mít a slovesa na -á",
+  "f"
+ ],
+ "XB11fi4dd": [
+  "Nepravidelná slovesa",
+  "f"
+ ],
+ "XBytjnas": [
+  "Čas a pořadí",
+  "f"
+ ],
+ "XB1azb1w4": [
+  "Minulý čas",
+  "f"
+ ],
+ "XB1cdtsov": [
+  "Množné číslo a čísla",
+  "f"
+ ],
+ "XB7afi8t": [
+  "Budoucí čas",
+  "f"
+ ],
+ "XB17nsoy1": [
+  "Kam musíš jít?",
+  "f"
+ ],
+ "XB1bs78o1": [
+  "Podtrhni číslo, které slyšíš",
+  "f"
+ ],
+ "XB1jxpibx": [
+  "Slovesa na -í a -uje",
+  "f"
+ ],
+ "XBhh8zvm": [
+  "Co je to?",
+  "f"
+ ],
+ "XBlequep": [
+  "Poslechni si písmeno",
+  "f"
+ ],
+ "VF375koa": [
+  "byt",
+  "f",
+  "-20%"
+ ],
+ "VM375koa": [
+  "byt",
   "m",
   "-20%"
  ],
- "VMvunimg": [
-  "Ano, na kytaru.",
-  "m"
+ "VF375hbi": [
+  "být",
+  "f",
+  "-20%"
  ],
- "VMi85lek": [
-  "Děkuju, tobě taky.",
-  "m"
- ],
- "VM1x1kgde": [
-  "Co budeš dělat o víkendu?",
-  "m"
- ],
- "VF1somzmi": [
-  "Budu odpočívat.",
-  "f"
- ],
- "VM194e67r": [
-  "Ještě nevím.",
-  "m"
- ],
- "VM19gt468": [
-  "Uvidíme.",
+ "VM375hbi": [
+  "být",
   "m",
   "-20%"
  ],
- "VM8gvi3l": [
-  "Nepůjdeme na procházku?",
-  "m"
- ],
- "VMm5y7si": [
-  "Možná příště.",
-  "m"
- ],
- "VMq5wp5k": [
-  "Bude hezky.",
-  "m"
- ],
- "VM1k2tid0": [
-  "Asi bude pršet.",
-  "m"
- ],
- "VM1ykpshl": [
-  "Sejdeme se u toho velkého stromu.",
-  "m"
- ],
- "VM16phk6y": [
-  "Pojedeme lézt na skály.",
-  "m"
- ],
- "VM191vos1": [
-  "Zítra budu pracovat.",
-  "m"
- ],
- "VM948fz0": [
-  "Petra bude vařit.",
-  "m"
- ],
- "VM1vacdki": [
-  "Nebudu uklízet.",
-  "m"
- ],
- "VM7rj1hh": [
-  "V sobotu půjdu na procházku.",
-  "m"
- ],
- "VMh1iizq": [
-  "V létě poletím do Kanady.",
-  "m"
- ],
- "VM1k9k5lh": [
-  "Kam pojedete autem?",
-  "m"
- ],
- "VMq6nz4l": [
-  "Jdu na koncert.",
-  "m"
- ],
- "VF1wdzz1k": [
-  "Jdu do divadla.",
+ "VFyj8s0n": [
+  "vila",
+  "f",
+  "-20%"
+ ],
+ "VMyj8s0n": [
+  "vila",
+  "m",
+  "-20%"
+ ],
+ "VFyjbuqb": [
+  "víla",
+  "f",
+  "-20%"
+ ],
+ "VMyjbuqb": [
+  "víla",
+  "m",
+  "-20%"
+ ],
+ "VFyj7bm9": [
+  "pila",
+  "f",
+  "-20%"
+ ],
+ "VMyj7bm9": [
+  "pila",
+  "m",
+  "-20%"
+ ],
+ "VFyja80l": [
+  "píla",
+  "f",
+  "-20%"
+ ],
+ "VMyja80l": [
+  "píla",
+  "m",
+  "-20%"
+ ],
+ "VFyj6fo1": [
+  "kryt",
+  "f",
+  "-20%"
+ ],
+ "VMyj6fo1": [
+  "kryt",
+  "m",
+  "-20%"
+ ],
+ "VFyj6itx": [
+  "krýt",
+  "f",
+  "-20%"
+ ],
+ "VMyj6itx": [
+  "krýt",
+  "m",
+  "-20%"
+ ],
+ "VF375uco": [
+  "vir",
+  "f",
+  "-20%"
+ ],
+ "VM375uco": [
+  "vir",
+  "m",
+  "-20%"
+ ],
+ "VF375xpo": [
+  "vír",
+  "f",
+  "-20%"
+ ],
+ "VM375xpo": [
+  "vír",
+  "m",
+  "-20%"
+ ],
+ "VFydxe5b": [
+  "žila",
+  "f",
+  "-20%"
+ ],
+ "VMydxe5b": [
+  "žila",
+  "m",
+  "-20%"
+ ],
+ "VFye0guz": [
+  "žíla",
+  "f",
+  "-20%"
+ ],
+ "VMye0guz": [
+  "žíla",
+  "m",
+  "-20%"
+ ],
+ "VFyjbo7n": [
+  "rada",
+  "f",
+  "-20%"
+ ],
+ "VMyjbo7n": [
+  "rada",
+  "m",
+  "-20%"
+ ],
+ "VFyejzx4": [
+  "řada",
+  "f",
+  "-20%"
+ ],
+ "VMyejzx4": [
+  "řada",
+  "m",
+  "-20%"
+ ],
+ "VF375u9e": [
+  "rád",
+  "f",
+  "-20%"
+ ],
+ "VM375u9e": [
+  "rád",
+  "m",
+  "-20%"
+ ],
+ "VF370ti1": [
+  "řád",
+  "f",
+  "-20%"
+ ],
+ "VM370ti1": [
+  "řád",
+  "m",
+  "-20%"
+ ],
+ "VF375xew": [
+  "rez",
+  "f",
+  "-20%"
+ ],
+ "VM375xew": [
+  "rez",
+  "m",
+  "-20%"
+ ],
+ "VF370q4j": [
+  "řez",
+  "f",
+  "-20%"
+ ],
+ "VM370q4j": [
+  "řez",
+  "m",
+  "-20%"
+ ],
+ "VFyjayk4": [
+  "rvát",
+  "f",
+  "-20%"
+ ],
+ "VMyjayk4": [
+  "rvát",
+  "m",
+  "-20%"
+ ],
+ "VFyejlvj": [
+  "řvát",
+  "f",
+  "-20%"
+ ],
+ "VMyejlvj": [
+  "řvát",
+  "m",
+  "-20%"
+ ],
+ "VFyj0ois": [
+  "hlad",
+  "f",
+  "-20%"
+ ],
+ "VMyj0ois": [
+  "hlad",
+  "m",
+  "-20%"
+ ],
+ "VF2xeso7": [
+  "chlad",
+  "f",
+  "-20%"
+ ],
+ "VM2xeso7": [
+  "chlad",
+  "m",
+  "-20%"
+ ],
+ "VF2xsy6z": [
+  "hodit",
+  "f",
+  "-20%"
+ ],
+ "VM2xsy6z": [
+  "hodit",
+  "m",
+  "-20%"
+ ],
+ "VFplb3co": [
+  "chodit",
+  "f",
+  "-20%"
+ ],
+ "VMplb3co": [
+  "chodit",
+  "m",
+  "-20%"
+ ],
+ "VFpz0s2h": [
+  "hladit",
+  "f",
+  "-20%"
+ ],
+ "VMpz0s2h": [
+  "hladit",
+  "m",
+  "-20%"
+ ],
+ "VF1rbmzmi": [
+  "chladit",
+  "f",
+  "-20%"
+ ],
+ "VM1rbmzmi": [
+  "chladit",
+  "m",
+  "-20%"
+ ],
+ "VFyj1a7x": [
+  "hrom",
+  "f",
+  "-20%"
+ ],
+ "VMyj1a7x": [
+  "hrom",
+  "m",
+  "-20%"
+ ],
+ "VF2xfb3y": [
+  "chrom",
+  "f",
+  "-20%"
+ ],
+ "VM2xfb3y": [
+  "chrom",
+  "m",
+  "-20%"
+ ],
+ "VFyis7ml": [
+  "duha",
+  "f",
+  "-20%"
+ ],
+ "VMyis7ml": [
+  "duha",
+  "m",
+  "-20%"
+ ],
+ "VF2q21ry": [
+  "ducha",
+  "f",
+  "-20%"
+ ],
+ "VM2q21ry": [
+  "ducha",
+  "m",
+  "-20%"
+ ],
+ "VF375bvy": [
+  "dej",
+  "f",
+  "-20%"
+ ],
+ "VM375bvy": [
+  "dej",
+  "m",
+  "-20%"
+ ],
+ "VF3758b4": [
+  "děj",
+  "f",
+  "-20%"
+ ],
+ "VM3758b4": [
+  "děj",
+  "m",
+  "-20%"
+ ],
+ "VF2vtyl8": [
+  "mladý",
+  "f",
+  "-20%"
+ ],
+ "VM2vtyl8": [
+  "mladý",
+  "m",
+  "-20%"
+ ],
+ "VF2vtyks": [
+  "mladí",
+  "f",
+  "-20%"
+ ],
+ "VM2vtyks": [
+  "mladí",
+  "m",
+  "-20%"
+ ],
+ "VFyj0z9t": [
+  "hady",
+  "f",
+  "-20%"
+ ],
+ "VMyj0z9t": [
+  "hady",
+  "m",
+  "-20%"
+ ],
+ "VFyj0z9d": [
+  "hadi",
+  "f",
+  "-20%"
+ ],
+ "VMyj0z9d": [
+  "hadi",
+  "m",
+  "-20%"
+ ],
+ "XB1h4j0j8": [
+  "Poslechni si rozdíl",
   "f"
- ],
- "VMs0dubh": [
-  "Jedu k babičce.",
-  "m"
- ],
- "VMo2zx1z": [
-  "V létě pojedeme k moři.",
-  "m"
- ],
- "VM1ntnbpy": [
-  "Nejradši spím.",
-  "m"
- ],
- "VMszw1fx": [
-  "Petra ráda tancuje.",
-  "m"
- ],
- "VMtc3kj6": [
-  "Ano, třicet osm a půl.",
-  "m"
- ],
- "VM1k98mzg": [
-  "Tři dny.",
-  "m"
- ],
- "VM15tkysf": [
-  "Třikrát denně po jídle, rozumím.",
-  "m"
- ],
- "VM12e71c6": [
-  "Na kašel.",
-  "m"
- ],
- "VM138cvug": [
-  "Nejlépe zítra ráno.",
-  "m"
- ],
- "VMm92syk": [
-  "Potřebuješ doktora?",
-  "m"
- ],
- "VM1yvv26h": [
-  "Dobře. Tady?",
-  "m"
- ],
- "VM12h9gai": [
-  "Je vysoký a má tmavé vlasy.",
-  "m"
- ],
- "VM1ekn02x": [
-  "Mám migrénu.",
-  "m"
- ],
- "VM1yg6dav": [
-  "Můžu po tom řídit?",
-  "m"
- ],
- "VMkdxih7": [
-  "Zavolejte sanitku!",
-  "m"
- ],
- "VMv19ka2": [
-  "Potřebuju pomoc.",
-  "m"
- ],
- "VMehjlzx": [
-  "Má krátké vlasy a brýle.",
-  "m"
- ],
- "VMc0lfj5": [
-  "Je vysoký a štíhlý.",
-  "m"
- ],
- "VM184i7sf": [
-  "Brzy se uzdrav!",
-  "m"
- ],
- "VMbr8qpq": [
-  "Mám průjem a je mi špatně.",
-  "m"
- ],
- "VMfkii94": [
-  "Je to jenom viróza?",
-  "m"
- ],
- "VM17gqewl": [
-  "V rodině máme diabetes.",
-  "m"
- ],
- "VM1cyiby": [
-  "Kde je na poliklinice neurologie?",
-  "m"
- ],
- "VM2rlf3b": [
-  "Potřebuju se objednat k očaři.",
-  "m"
- ],
- "VMqkxhic": [
-  "Kde je výdej léků na recept?",
-  "m"
- ],
- "VMav91ez": [
-  "Máte návod v angličtině?",
-  "m"
- ],
- "VMl72g0i": [
-  "Jak se to léčí?",
-  "m"
- ],
- "VM1m2g8i4": [
-  "Honzu bolí zub.",
-  "m"
- ],
- "VM79jkof": [
-  "Bolí mě záda.",
-  "m"
- ],
- "VM7p6s7t": [
-  "Je ti líp?",
-  "m"
- ],
- "VM1xxoy99": [
-  "Je mu horko.",
-  "m"
- ],
- "VF18xf6l": [
-  "Mám rýmu.",
-  "f"
- ],
- "VM11vq6js": [
-  "Mám kašel.",
-  "m"
- ],
- "VFjzf68m": [
-  "Mám zlomenou ruku.",
-  "f"
- ],
- "VMbf3exp": [
-  "Mám alergii na pyl.",
-  "m"
- ],
- "VMxpwb5h": [
-  "Potřebuju něco na rýmu.",
-  "m"
- ],
- "VM1tiyrf0": [
-  "Máte něco na alergii?",
-  "m"
- ],
- "VMgja1wm": [
-  "Tablety na bolest, prosím.",
-  "m"
- ],
- "VM1fxa9yd": [
-  "Ještě pět rohlíků.",
-  "m"
- ],
- "VMqiuf7j": [
-  "Kousek od divadla.",
-  "m"
- ],
- "VM1hsd6d0": [
-  "Z práce.",
-  "m"
- ],
- "VMvle93p": [
-  "U nemocnice.",
-  "m"
- ],
- "VMupcmvu": [
-  "Myslím, že M.",
-  "m"
- ],
- "VM1adyh3j": [
-  "Ano, vezmu si ji.",
-  "m"
- ],
- "VM1cgv3u0": [
-  "Jistě, promiňte.",
-  "m"
- ],
- "VM1v9hwl9": [
-  "Kilo jablek a půl kila rajčat.",
-  "m"
- ],
- "VM11i5y34": [
-  "Bydlím kousek od centra.",
-  "m"
- ],
- "VMgr9ldt": [
-  "Vedle domu je park.",
-  "m"
- ],
- "VM2oxqpy": [
-  "Bydlím u nádraží.",
-  "m"
- ],
- "VM1880q5o": [
-  "Je to naproti škole.",
-  "m"
- ],
- "VF1vpzrbz": [
-  "Děkuju za pozvání.",
-  "f"
- ],
- "VMzua0hu": [
-  "Vystup na náměstí a jdi rovně.",
-  "m"
- ],
- "VMklzmv7": [
-  "Bydlíme nedaleko parku.",
-  "m"
- ],
- "VM13rhljc": [
-  "Sousedův pes pořád štěká.",
-  "m"
- ],
- "VM4td9ou": [
-  "Na vesnici je čistý vzduch.",
-  "m"
- ],
- "VMrmh4au": [
-  "Nastupujte, už jedeme!",
-  "m"
- ],
- "VMyl0s81": [
-  "Kopírka nefunguje.",
-  "m"
- ],
- "VM1kxjyt5": [
-  "Můžete mi to vysvětlit?",
-  "m"
- ],
- "VMfkyvco": [
-  "Můžu tady být maximálně hodinu.",
-  "m"
- ],
- "VMqfg74f": [
-  "V létě je tady velký festival.",
-  "m"
- ],
- "VFcyys5t": [
-  "Jdu do lékárny.",
-  "f"
- ],
- "VM1tdmrxa": [
-  "Jdu do drogerie.",
-  "m"
- ],
- "VF1ym7nj8": [
-  "Jdu do banky.",
-  "f"
- ],
- "VM1nehifj": [
-  "Jdu z práce.",
-  "m"
- ],
- "VF11zep77": [
-  "Jdu od doktora.",
-  "f"
- ],
- "VMdxufet": [
-  "Vlak jede z Plzně do Prahy.",
-  "m"
- ],
- "VM1iduzxs": [
-  "Sejdeme se u kina.",
-  "m"
- ],
- "VM1a6ua85": [
-  "Je to kousek od parku.",
-  "m"
- ],
- "VM27ytko": [
-  "Litr mléka, prosím.",
-  "m"
- ],
- "VMqpigkr": [
-  "Láhev vody, prosím.",
-  "m"
- ],
- "VMielnkj": [
-  "Kilo jablek, prosím.",
-  "m"
- ],
- "VM1qhno06": [
-  "Dneska v pět odpoledne.",
-  "m"
- ],
- "VM1pw9dbs": [
-  "To je hrozné!",
-  "m"
- ],
- "VF18r89x5": [
-  "Ano, prosím.",
-  "f"
- ],
- "VM1cvlyn2": [
-  "Prosím, tady je.",
-  "m"
- ],
- "VM55oy6": [
-  "V Chorvatsku u moře.",
-  "m"
- ],
- "VMjniqrd": [
-  "Dvakrát za rok.",
-  "m"
- ],
- "VMneyqt8": [
-  "V deset čtyřicet.",
-  "m"
- ],
- "VF1nqp89f": [
-  "Musím přestupovat?",
-  "f"
- ],
- "VF1c1cz2h": [
-  "Je tady volno?",
-  "f"
- ],
- "VMyhf457": [
-  "Všechno bylo skvělé.",
-  "m"
- ],
- "VM11ygwv": [
-  "Bylo to moc drahé.",
-  "m"
- ],
- "VM1wg49w0": [
-  "Mám rezervaci na jméno Novák.",
-  "m"
- ],
- "VM19icf16": [
-  "Hotel má ideální polohu.",
-  "m"
- ],
- "VMztc381": [
-  "Lidé byli moc přátelští.",
-  "m"
- ],
- "VM1fdhzc6": [
-  "Líbila se mi atmosféra.",
-  "m"
- ],
- "VMypeubz": [
-  "Byla to výhodná nabídka.",
-  "m"
- ],
- "VM1oczz8g": [
-  "Mám vybitou baterii.",
-  "m"
- ],
- "VM1tljnpc": [
-  "Vlak už přijíždí.",
-  "m"
- ],
- "VM9gftg2": [
-  "Jaké dokumenty potřebuju?",
-  "m"
- ],
- "VMd9zw2z": [
-  "Počkej na přechodu.",
-  "m"
- ],
- "VMuhsg5v": [
-  "Nemám vhodné boty.",
-  "m"
- ],
- "VF31nafz": [
-  "Každý den chodím do práce pěšky.",
-  "f"
- ],
- "VM4g9av5": [
-  "Každé léto jezdíme k moři.",
-  "m"
- ],
- "VM14uxcpo": [
-  "Zítra jedu do Prahy.",
-  "m"
- ],
- "VMbyays0": [
-  "Často létám do Anglie.",
-  "m"
- ],
- "VMckm69p": [
-  "Letadlo přiletí v noci.",
-  "m"
- ],
- "VMw3ry8f": [
-  "Kdy přijdeš domů?",
-  "m"
- ],
- "VMqyi2yy": [
-  "Petr už odešel z práce.",
-  "m"
- ],
- "VMcqnzlr": [
-  "Jedu na dovolenou s kamarádem.",
-  "m"
- ],
- "VMweqq9m": [
-  "Jedu se sestrou.",
-  "m"
- ],
- "VM1vybovp": [
-  "Cestuju s velkým kufrem.",
-  "m"
- ],
- "VM1sdmxvu": [
-  "Ztratila se mi taška.",
-  "m"
- ],
- "VM1yjf8uj": [
-  "Děkuju, vám taky!",
-  "m"
- ],
- "VMxwcboo": [
-  "Všechno nejlepší!",
-  "m"
- ],
- "VMwt5slf": [
-  "Jé, děkuju! To je krásné.",
-  "m"
- ],
- "VMmpy3iz": [
-  "Ještě ne, hned to udělám.",
-  "m"
- ],
- "VM7gsmrx": [
-  "Jasně, hned.",
-  "m"
- ],
- "VMnkn07q": [
-  "Hodně štěstí!",
-  "m"
- ],
- "VM1t4ysy9": [
-  "Budu doma s kamarády.",
-  "m"
- ],
- "VM55yqdc": [
-  "To je mi moc líto.",
-  "m"
- ],
- "VF1ekrcvf": [
-  "Všechno nejlepší k narozeninám!",
-  "f"
- ],
- "VM14jpx2r": [
-  "Tady je malý dárek pro tebe.",
-  "m"
- ],
- "VMd5t17n": [
-  "Na Štědrý den jíme kapra a salát.",
-  "m"
- ],
- "VM15biwpg": [
-  "U nás slavíme Nový rok jinak.",
-  "m"
- ],
- "VM1eiio8q": [
-  "Můj oblíbený svátek je Silvestr.",
-  "m"
- ],
- "VMdm3z1": [
-  "Blíží se Vánoce.",
-  "m"
- ],
- "VM1wwnung": [
-  "Půjdete na půlnoční?",
-  "m"
- ],
- "VM1478pqi": [
-  "Je to křesťanský svátek.",
-  "m"
- ],
- "VM22shbp": [
-  "Musím jít na pohřeb.",
-  "m"
- ],
- "VMcde9bp": [
-  "Co jste dělali předtím?",
-  "m"
- ],
- "VMeiml29": [
-  "Chceme vymalovat obývák.",
-  "m"
- ],
- "VM15noerd": [
-  "Koukáme na film.",
-  "m"
- ],
- "VMumn09x": [
-  "To je zbytečné.",
-  "m"
- ],
- "VMcgb5ar": [
-  "Něco vymyslíme.",
-  "m"
- ],
- "VM16qs8ft": [
-  "Babička upekla cukroví.",
-  "m"
- ],
- "VMdzkla4": [
-  "Zítra uklidím celý byt.",
-  "m"
- ],
- "VM234zm9": [
-  "Hned to napíšu.",
-  "m"
- ],
- "VMcmc29c": [
-  "Uvaříš dneska večeři?",
-  "m"
- ],
- "VM1rljy47": [
-  "Ten dárek je pro maminku.",
-  "m"
- ],
- "VM3b5dvs": [
-  "Koupím něco pro bratra.",
-  "m"
- ],
- "VM20tr1p": [
-  "Ta kniha je pro kolegyni.",
-  "m"
- ],
- "VM7jk0o2": [
-  "Nejdřív nakoupím.",
-  "m"
- ],
- "VM1f71p8g": [
-  "Nakonec ozdobíme stromeček.",
-  "m"
- ],
- "VMzd9pmj": [
-  "Před Vánoci vždycky uklízíme.",
-  "m"
- ],
- "VFtfrswf": [
-  "Jdu do obchodu pro chleba.",
-  "f"
- ],
- "VFhshtj1": [
-  "Dám si kávu s mlékem a kousek dortu.",
-  "f"
- ],
- "VF11xmavc": [
-  "Vstávám v sedm.",
-  "f"
- ],
- "VF75w2vj": [
-  "Vstávám v sedm, snídám a v osm jdu do práce.",
-  "f"
- ],
- "VM15qvojs": [
-  "Včera jsme byli v kině.",
-  "m"
- ],
- "VM4wpkct": [
-  "Včera jsme byli v kině s kamarády a film byl dobrý.",
-  "m"
- ],
- "VF1m5ohct": [
-  "Hledám malý byt v centru.",
-  "f"
- ],
- "VMyc5db0": [
-  "V sobotu pojedu s rodinou na výlet do hor.",
-  "m"
- ],
- "VF145kvp": [
-  "Bolí mě hlava, mám horečku a musím k doktorovi.",
-  "f"
- ],
- "VF12e00qs": [
-  "Potřebuju koupit chleba a mléko.",
-  "f"
- ],
- "VF1aob698": [
-  "Jedu do Prahy.",
-  "f"
- ],
- "VMs9ewlw": [
-  "Jedu do Prahy vlakem.",
-  "m"
- ],
- "VF1ag93ab": [
-  "Na Vánoce jedu domů.",
-  "f"
- ],
- "VF1qbzdjp": [
-  "Na Vánoce jedu vlakem domů k rodině.",
-  "f"
- ],
- "VM15jqm4o": [
-  "Dnes prší a je zima.",
-  "m"
- ],
- "VMnm5wmq": [
-  "Volám mamince.",
-  "m"
- ],
- "VMc90igb": [
-  "Každou neděli volám mamince a babičce.",
-  "m"
- ],
- "VMf4i8wz": [
-  "Chci koupit červenou bundu.",
-  "m"
- ],
- "VMjkq9m3": [
-  "Piju čaj.",
-  "m"
- ],
- "VMv4lo2z": [
-  "Piju čaj s citronem a s medem.",
-  "m"
- ],
- "VM12ihsrp": [
-  "Kupuju kilo jablek a litr mléka.",
-  "m"
- ],
- "VM16c9fin": [
-  "Pracuju v laboratoři.",
-  "m"
- ],
- "VM1nfb5ge": [
-  "Pracuju v laboratoři na univerzitě od devíti do pěti.",
-  "m"
- ],
- "VM1mcrcer": [
-  "V neděli jdeme na procházku do lesa.",
-  "m"
- ],
- "VFbsseo8": [
-  "Na shledanou!",
-  "f"
- ],
- "VFypaamp": [
-  "Jedu na nádraží.",
-  "f"
- ],
- "VF1nucms1": [
-  "To je můj pes.",
-  "f"
- ],
- "VF9ul7y5": [
-  "To je moje babička.",
-  "f"
- ],
- "VF1fi8z11": [
-  "Mluvím anglicky.",
-  "f"
- ],
- "VM2qjbb9": [
-  "Mluvím německy.",
-  "m"
- ],
- "VF1ye1aun": [
-  "V sobotu půjdu do kina.",
-  "f"
- ],
- "VF1hbjuq1": [
-  "Mám horečku.",
-  "f"
- ],
- "VF1bl8s0y": [
-  "Jdu k doktorovi.",
-  "f"
- ],
- "VF1sh0d0d": [
-  "Mluvíte moc rychle.",
-  "f"
- ],
- "VF6cxiuv": [
-  "Co znamená tohle slovo?",
-  "f"
- ],
- "VFmhuikx": [
-  "Kde je tady toaleta?",
-  "f"
- ],
- "VF1drrqgk": [
-  "Platím kartou.",
-  "f"
- ],
- "VF1fk6fkz": [
-  "Pomoc! Zavolejte doktora!",
-  "f"
- ],
- "VF1409l25": [
-  "Mám jen tři minuty.",
-  "f"
- ],
- "VF1cgqtjd": [
-  "Pokoj číslo osm, prosím.",
-  "f"
- ],
- "VF8g6e5d": [
-  "Dnes jsem doma.",
-  "f"
- ],
- "VF1eixtxb": [
-  "Jdeme do kina?",
-  "f"
- ],
- "VFjwppvg": [
-  "Jsem v supermarketu.",
-  "f"
- ],
- "VFevhn63": [
-  "Potřebuju jet na nádraží.",
-  "f"
- ],
- "VF18l5gw1": [
-  "Jednu vodu, prosím.",
-  "f"
- ],
- "VF1n8fxm7": [
-  "Máte dobré víno?",
-  "f"
- ],
- "VF1b83t78": [
-  "Dám si kuře s rýží.",
-  "f"
- ],
- "VF4zjw14": [
-  "Jednu zmrzlinu, prosím.",
-  "f"
- ],
- "VF240kze": [
-  "Chleba se sýrem, prosím.",
-  "f"
- ],
- "VFhctqwh": [
-  "Můj manžel pracuje v bance.",
-  "f"
- ],
- "VF1yma2mw": [
-  "To je můj přítel Tomáš.",
-  "f"
- ],
- "VF1mkssze": [
-  "Snídám kávu a chleba.",
-  "f"
- ],
- "VFq0d0g4": [
-  "Píšu dlouhý e-mail.",
-  "f"
- ],
- "VFq40dqq": [
-  "Dnes vařím já.",
-  "f"
- ],
- "VF8v9nk3": [
-  "V neděli spím do devíti.",
-  "f"
- ],
- "VF1z0s7r9": [
-  "Bydlím v České republice.",
-  "f"
- ],
- "VFe49k2y": [
-  "Jedu do Německa.",
-  "f"
- ],
- "VF11bujdh": [
-  "Můj manžel mluví německy.",
-  "f"
- ],
- "VF2zvyts": [
-  "Kde je můj klíč?",
-  "f"
- ],
- "VFcut87m": [
-  "Večer budu číst knihu.",
-  "f"
- ],
- "VFyz7m2d": [
-  "Zahrajeme si šachy?",
-  "f"
- ],
- "VFw44zyi": [
-  "Půjdeme na procházku?",
-  "f"
- ],
- "VF1bmt2hp": [
-  "Celý den se budu opalovat.",
-  "f"
- ],
- "VF1jhwuym": [
-  "Večer půjdu do divadla.",
-  "f"
- ],
- "VF1a7xblj": [
-  "Co budeš dělat zítra?",
-  "f"
- ],
- "VF78yna8": [
-  "Bolí mě ucho.",
-  "f"
- ],
- "VF1s7wjvn": [
-  "Bolí mě zub, musím k zubařce.",
-  "f"
- ],
- "VF1mdvixy": [
-  "Po tenise mě bolí noha.",
-  "f"
- ],
- "VM13vvhnf": [
-  "Mám zdravé srdce.",
-  "m"
- ],
- "VF38x1pd": [
-  "Bolí mě hlava, nemůžu pracovat.",
-  "f"
- ],
- "VF1l2tpqa": [
-  "Potřebuju prášky na bolest hlavy.",
-  "f"
- ],
- "VF19gezcw": [
-  "Na trhu kupuju ovoce a zeleninu.",
-  "f"
- ],
- "VFzl00a4": [
-  "V drogerii kupuju šampon.",
-  "f"
- ],
- "VFkpzhya": [
-  "V knihkupectví hledám nový román.",
-  "f"
- ],
- "VF19cenl6": [
-  "Potřebuju nové boty.",
-  "f"
- ],
- "VF1kc8wxy": [
-  "V oční optice kupuju nové brýle.",
-  "f"
- ],
- "VF7w9t6o": [
-  "Můj kufr je moc těžký.",
-  "f"
- ],
- "VFfenucc": [
-  "Mám dost peněz.",
-  "f"
- ],
- "VFfpsq2s": [
-  "Letenku mám v mobilu.",
-  "f"
- ],
- "VF8w0pq1": [
-  "Do Brna jedu vlakem.",
-  "f"
- ],
- "VF1n5y8w0": [
-  "Mám rezervaci na dvě noci.",
-  "f"
- ],
- "VF1740784": [
-  "Na Velikonoce malujeme vajíčka.",
-  "f"
- ],
- "VFarovoo": [
-  "Jdu do kanceláře.",
-  "f"
- ],
- "VFqi46z4": [
-  "Jdu do nemocnice.",
-  "f"
- ],
- "VFr0sjj5": [
-  "Dám si rýži.",
-  "f"
- ],
- "VF3r53u4": [
-  "Chutná mi polévka.",
-  "f"
- ],
- "VF4qzcc6": [
-  "Chutná mi sýr.",
-  "f"
- ],
- "VF9i5p63": [
-  "Chutná mi jablko.",
-  "f"
- ],
- "VFiq2flw": [
-  "Chutná mi čokoláda.",
-  "f"
- ],
- "VF1nultld": [
-  "To je můj dům.",
-  "f"
- ],
- "VF16eggmt": [
-  "To je moje kolo.",
-  "f"
- ],
- "VM1mbaqq6": [
-  "Bydlím v Německu.",
-  "m"
- ],
- "VMmivrj2": [
-  "Bydlím v Itálii.",
-  "m"
- ],
- "VF1q2vs50": [
-  "Bydlím v Kanadě.",
-  "f"
- ],
- "VF1vzaauo": [
-  "Mluvím francouzsky.",
-  "f"
- ],
- "VF1thuo01": [
-  "Mluvím španělsky.",
-  "f"
- ],
- "VFtlq4pe": [
-  "Mluvím japonsky.",
-  "f"
- ],
- "VF19dz218": [
-  "V sobotu půjdu na koncert.",
-  "f"
- ],
- "VF1q65mnz": [
-  "V sobotu půjdu do parku.",
-  "f"
- ],
- "VF169nkvn": [
-  "V sobotu půjdu do restaurace.",
-  "f"
- ],
- "VF7fhpdl": [
-  "Bolí mě noha.",
-  "f"
- ],
- "VF2dm5mi": [
-  "Bolí mě oko.",
-  "f"
- ],
- "VF1tqduu5": [
-  "Potřebuju mapu.",
-  "f"
- ],
- "VF1ton0vy": [
-  "Potřebuju kufr.",
-  "f"
- ],
- "VF1gjewnc": [
-  "Potřebuju nabíječku.",
-  "f"
- ],
- "VF14qlxzu": [
-  "Potřebuju lék.",
-  "f"
- ],
- "VFwbfa4v": [
-  "Ty jsi z Prahy?",
-  "f"
- ],
- "VF1s6gc3b": [
-  "Já mám bratra.",
-  "f"
- ],
- "VF1y3fwp6": [
-  "Vy máte děti?",
-  "f"
- ],
- "VFxtzvmt": [
-  "Já nemám auto.",
-  "f"
- ],
- "VFoy7jb3": [
-  "Ty bydlíš v Plzni?",
-  "f"
- ],
- "VFlx8bgd": [
-  "Ty pracuješ v nemocnici?",
-  "f"
- ],
- "VF1w94ofh": [
-  "Ty hraješ na kytaru?",
-  "f"
- ],
- "VFu7flbm": [
-  "Já jdu domů.",
-  "f"
- ],
- "VF1xpskzs": [
-  "Já chci kávu.",
-  "f"
- ],
- "VF1cwgmpn": [
-  "Vy můžete mluvit pomaleji?",
-  "f"
- ],
- "VF1g2vqp4": [
-  "Já píšu e-mail.",
-  "f"
- ],
- "VF1e9kfle": [
-  "Vidím psa.",
-  "f"
- ],
- "VF1kaxs6s": [
-  "Hledám kancelář.",
-  "f"
- ],
- "VF3xo6vl": [
-  "Znám pana Nováka.",
-  "f"
- ],
- "VF1vy2z3s": [
-  "Kupuju čerstvý chleba.",
-  "f"
- ],
- "VFoxs1s7": [
-  "Potřebuju lékaře.",
-  "f"
- ],
- "VF2bepbh": [
-  "Čekám deset minut.",
-  "f"
- ],
- "VF16yf3gh": [
-  "Mám čtyři kočky.",
-  "f"
- ],
- "VF1hwhea": [
-  "Bydlím v Praze.",
-  "f"
- ],
- "VF37mk2l": [
-  "Sedíme v kině.",
-  "f"
- ],
- "VF13p16k8": [
-  "Mluvíme o filmu.",
-  "f"
- ],
- "VF1fbb0v3": [
-  "Jsem z Brna.",
-  "f"
- ],
- "VFv4v6g7": [
-  "Jsem u doktora.",
-  "f"
- ],
- "VF1quvn30": [
-  "Jdu do kina s kamarádem.",
-  "f"
- ],
- "VF1sjdu75": [
-  "Jedu do práce tramvají.",
-  "f"
- ],
- "VF16l2p21": [
-  "Jezdím autobusem.",
-  "f"
- ],
- "VF6519oz": [
-  "Kde byli rodiče o víkendu?",
-  "f"
- ],
- "VFq6rztz": [
-  "Ty budeš doma?",
-  "f"
- ],
- "VFqz2esm": [
-  "Já zítra půjdu k doktorovi.",
-  "f"
- ],
- "VF1vqws47": [
-  "Budu se učit česky.",
-  "f"
- ],
- "VF15yakc0": [
-  "Teď vařím večeři.",
-  "f"
- ],
- "VF1u2bvl2": [
-  "Každý den piju kávu.",
-  "f"
- ],
- "VFksitnl": [
-  "Jezdíš často na kole?",
-  "f"
- ],
- "VF1rtx7wg": [
-  "Večer půjdu do kina.",
-  "f"
- ],
- "VF7z44zu": [
-  "Já musím jít k doktorovi.",
-  "f"
- ],
- "VF1knc8ds": [
-  "Ty umíš vařit?",
-  "f"
- ],
- "VF1ehy63j": [
-  "Nemůžu spát.",
-  "f"
- ],
- "VFa63hpj": [
-  "Kde je tvůj telefon?",
-  "f"
- ],
- "VF1kx88kl": [
-  "Bydlím s mou sestrou.",
-  "f"
- ],
- "VF4zxuan": [
-  "Ahoj, jmenuju se Sam. Těší mě.",
-  "f"
- ],
- "VFsii5ej": [
-  "Jsem z Anglie. A ty?",
-  "f"
- ],
- "VF1jui2k1": [
-  "Studuju na univerzitě a učím se česky.",
-  "f"
- ],
- "VF1uuk1r2": [
-  "Děkuju, ale ještě se učím.",
-  "f"
- ],
- "VF1fidc49": [
-  "Dobrý večer, nemáme. Máte volný stůl pro dva?",
-  "f"
- ],
- "VFdsmlj6": [
-  "Dáme si dvě piva a jednu vodu.",
-  "f"
- ],
- "VF1jscjit": [
-  "Ano, já si dám guláš s knedlíkem.",
-  "f"
- ],
- "VF1xcwy49": [
-  "Ne, děkuju. Zaplatíme, prosím.",
-  "f"
- ],
- "VFag3wpu": [
-  "Dobrý den, prosím vás čtyři rohlíky a jeden chleba.",
-  "f"
- ],
- "VF1ri2u5w": [
-  "Ano, ještě dva koláče.",
-  "f"
- ],
- "VF1bzo7my": [
-  "Ano, to je všechno. Kolik to stojí?",
-  "f"
- ],
- "VFlanfws": [
-  "Tady máte. Děkuju, hezký den.",
-  "f"
- ],
- "VFihikg7": [
-  "Ano, mám bratra a sestru.",
-  "f"
- ],
- "VF15zvjfr": [
-  "Bratrovi je dvacet a sestře osmnáct.",
-  "f"
- ],
- "VFlib1yt": [
-  "Ne, nemám. A ty?",
-  "f"
- ],
- "VF15v9lr0": [
-  "To je krásné!",
-  "f"
- ],
- "VF63lrxp": [
-  "Aha! Myslím, že za deset minut.",
-  "f"
- ],
- "VFca89fs": [
-  "Jsem z Anglie, ale bydlím v Plzni.",
-  "f"
- ],
- "VF1liy906": [
-  "Děkuju, ještě se učím.",
-  "f"
- ],
- "VFe98c9r": [
-  "V sobotu pojedu na výlet do Kutné Hory.",
-  "f"
- ],
- "VFgg91ch": [
-  "Ano, vlakem. A co budeš dělat ty?",
-  "f"
- ],
- "VFfwmgg7": [
-  "A v neděli? Nepůjdeme spolu do kina?",
-  "f"
- ],
- "VFbexoz5": [
-  "Dobrý den, bolí mě hlava a mám rýmu.",
-  "f"
- ],
- "VF1i4j36p": [
-  "Ano, mám třicet osm.",
-  "f"
- ],
- "VFywhnf3": [
-  "Od pondělí.",
-  "f"
- ],
- "VF1mhotn": [
-  "Děkuju. Potřebuju taky neschopenku?",
-  "f"
- ],
- "VFqd0pfa": [
-  "Dobrý den, máte něco na kašel?",
-  "f"
- ],
- "VF1n8z5ol": [
-  "Suchý. A taky mám rýmu.",
-  "f"
- ],
- "VFq0kdxx": [
-  "Děkuju, na shledanou.",
-  "f"
- ],
- "VF162gae1": [
-  "Dobrý den, jednu jízdenku do Prahy, prosím.",
-  "f"
- ],
- "VF1sg818w": [
-  "Zpáteční, prosím. V kolik jede vlak?",
-  "f"
- ],
- "VFshopca": [
-  "Je to přímý vlak?",
-  "f"
- ],
- "VFmrlxc4": [
-  "Platím kartou. Děkuju.",
-  "f"
- ],
- "VF1sj3cfx": [
-  "Jasně, přijdu! V kolik?",
-  "f"
- ],
- "VFdbfx8q": [
-  "Co ti mám přinést?",
-  "f"
- ],
- "VF1edwuql": [
-  "Tak se těším. Ahoj v pátek!",
-  "f"
- ],
- "VF1yxum4y": [
-  "Dobrý den, hledám zimní bundu.",
-  "f"
- ],
- "VFwygbii": [
-  "Asi L. Máte ji v modré barvě?",
-  "f"
- ],
- "VF1jnnfxm": [
-  "Je mi trochu velká. Máte menší?",
-  "f"
- ],
- "VFmcqd65": [
-  "Ta je dobrá. Vezmu si ji.",
-  "f"
- ],
- "VFb2bkqz": [
-  "Dobrý den, můžu se objednat na stříhání?",
-  "f"
- ],
- "VFqacsod": [
-  "Ve čtvrtek odpoledne.",
-  "f"
- ],
- "VF3lddu4": [
-  "Smith. Takže ve čtvrtek ve čtyři. Děkuju.",
-  "f"
- ],
- "VFtl5fua": [
-  "Na slyšenou.",
-  "f"
- ],
- "VF1dhwzzf": [
-  "Vaše firma je zajímavá a chci se učit nové věci.",
-  "f"
- ],
- "VFc1ma4q": [
-  "Mluvím anglicky, německy a trochu česky.",
-  "f"
- ],
- "VF29mgg1": [
-  "Ano, můžu. Kdy můžu začít?",
-  "f"
- ],
- "VF1rjy5pk": [
-  "Dobrý den, máte ještě lístky na sobotu?",
-  "f"
- ],
- "VFxaaz7s": [
-  "Dva, prosím. Máte dvě místa vedle sebe?",
-  "f"
- ],
- "VFdlfjpf": [
-  "Výborně. V kolik začíná představení?",
-  "f"
- ],
- "VF1rlb72u": [
-  "Děkuju, beru je.",
-  "f"
- ],
- "VF1pdt66r": [
-  "Bolí mě hlava a v krku.",
-  "f"
- ],
- "VFk68y1j": [
-  "Už tři dny.",
-  "f"
- ],
- "VF1q4m28y": [
-  "Ano, mám horečku třicet osm.",
-  "f"
- ],
- "VF1b2xqh8": [
-  "Ne, neberu žádné léky.",
-  "f"
- ],
- "VF1jsjoig": [
-  "Mám se dobře, a ty?",
-  "f"
- ],
- "VFao3j7b": [
-  "Porada je ve dvě.",
-  "f"
- ],
- "VF1teox0": [
-  "Klíč je v kanceláři na stole.",
-  "f"
- ],
- "VF1qoieva": [
-  "Ano, ale až po obědě.",
-  "f"
- ],
- "VF1o6yptn": [
-  "Jo, jdu. Kam jdete?",
-  "f"
- ],
- "VF1do1r5d": [
-  "V devět nemůžu, ale odpoledne ano.",
-  "f"
- ],
- "VF1p324x7": [
-  "Ano, ve dvě je to dobré. Děkuju.",
-  "f"
- ],
- "VF1btwuh5": [
-  "Chci poslat balík do Německa.",
-  "f"
- ],
- "VFyhcm6i": [
-  "Kolik to stojí doporučeně?",
-  "f"
- ],
- "VF1yx1wuc": [
-  "Tak obyčejně, prosím.",
-  "f"
- ],
- "VFu8ha6z": [
-  "Ještě dvě známky, prosím.",
-  "f"
- ],
- "VFbsseo7": [
-  "Na shledanou.",
-  "f"
- ],
- "VF434d6j": [
-  "Děkuju moc!",
-  "f"
- ],
- "VF1ftyk3p": [
-  "A kdo vynese odpadky?",
-  "f"
- ],
- "VF1p2afsm": [
-  "To je doktor.",
-  "f"
- ],
- "VFrvkccv": [
-  "Je půl osmé.",
-  "f"
- ],
- "VFuvr15f": [
-  "Pojedu na výlet.",
-  "f"
- ],
- "VF156xd0s": [
-  "Zdobíme stromeček.",
-  "f"
- ],
- "VFtr3veh": [
-  "Dnes prší.",
-  "f"
- ],
- "VF1ck6qk1": [
-  "Volám babičce.",
-  "f"
- ],
- "VF1fpwav9": [
-  "Koupím si červenou bundu.",
-  "f"
- ],
- "VF126gek6": [
-  "Babička má tři psy.",
-  "f"
- ],
- "VFsnx8kv": [
-  "Půjdeme do divadla.",
-  "f"
- ],
- "VFjovgbf": [
-  "Kde je výtah, prosím?",
-  "f"
- ],
- "VF1bfjmvo": [
-  "Jsem z Německa.",
-  "f"
- ],
- "VF11yg7jy": [
-  "Těší mě.",
-  "f"
- ],
- "VF1875nfm": [
-  "Můžeme si tykat?",
-  "f"
- ],
- "VFlq125q": [
-  "Jak se to píše?",
-  "f"
- ],
- "VF1w3kd3m": [
-  "Jsem z Prahy.",
-  "f"
- ],
- "VF1qsfxs0": [
-  "Jsem z Ameriky.",
-  "f"
- ],
- "VF1x6s7by": [
-  "Jsem z Ruska.",
-  "f"
- ],
- "VF132hvl5": [
-  "On je učitel.",
-  "f"
- ],
- "VF1h8eref": [
-  "On je prodavač.",
-  "f"
- ],
- "VF36jkrs": [
-  "On je zpěvák.",
-  "f"
- ],
- "VF81g6r8": [
-  "Petra pracuje v Plzni.",
-  "f"
- ],
- "VF1pom8b2": [
-  "My jsme studenti.",
-  "f"
- ],
- "VF970gkh": [
-  "Já nepracuju.",
-  "f"
- ],
- "VFmej26z": [
-  "Odkud jsi?",
-  "f"
- ],
- "VF1789w2t": [
-  "Jsem v práci.",
-  "f"
- ],
- "VF1fb7ws8": [
-  "Asi deset minut.",
-  "f"
- ],
- "VFcf3ans": [
-  "Je tady nějaká restaurace?",
-  "f"
- ],
- "VFnuu6nw": [
-  "Je tady nějaké divadlo?",
-  "f"
- ],
- "VFef1q0q": [
-  "Musíte jít doleva.",
-  "f"
- ],
- "VF1dpd4ao": [
-  "Toaleta je dole.",
-  "f"
- ],
- "VF1qd45zk": [
-  "Musíte jít doprava.",
-  "f"
- ],
- "VF13focyr": [
-  "Pošta je vpravo.",
-  "f"
- ],
- "VF1k68vtx": [
-  "Dám si rýži s masem.",
-  "f"
- ],
- "VF1eeldqg": [
-  "Čaj s citronem, prosím.",
-  "f"
- ],
- "VFxku4ic": [
-  "Vodu bez ledu, prosím.",
-  "f"
- ],
- "VF1gbttl6": [
-  "Čaj s cukrem, prosím.",
-  "f"
- ],
- "VF1n3yh6g": [
-  "Jednou guláš, prosím.",
-  "f"
- ],
- "VF2o43s5": [
-  "Dvakrát kávu a jednou čaj.",
-  "f"
- ],
- "VF1yi8ub1": [
-  "Dvakrát smažený sýr, prosím.",
-  "f"
- ],
- "VF1pecjn5": [
-  "Co chceš k pití?",
-  "f"
- ],
- "VF6mk56v": [
-  "Já chci čaj.",
-  "f"
- ],
- "VF1j712w7": [
-  "Čtu jídelní lístek.",
-  "f"
- ],
- "VF1vxj2dz": [
-  "Kde je náš pes?",
-  "f"
- ],
- "VF1m072bu": [
-  "To jsou moji rodiče.",
-  "f"
- ],
- "VF2cldb0": [
-  "Mám sestru.",
-  "f"
- ],
- "VF1ml3jhc": [
-  "Máš kočku?",
-  "f"
- ],
- "VF9hhxzo": [
-  "Hledám pana doktora.",
-  "f"
- ],
- "VF16va0vo": [
-  "Ta kuchyň je malá.",
-  "f"
- ],
- "VF1uvf3w3": [
-  "Ta kniha je zajímavá.",
-  "f"
- ],
- "VF7qqsj7": [
-  "Ten film je dobrý.",
-  "f"
- ],
- "VF193nuvh": [
-  "To město je krásné.",
-  "f"
- ],
- "VFouxdy9": [
-  "Je jí pět let.",
-  "f"
- ],
- "VF1oqxc9w": [
-  "Jsou jí tři roky.",
-  "f"
- ],
- "VFiy4tey": [
-  "Je mu jeden rok.",
-  "f"
- ],
- "VF1obw1x8": [
-  "Je půl deváté.",
-  "f"
- ],
- "VFku69gv": [
-  "Kdy se sejdeme?",
-  "f"
- ],
- "VFppxmw5": [
-  "Je jedna hodina.",
-  "f"
- ],
- "VFea0u29": [
-  "Jsou tři hodiny.",
-  "f"
- ],
- "VF1ibl8mu": [
-  "Přijdu v jednu.",
-  "f"
- ],
- "VFddfbgw": [
-  "Začínáme v osm.",
-  "f"
- ],
- "VF175tesu": [
-  "V sobotu spím.",
-  "f"
- ],
- "VF1573c0g": [
-  "V pondělí nemůžu.",
-  "f"
- ],
- "VF18l184r": [
-  "V pátek jdu do kina.",
-  "f"
- ],
- "VF4ly6j0": [
-  "Dneska nemůžu přijít.",
-  "f"
- ],
- "VFb95y9d": [
-  "Nemusíš čekat.",
-  "f"
- ],
- "VF1l8xy3a": [
-  "Máme otevřeno od devíti.",
-  "f"
- ],
- "VFyo69qq": [
-  "Kurz je od pěti do sedmi.",
-  "f"
- ],
- "VF166cqha": [
-  "Budu tady do tří.",
-  "f"
- ],
- "VF1y5v3rx": [
-  "Jana pracovala doma.",
-  "f"
- ],
- "VFj8hwl9": [
-  "Petra koupila chleba.",
-  "f"
- ],
- "VF1gbdw": [
-  "Co dělali vaši kolegové?",
-  "f"
- ],
- "VF1q4oo3s": [
-  "Znáš Honzu?",
-  "f"
- ],
- "VF1bvts31": [
-  "Umím trochu česky.",
-  "f"
- ],
- "VF10ncnz1": [
-  "Víte, kolik je hodin?",
-  "f"
- ],
- "VF1bzmmf4": [
-  "Umíte plavat?",
-  "f"
- ],
- "VF8kzz0n": [
-  "Potřebuju dvě židle.",
-  "f"
- ],
- "VF1v8dhbx": [
-  "V kuchyni je jeden stůl.",
-  "f"
- ],
- "VFabqseu": [
-  "Chci koupit dvě lampy.",
-  "f"
- ],
- "VF1nwmrpv": [
-  "Postel je v ložnici.",
-  "f"
- ],
- "VF1gp92t1": [
-  "Gauč je v obýváku.",
-  "f"
- ],
- "VF17ztuz1": [
-  "Kytky jsou na balkoně.",
-  "f"
- ],
- "VFrxqgfj": [
-  "Ta barva se mi nelíbí.",
-  "f"
- ],
- "VF1fspwv": [
-  "Líbí se vám ty židle?",
-  "f"
- ],
- "VF8fcwsi": [
-  "Nelíbí se mi to okno.",
-  "f"
- ],
- "VFsfsps1": [
-  "Přijedu desátého května.",
-  "f"
- ],
- "VFqmfibl": [
-  "Od pátého do osmého srpna.",
-  "f"
- ],
- "VF1rzo14t": [
-  "Vánoce jsou v prosinci.",
-  "f"
- ],
- "VFdy1613": [
-  "Co budeš dělat?",
-  "f"
- ],
- "VFiffe20": [
-  "Budeme se dívat na film.",
-  "f"
- ],
- "VFaot7zw": [
-  "Oni budou spát.",
-  "f"
- ],
- "VF7iory3": [
-  "Zítra pojedu vlakem do Prahy.",
-  "f"
- ],
- "VF1k6hnqm": [
-  "Půjdeme spolu na oběd?",
-  "f"
- ],
- "VF1cnjk00": [
-  "Večer půjdeš do kina?",
-  "f"
- ],
- "VFqhc84x": [
-  "Pojedeme na hory.",
-  "f"
- ],
- "VF1mer6mq": [
-  "Zítra jdu k doktorovi.",
-  "f"
- ],
- "VF1f0m17j": [
-  "Radši čtu, než se dívám na televizi.",
-  "f"
- ],
- "VFzzh8ow": [
-  "Dám si radši čaj.",
-  "f"
- ],
- "VFxpaoiq": [
-  "Rádi jezdíme na hory.",
-  "f"
- ],
- "VF13os4w0": [
-  "Bolí vás hlava?",
-  "f"
- ],
- "VFbn8y1d": [
-  "Bolí tě noha?",
-  "f"
- ],
- "VF1buoh3p": [
-  "Bolí ji v krku.",
-  "f"
- ],
- "VFqcsv7j": [
-  "Je mi zima.",
-  "f"
- ],
- "VFlaknga": [
-  "Je vám dobře?",
-  "f"
- ],
- "VFtvr1r1": [
-  "Je jí smutno.",
-  "f"
- ],
- "VFxlppdr": [
-  "Mám chřipku.",
-  "f"
- ],
- "VFsllfbq": [
-  "Petra má horečku.",
-  "f"
- ],
- "VFuuw5ph": [
-  "Ty kapky jsou pro syna.",
-  "f"
- ],
- "VFkekqjq": [
-  "Ten čaj je pro mě.",
-  "f"
- ],
- "VF1dr7lhl": [
-  "To je pro babičku.",
-  "f"
- ],
- "VF1pm4gq6": [
-  "Dvacet deka sýra, prosím.",
-  "f"
- ],
- "VF1o3olvk": [
-  "Ano, tady je.",
-  "f"
- ],
- "VFb2re35": [
-  "Jdu na trh.",
-  "f"
- ],
- "VF1lv0pqr": [
-  "Jedu ze školy domů.",
-  "f"
- ],
- "VF17bbxlz": [
-  "Jdu k zubaři.",
-  "f"
- ],
- "VF18mkkg6": [
-  "Přijel z Německa.",
-  "f"
- ],
- "VFt2nmdx": [
-  "Bydlím blízko školy.",
-  "f"
- ],
- "VF11jcc6m": [
-  "Banka je vedle pošty.",
-  "f"
- ],
- "VF18mdwfu": [
-  "Kostel je uprostřed náměstí.",
-  "f"
- ],
- "VFvuu3hg": [
-  "Obchod je vedle divadla.",
-  "f"
- ],
- "VFvxchp7": [
-  "Kilo brambor, prosím.",
-  "f"
- ],
- "VF1rcxqxi": [
-  "Deset deka salámu, prosím.",
-  "f"
- ],
- "VF16z0lnx": [
-  "Kousek dortu, prosím.",
-  "f"
- ],
- "VFh4fkqr": [
-  "Kdy jede další vlak do Brna?",
-  "f"
- ],
- "VF18isxwd": [
-  "Každý rok jezdíme k moři.",
-  "f"
- ],
- "VFl48rss": [
-  "Kam obvykle chodíte na oběd?",
-  "f"
- ],
- "VF1631by4": [
-  "Vlak přijede v pět.",
-  "f"
- ],
- "VF16rga77": [
-  "Autobus už odjel.",
-  "f"
- ],
- "VF1wgc7a4": [
-  "Kdy odlétá letadlo do Londýna?",
-  "f"
- ],
- "VFksopnk": [
-  "Byli jsme tam s dětmi.",
-  "f"
- ],
- "VF1gcy95r": [
-  "Čekám před hotelem.",
-  "f"
- ],
- "VF1tkr753": [
-  "Pokoj s koupelnou, prosím.",
-  "f"
- ],
- "VF1x07u8n": [
-  "Ztratil se mi pas.",
-  "f"
- ],
- "VFobkpou": [
-  "Ztratily se mi klíče.",
-  "f"
- ],
- "VF173uvic": [
-  "Uletělo mi letadlo.",
-  "f"
- ],
- "VF10n1g1b": [
-  "Ujela mi tramvaj.",
-  "f"
- ],
- "VF1j5b92w": [
-  "Veselé Vánoce a šťastný nový rok!",
-  "f"
- ],
- "VFhhdt15": [
-  "Upřímnou soustrast.",
-  "f"
- ],
- "VF18crdwv": [
-  "Kdo koupil stromeček?",
-  "f"
- ],
- "VF1f9g29s": [
-  "V sobotu budu celý den vařit.",
-  "f"
- ],
- "VF1z0gxhi": [
-  "Koupím dárek pro maminku.",
-  "f"
- ],
- "VFdvftly": [
-  "Umyju nádobí a vyperu prádlo.",
-  "f"
- ],
- "VF1f487us": [
-  "To je pro tebe.",
-  "f"
- ],
- "VF1k1ft2y": [
-  "Mám něco pro vás.",
-  "f"
- ],
- "VFpeyi1h": [
-  "Je to pro mě?",
-  "f"
- ],
- "VF55e98h": [
-  "Potom upeču cukroví.",
-  "f"
- ],
- "VF18g9nbo": [
-  "Nejdřív se najíme, potom dostaneme dárky.",
-  "f"
- ],
- "VFzv9jnx": [
-  "Po obědě půjdeme na procházku.",
-  "f"
- ],
- "VF1vs499v": [
-  "Včera jsme byli v kině s kamarády.",
-  "f"
- ],
- "VF10dzyyz": [
-  "V sobotu pojedu na výlet do hor.",
-  "f"
- ],
- "VFhnxp3q": [
-  "Zítra ráno jedu vlakem do Prahy.",
-  "f"
- ],
- "VFc13qr": [
-  "Dnes prší a je zima, vezmu si deštník.",
-  "f"
- ],
- "VFtftwvd": [
-  "Každou neděli volám mamince.",
-  "f"
- ],
- "VF1jw70ou": [
-  "Chci koupit bundu.",
-  "f"
- ],
- "VFpulsmf": [
-  "Chci koupit červenou bundu na zimu.",
-  "f"
- ],
- "VF7z8679": [
-  "Kupuju kilo jablek.",
-  "f"
- ],
- "VFu6gfj0": [
-  "Kupuju kilo jablek, litr mléka a deset deka sýra.",
-  "f"
- ],
- "VF1tirqgf": [
-  "Pracuju v laboratoři na univerzitě.",
-  "f"
- ],
- "VF14v529v": [
-  "V neděli jdeme na procházku.",
-  "f"
- ],
- "VF880em4": [
-  "V neděli jdeme na procházku do lesa a sbíráme houby.",
-  "f"
- ],
- "XBqbhr3a": [
-  "ta nula",
-  "f"
- ],
- "XB1iyghsm": [
-  "ten učitel",
-  "f"
- ],
- "XBem4gwm": [
-  "ta učitelka",
-  "f"
- ],
- "XB1lsrwyb": [
-  "ten doktor",
-  "f"
- ],
- "XBmwv4wj": [
-  "ta doktorka",
-  "f"
- ],
- "XB15l36d3": [
-  "ten zpěvák",
-  "f"
- ],
- "XB19vzz81": [
-  "ta zpěvačka",
-  "f"
- ],
- "XB1028d91": [
-  "ten vědec",
-  "f"
- ],
- "XBzyocyr": [
-  "ten herec",
-  "f"
- ],
- "XBina9c8": [
-  "ten prodavač",
-  "f"
- ],
- "XBdap4y0": [
-  "ta prodavačka",
-  "f"
- ],
- "XBzyvu8w": [
-  "ten hotel",
-  "f"
- ],
- "XB1qzrsg3": [
-  "to divadlo",
-  "f"
- ],
- "XB1bk4gfa": [
-  "ta kancelář",
-  "f"
- ],
- "XBzd3jrx": [
-  "to kino",
-  "f"
- ],
- "XB11jyum3": [
-  "ta nemocnice",
-  "f"
- ],
- "XB1w0xbjp": [
-  "to nádraží",
-  "f"
- ],
- "XB1w0xch9": [
-  "to náměstí",
-  "f"
- ],
- "XB1hjushj": [
-  "ten obchod",
-  "f"
- ],
- "XBfl97sx": [
-  "ta restaurace",
-  "f"
- ],
- "XBfio12t": [
-  "ta práce",
-  "f"
- ],
- "XB10w91q7": [
-  "ten supermarket",
-  "f"
- ],
- "XBash6wo": [
-  "ta škola",
-  "f"
- ],
- "XB1d2e151": [
-  "ta univerzita",
-  "f"
- ],
- "XBfxvsev": [
-  "ta banka",
-  "f"
- ],
- "XBfin9mj": [
-  "ta pošta",
-  "f"
- ],
- "XBu8kcfw": [
-  "ten čaj",
-  "f"
- ],
- "XBqbhfnx": [
-  "ta káva",
-  "f"
- ],
- "XBqazvjg": [
-  "ta voda",
-  "f"
- ],
- "XBzd28fy": [
-  "to pivo",
-  "f"
- ],
- "XBzcxpes": [
-  "to víno",
-  "f"
- ],
- "XBujrfxu": [
-  "to mléko",
-  "f"
- ],
- "XB1xka3w6": [
-  "ta polévka",
-  "f"
- ],
- "XBzd4t0u": [
-  "to maso",
-  "f"
- ],
- "XBzd2pp8": [
-  "to kuře",
-  "f"
- ],
- "XBqb0gbo": [
-  "ta rýže",
-  "f"
- ],
- "XBu8d612": [
-  "ten sýr",
-  "f"
- ],
- "XBcwivof": [
-  "to jablko",
-  "f"
- ],
- "XBuaipdt": [
-  "to vejce",
-  "f"
- ],
- "XBztnmsx": [
-  "ten salát",
-  "f"
- ],
- "XB38yv9z": [
-  "ten dort",
-  "f"
- ],
- "XBir4oq7": [
-  "ta rodina",
-  "f"
- ],
- "XB1wycj7g": [
-  "ta maminka",
-  "f"
- ],
- "XB9dtlhy": [
-  "ten tatínek",
-  "f"
- ],
- "XBs6v0kf": [
-  "ta babička",
-  "f"
- ],
- "XB1wjjt3b": [
-  "ten dědeček",
-  "f"
- ],
- "XB1l9b1fz": [
-  "ten manžel",
-  "f"
- ],
- "XB1voinpr": [
-  "ta manželka",
-  "f"
- ],
- "XBu8d97i": [
-  "ten syn",
-  "f"
- ],
- "XBfwo90h": [
-  "ta dcera",
-  "f"
- ],
- "XBpwv8l0": [
-  "to miminko",
-  "f"
- ],
- "XBu8d89o": [
-  "ten pes",
-  "f"
- ],
- "XBg2jpgz": [
-  "ta kočka",
-  "f"
- ],
- "XB60qttw": [
-  "to Slovensko",
-  "f"
- ],
- "XBmd25yc": [
-  "to Německo",
-  "f"
- ],
- "XBgnaq97": [
-  "to Rakousko",
-  "f"
- ],
- "XBuog3ju": [
-  "to Polsko",
-  "f"
- ],
- "XBx4s66c": [
-  "ta Francie",
-  "f"
- ],
- "XB1hz2y98": [
-  "ta Itálie",
-  "f"
- ],
- "XBuyrx0u": [
-  "to Rusko",
-  "f"
- ],
- "XB1gs920g": [
-  "ta Kanada",
-  "f"
- ],
- "XBy7qqpf": [
-  "to Japonsko",
-  "f"
- ],
- "XBq5c0ta": [
-  "ta Čína",
-  "f"
- ],
- "XB3f37tk": [
-  "ten Čech",
-  "f"
- ],
- "XBu8dv8c": [
-  "ten dům",
-  "f"
- ],
- "XBu8dml1": [
-  "ten byt",
-  "f"
- ],
- "XBzd0fdn": [
-  "to okno",
-  "f"
- ],
- "XB38qzel": [
-  "ten klíč",
-  "f"
- ],
- "XBf17of5": [
-  "ta postel",
-  "f"
- ],
- "XBau4mcq": [
-  "ta židle",
-  "f"
- ],
- "XB38zvfo": [
-  "ten gauč",
-  "f"
- ],
- "XBg26vtt": [
-  "ta lampa",
-  "f"
- ],
- "XBqazqg8": [
-  "ta vana",
-  "f"
- ],
- "XBi6ziq3": [
-  "ta sprcha",
-  "f"
- ],
- "XBmp0fqr": [
-  "to zrcadlo",
-  "f"
- ],
- "XB17h24a0": [
-  "ta televize",
-  "f"
- ],
- "XBt1x8vp": [
-  "to oko",
-  "f"
- ],
- "XBzcyifj": [
-  "to ucho",
-  "f"
- ],
- "XBu8dk20": [
-  "ten nos",
-  "f"
- ],
- "XBu8d3iv": [
-  "ten zub",
-  "f"
- ],
- "XBqax4gt": [
-  "ta ruka",
-  "f"
- ],
- "XBqbhzp4": [
-  "ta noha",
-  "f"
- ],
- "XBucwxod": [
-  "to srdce",
-  "f"
- ],
- "XB1orf4g3": [
-  "ta cukrárna",
-  "f"
- ],
- "XBnltb5u": [
-  "ta lékárna",
-  "f"
- ],
- "XB1xllg59": [
-  "to knihkupectví",
-  "f"
- ],
- "XB1vamizv": [
-  "to papírnictví",
-  "f"
- ],
- "XBqbhda6": [
-  "ta obuv",
-  "f"
- ],
- "XB38qcxc": [
-  "ten kufr",
-  "f"
- ],
- "XB105kiqy": [
-  "ten batoh",
-  "f"
- ],
- "XBu8d860": [
-  "ten pas",
-  "f"
- ],
- "XBqbczyl": [
-  "ta mapa",
-  "f"
- ],
- "XB1d5halk": [
-  "ta jízdenka",
-  "f"
- ],
- "XB15uoq3w": [
-  "ten průvodce",
-  "f"
- ],
- "XB109sw4j": [
-  "ten dárek",
-  "f"
- ],
- "XB38qmk2": [
-  "ten kapr",
-  "f"
- ],
- "XB1vgs679": [
-  "to cukroví",
-  "f"
- ],
- "XB1e7c6zq": [
-  "ta informace",
-  "f"
- ],
- "XBzp7axm": [
-  "ta otázka",
-  "f"
- ],
- "XBzzx8e1": [
-  "ten jazyk",
-  "f"
- ],
- "XBter04y": [
-  "ten člověk",
-  "f"
- ],
- "XBi4bzgo": [
-  "ta slečna",
-  "f"
- ],
- "XBtkzrh5": [
-  "to písmeno",
-  "f"
- ],
- "XB1cyc7h7": [
-  "ta výslovnost",
-  "f"
- ],
- "XBqb8e1l": [
-  "ta cena",
-  "f"
- ],
- "XBw2q196": [
-  "ta minuta",
-  "f"
- ],
- "XBuh4dme": [
-  "to místo",
-  "f"
- ],
- "XBeyyvwg": [
-  "ta pravda",
-  "f"
- ],
- "XB38y5bo": [
-  "ten metr",
-  "f"
- ],
- "XB38kk8d": [
-  "ten směr",
-  "f"
- ],
- "XB1d44cxy": [
-  "ta odpověď",
-  "f"
- ],
- "XBzvc3g4": [
-  "ta omáčka",
-  "f"
- ],
- "XB1emwkev": [
-  "ten kuchař",
-  "f"
- ],
- "XBj6nbov": [
-  "to pozvání",
-  "f"
- ],
- "XB1xx04rf": [
-  "ten spolužák",
-  "f"
- ],
- "XB1j05dmy": [
-  "ta možnost",
-  "f"
- ],
- "XBu8dj7g": [
-  "ten věk",
-  "f"
- ],
- "XB1qnygs6": [
-  "to povolání",
-  "f"
- ],
- "XBfpceje": [
-  "ta vdova",
-  "f"
- ],
- "XBd0o1jo": [
-  "ten slovník",
-  "f"
- ],
- "XB35vtek": [
-  "ten úřad",
-  "f"
- ],
- "XBm3ftwu": [
-  "ta učebnice",
-  "f"
- ],
- "XBzzpa16": [
-  "ta detektivka",
-  "f"
- ],
- "XBnz8gvy": [
-  "ta zpráva",
-  "f"
- ],
- "XBss1wnf": [
-  "ta hra",
-  "f"
- ],
- "XB16ta6qo": [
-  "ta národnost",
-  "f"
- ],
- "XB1plpbm9": [
-  "ta místnost",
-  "f"
- ],
- "XBg596jk": [
-  "ta osoba",
-  "f"
- ],
- "XB1ab6jp4": [
-  "ten rozdíl",
-  "f"
- ],
- "XB14ljfrk": [
-  "ta návštěva",
-  "f"
- ],
- "XBqax7lk": [
-  "ta ryba",
-  "f"
- ],
- "XBzyw9tl": [
-  "ten hokej",
-  "f"
- ],
- "XBh06m4": [
-  "ta budoucnost",
-  "f"
- ],
- "XBihib2n": [
-  "ta radost",
-  "f"
- ],
- "XB1bxz7w0": [
-  "ten miláček",
-  "f"
- ],
- "XBqaskuf": [
-  "ta pusa",
-  "f"
- ],
- "XBj2viv2": [
-  "ta písnička",
-  "f"
- ],
- "XB15m260v": [
-  "ta operace",
-  "f"
- ],
- "XB38qh53": [
-  "ten krém",
-  "f"
- ],
- "XB18hlqzi": [
-  "ten vitamín",
-  "f"
- ],
- "XB38qvr7": [
-  "ten kluk",
-  "f"
- ],
- "XBrxs5fr": [
-  "ta silnice",
-  "f"
- ],
- "XB1q2o2yk": [
-  "ta elektřina",
-  "f"
- ],
- "XB1k68iuc": [
-  "to cestování",
-  "f"
- ],
- "XBqazued": [
-  "ta vlna",
-  "f"
- ],
- "XB146swep": [
-  "to oblečení",
-  "f"
- ],
- "XBfsk8u": [
-  "ta nabídka",
-  "f"
- ],
- "XBivdnjg": [
-  "to pobřeží",
-  "f"
- ],
- "XBzzielk": [
-  "ten kopec",
-  "f"
- ],
- "XB1yehlwr": [
-  "ten kalendář",
-  "f"
- ],
- "XBbmahme": [
-  "to pečivo",
-  "f"
- ],
- "XBdcdfjr": [
-  "ten začátek",
-  "f"
- ],
- "XB1xhfu7c": [
-  "ta pohádka",
-  "f"
- ],
- "XBb8udrw": [
-  "ta tradice",
-  "f"
- ],
- "XB104rt5i": [
-  "ten chléb",
-  "f"
- ],
- "XB1rvmno7": [
-  "ta servírka",
-  "f"
- ],
- "XBss200s": [
-  "ta loď",
-  "f"
- ],
- "XBzddlu9": [
-  "to auto",
-  "f"
- ],
- "XBujooxr": [
-  "to metro",
-  "f"
- ],
- "XB38nz8q": [
-  "ten vlak",
-  "f"
- ],
- "XBb90tmv": [
-  "ta tramvaj",
-  "f"
- ],
- "XB1dssb69": [
-  "ten autobus",
-  "f"
- ],
- "XB38q6bf": [
-  "ten hlad",
-  "f"
- ],
- "XBud7h34": [
-  "to město",
-  "f"
- ],
- "XBzd3evt": [
-  "to kolo",
-  "f"
- ],
- "XB390dlg": [
-  "ten film",
-  "f"
- ],
- "XBg40qt6": [
-  "ta Praha",
-  "f"
- ],
- "XB1x30v31": [
-  "ten počítač",
-  "f"
- ],
- "XB15x6uck": [
-  "to letiště",
-  "f"
- ],
- "XB12duxqj": [
-  "ta kamarádka",
-  "f"
- ],
- "XB1960oqz": [
-  "ten kamarád",
-  "f"
- ],
- "XB105dq7h": [
-  "ten bratr",
-  "f"
- ],
- "XB1f25rm9": [
-  "ten kolega",
-  "f"
- ],
- "XBhzzvw2": [
-  "ta sestra",
-  "f"
- ],
- "XB11ybua8": [
-  "ta kavárna",
-  "f"
- ],
- "XBdbkdy9": [
-  "to muzeum",
-  "f"
- ],
- "XB38jpw2": [
-  "ten park",
-  "f"
- ],
- "XB1901f7j": [
-  "ten podzim",
-  "f"
- ],
- "XB1fawi5s": [
-  "ten koncert",
-  "f"
- ],
- "XBzzxqgc": [
-  "ten výlet",
-  "f"
- ],
- "XB1hxzvv0": [
-  "ten policista",
-  "f"
- ],
- "XB1n9hbgt": [
-  "ta policistka",
-  "f"
- ],
- "XBzylbes": [
-  "ten hasič",
-  "f"
- ],
- "XB2699fo": [
-  "ta hasička",
-  "f"
- ],
- "XBwx3g66": [
-  "ta vědkyně",
-  "f"
- ],
- "XB16w9ykw": [
-  "ten manažer",
-  "f"
- ],
- "XB1jtcvbk": [
-  "ta manažerka",
-  "f"
- ],
- "XB5am7lj": [
-  "ten uklízeč",
-  "f"
- ],
- "XB1m9dfef": [
-  "ta uklízečka",
-  "f"
- ],
- "XB4vz47h": [
-  "ta herečka",
-  "f"
- ],
- "XB1am26sl": [
-  "ta zmrzlina",
-  "f"
- ],
- "XB1jvlybf": [
-  "ten chleba",
-  "f"
- ],
- "XB1d5in94": [
-  "ta Anglie",
-  "f"
- ],
- "XB6tl5mp": [
-  "to Španělsko",
-  "f"
- ],
- "XB1c2wr68": [
-  "ta Austrálie",
-  "f"
- ],
- "XBafxgoi": [
-  "ta Češka",
-  "f"
- ],
- "XB144fxxg": [
-  "to pekařství",
-  "f"
- ],
- "XBu9ge39": [
-  "ta drogerie",
-  "f"
- ],
- "XB1tty827": [
-  "to květinářství",
-  "f"
- ],
- "XBb8vtv6": [
-  "ta trafika",
-  "f"
- ],
- "XBe2y5t8": [
-  "ta letenka",
-  "f"
- ],
- "XBmi9vsv": [
-  "ten fotoaparát",
-  "f"
- ],
- "XB1fqy5iw": [
-  "ta nabíječka",
-  "f"
- ],
- "XB1n63r7l": [
-  "ten adaptér",
-  "f"
- ],
- "XBzfxiom": [
-  "to áčko",
-  "f"
- ],
- "XBfm6xwd": [
-  "ta sleva",
-  "f"
- ],
- "XBqbhsun": [
-  "ta jóga",
-  "f"
- ],
- "XBj1e62f": [
-  "ta schůzka",
-  "f"
- ],
- "XBoxyoaa": [
-  "ta esemeska",
-  "f"
- ],
- "XB1bijsfc": [
-  "ta ambasáda",
-  "f"
- ],
- "XB38nz8y": [
-  "ten vlas",
-  "f"
- ],
- "XBst9ccu": [
-  "ten suvenýr",
-  "f"
- ],
- "XB67loa7": [
-  "ta peněženka",
-  "f"
- ],
- "XB1068olb": [
-  "ten mobil",
-  "f"
- ],
- "XBzdx07j": [
-  "to Brno",
-  "f"
- ],
- "XBg3z9x7": [
-  "ta Plzeň",
-  "f"
- ],
- "XB6vbf0o": [
-  "to centrum",
-  "f"
- ],
- "XB16smw0n": [
-  "ta koupelna",
-  "f"
- ],
- "XBzswyy3": [
-  "ten pokoj",
-  "f"
- ],
- "XBuh4h55": [
-  "ta kuchyně",
-  "f"
- ],
- "XB6k29qd": [
-  "ten telefon",
-  "f"
- ],
- "XB38kqam": [
-  "ten stůl",
-  "f"
- ],
- "XBg2oe51": [
-  "ta kniha",
-  "f"
- ],
- "XBzd8k2g": [
-  "to dítě",
-  "f"
- ],
- "XBu8t8tx": [
-  "ta hodina",
-  "f"
- ],
- "XBu8dout": [
-  "ten den",
-  "f"
- ],
- "XBzylpa4": [
-  "ten týden",
-  "f"
- ],
- "XBzyl9qp": [
-  "ten měsíc",
-  "f"
- ],
- "XBu8d9sc": [
-  "ten rok",
-  "f"
- ],
- "XB1lj6o51": [
-  "To je malé kino.",
-  "m"
- ],
- "XB1obi8xd": [
-  "To je velké náměstí.",
-  "m"
- ],
- "XB2ymj5r": [
-  "Jaká je pošta?",
-  "m"
- ],
- "XBbl6og": [
-  "Čí je to auto? – Moje.",
-  "m"
- ],
- "XBe3d4lt": [
-  "Jsem v restauraci.",
-  "m"
- ],
- "XBqk7oss": [
-  "Eva ráda vaří.",
-  "f"
- ],
- "XBrjff23": [
-  "Jana ráda tancuje.",
-  "f"
- ],
- "XBi3u0y3": [
-  "To je tvoje kancelář.",
-  "m"
- ],
- "XB1pigwuk": [
-  "To je váš supermarket.",
-  "m"
- ],
- "XB16wm0jk": [
-  "To je váš doktor.",
-  "m"
- ],
- "XB1dj0i55": [
-  "To je moje nemocnice.",
-  "m"
- ],
- "XBhngvpo": [
-  "To je vaše kavárna.",
-  "m"
- ],
- "XB1llbzw8": [
-  "To je naše maminka.",
-  "m"
- ],
- "XBo38edp": [
-  "Kde je váš syn?",
-  "m"
- ],
- "XB1ymlqw0": [
-  "To je vaše maminka.",
-  "m"
- ],
- "XB1o4gvsv": [
-  "My jsme včera vařili guláš.",
-  "m"
- ],
- "XB1jnxf0f": [
-  "Dneska je patnáctého srpna.",
-  "m"
- ],
- "XB4z8rr9": [
-  "Narozeniny mám patnáctého července.",
-  "m"
- ],
- "XB1d9stqp": [
-  "Dneska je pátého února.",
-  "m"
- ],
- "XB1a2oro0": [
-  "Narozeniny mám dvanáctého ledna.",
-  "m"
- ],
- "XBrsfpqp": [
-  "Narozeniny mám šestého března.",
-  "m"
- ],
- "XBgdltu5": [
-  "Oni umějí hrát tenis.",
-  "m"
- ],
- "XB7n8nz1": [
-  "My musíme pracovat.",
-  "m"
- ],
- "XB1upqxmh": [
-  "Ty musíš vařit večeři.",
-  "m"
- ],
- "XB75z29p": [
-  "Umíš vařit?",
-  "m"
- ],
- "XBgdhsjz": [
-  "My chceme jít do kina.",
-  "m"
- ],
- "XB1dx5qt6": [
-  "Vy můžete mluvit česky.",
-  "m"
- ],
- "XBd3zg8k": [
-  "Oni umí řídit auto.",
-  "m"
- ],
- "XBswl2cp": [
-  "On může jít domů.",
-  "m"
- ],
- "XBd945x8": [
-  "Ona umí řídit auto.",
-  "f"
- ],
- "XBvdwojt": [
-  "Celé odpoledne jsem uklízela byt.",
-  "f"
- ],
- "XB12ts0an": [
-  "Jaká je nemocnice?",
-  "m"
- ],
- "XBvti2bz": [
-  "Jaká je kamarádka?",
-  "m"
- ],
- "XBb7dl6u": [
-  "Jaké je letiště?",
-  "m"
- ],
- "XB4qz71": [
-  "Hledám kamarádku.",
-  "m"
- ],
- "XB1ews7u3": [
-  "To je vaše banka.",
-  "m"
- ],
- "XBg800q6": [
-  "To je vaše sestra.",
-  "m"
- ],
- "XBfksur7": [
-  "To je naše banka.",
-  "m"
- ],
- "XB39bdt9": [
-  "To je váš stůl.",
-  "m"
- ],
- "XBzhifza": [
-  "To je tvoje kamarádka.",
-  "m"
- ],
- "XB8dcy5e": [
-  "To je krásný supermarket.",
-  "m"
- ],
- "XB1omynz0": [
-  "Dneska je prvního srpna.",
-  "m"
- ],
- "XB1lkl9ss": [
-  "Dneska je devátého ledna.",
-  "m"
- ],
- "XBs2la0r": [
-  "Dneska je třetího prosince.",
-  "m"
- ],
- "XB1pnj2jj": [
-  "Narozeniny mám třetího srpna.",
-  "m"
- ],
- "XB1fn2j5m": [
-  "Petr čeká na kamarádku.",
-  "m"
- ],
- "XBc73sgm": [
-  "Narozeniny mám desátého února.",
-  "m"
- ],
- "XBaujv35": [
-  "Ty čekáš na autobus.",
-  "m"
- ],
- "XBil3nea": [
-  "Já myslím na sestru.",
-  "m"
- ],
- "XBclkoxj": [
-  "Narozeniny mám pátého března.",
-  "m"
- ],
- "XB1lonn6t": [
-  "Oni umí vařit.",
-  "m"
- ],
- "XB1sdkkrj": [
-  "Oni můžou jít domů.",
-  "m"
- ],
- "XBeiih2h": [
-  "My musíme vařit večeři.",
-  "m"
- ],
- "XByv2ao6": [
-  "Vy můžete pracovat v sobotu.",
-  "m"
- ],
- "XBg0io0f": [
-  "K babičce jedeme lodí.",
-  "m"
- ],
- "XB17212m0": [
-  "Já jedu na ostrov lodí.",
-  "m"
- ],
- "XB1ms2go2": [
-  "Do školy jezdím autobusem.",
-  "m"
  ]
 }
