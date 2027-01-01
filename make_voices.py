@@ -115,7 +115,7 @@ for n, (i, entry) in enumerate(items, 1):
     text, v = entry[0], entry[1]
     words = len(text.split())
     word = words == 1
-    if word: v = 'f'                                      # single words: always Vlasta, the clearest voice for one word
+    if word and len(entry) < 3: v = 'f'                   # single words: Vlasta, unless the line belongs to a man (then a speed is given)
     voice = NATIVE.get(v, v)
     rate = entry[2] if len(entry) > 2 else (RATE_WORD if word else RATE_SHORT if words <= 3 else RATE)
     say = text + '.' if word and not re.search(r'[.!?…]$', text) else text   # falling tone, not a question
